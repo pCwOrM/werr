@@ -35,6 +35,9 @@ identifiers:
   - type: other
     value: "TR 2026/016633"
     description: "TÜRKPATENT National Priority Application (Bio-Synthetic Neuromorphic Connectome & Hardware Coprocessor)"
+  - type: url
+    value: "https://dblp.org/pid/117/8590.html"
+    description: "dblp Computer Science Bibliography Author Record"
 keywords:
   - "procedural boundary dynamics"
   - "polynomial escape dynamics"
