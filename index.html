@@ -1683,10 +1683,11 @@ footer.wfoot #footer-text a { display: inline; padding: 0; color: var(--wave); }
 /* ---------- corpus constellation ---------- */
 .corpus { margin-top: clamp(80px, 10vw, 130px); }
 .corpus-lede { color: var(--mist); max-width: 60ch; font-size: 17px; margin-top: 14px; }
-.cosmos { position: relative; margin-top: 34px; height: min(72svh, 640px); border: 1px solid var(--line); border-radius: 24px; overflow: hidden; background: radial-gradient(ellipse at 50% 45%, #0d1c38 0%, #04070f 70%); touch-action: pan-y; cursor: grab; }
+.cosmos { position: relative; margin-top: 34px; height: min(72svh, 640px); border: 1px solid var(--line); border-radius: 24px; overflow: hidden; background: radial-gradient(ellipse at 50% 45%, #0d1c38 0%, #04070f 70%); touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+.cosmos.dragging { cursor: grabbing; }
 html.light .cosmos { background: radial-gradient(ellipse at 50% 45%, #0d1c38 0%, #04070f 70%); }
 .cosmos canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.cosmos .lbl { position: absolute; left: 0; top: 0; transform: translate(-50%, -150%); font: 600 12px var(--f-text); color: #dbe9fb; white-space: nowrap; pointer-events: auto; cursor: pointer; padding: 3px 7px; border-radius: 6px; background: rgba(4,7,15,.55); border: 1px solid transparent; transition: opacity .3s, border-color .2s; text-decoration: none; }
+.cosmos .lbl { position: absolute; left: 0; top: 0; transform: translate(-50%, -150%); font: 600 12px var(--f-text); color: #dbe9fb; white-space: nowrap; pointer-events: auto; cursor: pointer; padding: 3px 7px; border-radius: 6px; background: rgba(4,7,15,.62); border: 1px solid transparent; transition: opacity .22s ease, border-color .2s; text-decoration: none; user-select: none; -webkit-user-drag: none; will-change: transform, opacity; }
 .cosmos .lbl:hover, .cosmos .lbl:focus-visible { border-color: var(--gold); color: #fff; }
 .cosmos .lbl.core { font: 800 16px var(--f-display); background: transparent; }
 .cosmos .hint { position: absolute; right: 14px; bottom: 12px; font-size: 12px; color: #8fa3c2; pointer-events: none; }
@@ -5658,46 +5659,46 @@ const ease = x => x < .5 ? 4*x*x*x : 1 - Math.pow(-2*x + 2, 3) / 2;
    ===================================================================== */
 const CORPUS = [
   // Cluster 0: Research Papers & Peer-Reviewed Monographs (Cyan #3cc8ff)
-  {g: 0, n: "[Paper] werr: Zero-Memory Fractal Decision Engine", s: "arXiv:2609.25498 [cs.NE]", u: "https://arxiv.org/abs/2609.25498"},
-  {g: 0, n: "[Paper] Zero-Storage Neural Synthesis & Lean 4 Formalization", s: "arXiv:2609.33066 [cs.LO]", u: "https://arxiv.org/abs/2609.33066"},
-  {g: 0, n: "[Paper] Werracle: Intra-Block Reflex Oracles for EVM", s: "arXiv:2609.30719 [cs.CR]", u: "https://arxiv.org/abs/2609.30719"},
-  {g: 0, n: "[Paper] Werracle on Elsevier SSRN", s: "SSRN: 7626279", u: "https://ssrn.com/abstract=7626279"},
-  {g: 0, n: "[Paper] Schönhage Tensor Wire Complexity Bounds", s: "arXiv:2610.14263 [cs.CC]", u: "https://arxiv.org/abs/2610.14263"},
-  {g: 0, n: "[Paper] Machine-Checked Group Theory in Lean 4", s: "arXiv:2609.38492 [cs.LO]", u: "https://arxiv.org/abs/2609.38492"},
-  {g: 0, n: "[Paper] Optimal Experimental Design via Boundary Resonances", s: "arXiv:2609.30115 [cs.AI]", u: "https://arxiv.org/abs/2609.30115"},
-  {g: 0, n: "[Paper] Procedural Fractal Pedagogy (ZPD Reflexes)", s: "SSRN: 7641538 (Approved)", u: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7641538"},
-  {g: 0, n: "[Paper] Werr Multi-Layer Algebraic Sieve Monograph", s: "CERN Zenodo: 23436282", u: "https://doi.org/10.5281/zenodo.23436282"},
-  {g: 0, n: "[Paper] Niemeier Lattice A8³ & Umbral Moonshine", s: "CERN Zenodo: 23324066", u: "https://doi.org/10.5281/zenodo.23324066"},
-  {g: 0, n: "[Paper] Holomorphic Collatz Dynamics & Fatou Basin Contraction", s: "arXiv:2611.11641 [math.DS]", u: "https://arxiv.org/abs/2611.11641"},
-  {g: 0, n: "[Paper] Empirical OEV & Liquidation Dynamics (Chainlink SVR)", s: "CERN Zenodo: 23642090", u: "https://doi.org/10.5281/zenodo.23642090"},
+  {g: 0, n: "[Flagship] Fractal Neural Synthesis v4.0", s: "arXiv:2611.32393 · Zenodo: 24495977", u: "https://arxiv.org/abs/2611.32393"},
+  {g: 0, n: "[Paper] WERR Map v3.0: Boundary Decision Map", s: "Zenodo: 24664572 · arXiv:2609.25498", u: "https://doi.org/10.5281/zenodo.24664572"},
+  {g: 0, n: "[Paper] Orbital Error Dynamics (OED v4.0)", s: "Zenodo: 24642180 · arXiv:2609.30115", u: "https://doi.org/10.5281/zenodo.24642180"},
+  {g: 0, n: "[Paper] Zero-Storage Neural Synthesis & Lean 4", s: "arXiv:2609.33066 · Zenodo: 22983889", u: "https://arxiv.org/abs/2609.33066"},
+  {g: 0, n: "[Paper] Werracle: Intra-Block EVM Reflex Oracles", s: "arXiv:2609.30719 · SSRN: 7626279", u: "https://arxiv.org/abs/2609.30719"},
+  {g: 0, n: "[Paper] Radar v3.0: Cross-Chain Liquidation RV", s: "Zenodo: 24665254 (v3.0.0)", u: "https://doi.org/10.5281/zenodo.24665254"},
+  {g: 0, n: "[Paper] Schönhage Tensor Wire Bounds", s: "arXiv:2610.14263 · Zenodo: 23268580", u: "https://arxiv.org/abs/2610.14263"},
+  {g: 0, n: "[Paper] Machine-Checked Group Theory in Lean 4", s: "arXiv:2609.38492 · Phase 3: 24448459", u: "https://arxiv.org/abs/2609.38492"},
+  {g: 0, n: "[Paper] Holomorphic Collatz & Fatou Contraction", s: "arXiv:2611.11641 · Zenodo: 24060394", u: "https://arxiv.org/abs/2611.11641"},
+  {g: 0, n: "[Paper] Procedural Fractal Pedagogy (WerreduR)", s: "Zenodo: 23128224 · SSRN: 7641538", u: "https://doi.org/10.5281/zenodo.23128224"},
+  {g: 0, n: "[Paper] Werr Multi-Layer Algebraic Sieve", s: "Zenodo: 23436283", u: "https://doi.org/10.5281/zenodo.23436283"},
+  {g: 0, n: "[Paper] Hybrid Composite CubeSat (IAC 2026)", s: "IAC-26,C2,IPB,29,x116258", u: "https://iafastro.directory/iac/paper/id/116258/summary/"},
+  {g: 0, n: "[Paper] Dual-Process Gemma 4 SWE Agent", s: "Kaggle DOI: 10.34740/kaggle/w/125932", u: "https://doi.org/10.34740/kaggle/w/125932"},
 
   // Cluster 1: Machine-Verified Formal Proofs & Certified Records (Gold #f6b73c)
-  {g: 1, n: "[Certified Leaderboard] NSF ICARM: 230 Verified Curves (#1 Records)", s: "elliptic-rank.icarm.cloud", u: "https://elliptic-rank.icarm.cloud/user/114"},
-  {g: 1, n: "[Formal Proof] General Divisor Theorem in Lean 4", s: "81 Theorems • 0 sorry", u: "https://github.com/pCwOrM/general-divisor-theorem"},
-  {g: 1, n: "[Formal Proof] Holomorphic Collatz Multiplier Certificates in Lean 4", s: "20 Theorems • 0 sorry", u: "https://doi.org/10.5281/zenodo.24060394"},
-  {g: 1, n: "[Formal Proof] Niemeier A8³ Lattice & K3 Hodge Duality in Lean 4", s: "10 Invariants • 0 sorry", u: "https://github.com/pCwOrM/niemeier-a8-umbral-moonshine"},
-  {g: 1, n: "[Code Record] Schönhage Tensor Wire Complexity (-377K Wires)", s: "CrocSwap PR #226 Incorporated", u: "https://github.com/pCwOrM/integer-mult-bounds"},
-  {g: 1, n: "[Formal Proof] GAP-0331 Schreier-Sims Modular Inversion in Lean 4", s: "35 Theorems • 0 sorry", u: "https://github.com/pCwOrM/gap-lean4-port"},
-  {g: 1, n: "[Formal Proof] Werracle EVM Circuit Breaker Invariant Suite", s: "40 Theorems (Rungs 1-6)", u: "https://github.com/pCwOrM/werracle/blob/main/formal_proofs/CERTIFICATE.md"},
-  {g: 1, n: "[Formal Proof] PFP Horizon Convergence Invariant in Lean 4", s: "7 Theorems • 0 sorry", u: "https://github.com/jesmaat/WerreduR/blob/main/legacy/lean4/PFP_HorizonProof.lean"},
+  {g: 1, n: "[Lean 4] OrakExecRV: Sequencer & EIP-1153 Solvers", s: "22 Theorems • 0 sorry • Zenodo: 24668311", u: "https://doi.org/10.5281/zenodo.24668311"},
+  {g: 1, n: "[Lean 4] General Divisor Theorem (GDT v3.1.0)", s: "60 Theorems • 0 sorry • Zenodo: 24663045", u: "https://doi.org/10.5281/zenodo.24663045"},
+  {g: 1, n: "[Lean 4] GAP-Lean4 Phase 1–3 (Schreier-Sims)", s: "65 Theorems • 0 sorry • Zenodo: 24448459", u: "https://doi.org/10.5281/zenodo.24448459"},
+  {g: 1, n: "[Lean 4] Holomorphic Collatz Multipliers", s: "20 Theorems • 0 sorry • Zenodo: 24060394", u: "https://doi.org/10.5281/zenodo.24060394"},
+  {g: 1, n: "[Lean 4] Niemeier A8³ & Umbral Moonshine", s: "24D Lattice • 0 sorry • Zenodo: 23324067", u: "https://doi.org/10.5281/zenodo.23324067"},
+  {g: 1, n: "[GPU Record] WERR-Log6 at 6-Trillionth Bit", s: "2.104e9 modexps/s • Zenodo: 24655507", u: "https://doi.org/10.5281/zenodo.24655507"},
+  {g: 1, n: "[Leaderboard] NSF ICARM: 230 Verified Curves", s: "30 Gold #1 Records • user/114", u: "https://elliptic-rank.icarm.cloud/user/114"},
+  {g: 1, n: "[World Record] CrocSwap PR #226 (-377K Wires)", s: "W = 176,906,915 • Incorporated", u: "https://github.com/CrocSwap/integer-mult-bounds/pull/226"},
 
   // Cluster 2: Production Systems, Deployed Protocols & Edge AI (Emerald #3ee6a8)
-  {g: 2, n: "[Web3 Protocol] Werracle On-Chain AI Reflex Oracle", s: "Live Aurora EVM • werracle.io", u: "https://werracle.io"},
-  {g: 2, n: "[DeFi Risk DaaS] Werracle Radar API & Multi-Chain Telemetry", s: "Live SSE & Webhooks • radar.werracle.com", u: "https://radar.werracle.com"},
-  {g: 2, n: "[Corporate Portal] Werracle Governance & Node Operations", s: "Enterprise Hub • werracle.com", u: "https://werracle.com"},
-  {g: 2, n: "[Cognitive Platform] answerr System-2 Dialogue & Reasoning", s: "Live Production • answerr.me", u: "https://answerr.me"},
-  {g: 2, n: "[Neuromorphic] WerrSoma Drosophila 158K Whole-Brain Connectome", s: "TR 2026/016633 • werrsoma.answerr.me", u: "https://werrsoma.answerr.me/"},
-  {g: 2, n: "[Pedagogy Engine] WerreduR Adaptive Difficulty Controller", s: "Procedural Reflex v4.0", u: "https://github.com/jesmaat/WerreduR"},
-  {g: 2, n: "[Embedded AI] WERRobotics Microcontroller Firmware", s: "Zero-VRAM Arduino AI", u: "https://github.com/pCwOrM/WERRobotics"},
-  {g: 2, n: "[Linguistics] Güneş Dili Morphological Synthesizer", s: "Deterministic Grammar Engine", u: "https://github.com/pCwOrM/gunes-dili"},
-  {g: 2, n: "[Master Repo] Fractal Neural Synthesis", s: "Core Monorepo", u: "https://github.com/pCwOrM/fractal-neural-synthesis"},
+  {g: 2, n: "[Web3 Protocol] Werracle On-Chain AI Reflex Oracle", s: "Live EVM • werracle.io", u: "https://werracle.io"},
+  {g: 2, n: "[DeFi Risk DaaS] Werracle Radar API & Telemetry", s: "Live SSE & Webhooks • radar.werracle.com", u: "https://radar.werracle.com"},
+  {g: 2, n: "[Cognitive Platform] answerr System-2 Dialogue", s: "Live Production • answerr.me", u: "https://answerr.me"},
+  {g: 2, n: "[Neuromorphic] WerrSoma Drosophila 158K Connectome", s: "TR 2026/016633 • werrsoma.answerr.me", u: "https://werrsoma.answerr.me/"},
+  {g: 2, n: "[Pedagogy Engine] WerreduR Adaptive Controller", s: "Procedural Reflex v4.0", u: "https://github.com/jesmaat/WerreduR"},
+  {g: 2, n: "[Embedded AI] WERRobotics Bare-Metal C/C++11", s: "Zero-Heap Embedded Kernels", u: "https://github.com/pCwOrM/WERRobotics"},
+  {g: 2, n: "[Linguistics] Güneş Dili Morpho-Semantic Engine", s: "Zenodo: 23273006 • >1.2M tok/s", u: "https://doi.org/10.5281/zenodo.23273006"},
+  {g: 2, n: "[Master Repo] Fractal Neural Synthesis", s: "Core Monorepo • Benchmarks", u: "https://github.com/pCwOrM/fractal-neural-synthesis"},
 
   // Cluster 3: CERN Zenodo Archives & Open Datasets (Purple #b18cff)
-  {g: 3, n: "[Open Dataset] WERR Open Decisions on Hugging Face", s: "Universal Procedural Decision Dataset", u: "https://huggingface.co/datasets/pCwOrM/werr_open_decisions"},
-  {g: 3, n: "[CERN Archive] WERR Engine Core Replication Bundle", s: "Zenodo Concept: 10.5281/zenodo.22939253", u: "https://doi.org/10.5281/zenodo.22939253"},
-  {g: 3, n: "[CERN Archive] Lean 4 Master Proof Suite & Gauntlet Bundle", s: "Zenodo Release: 10.5281/zenodo.22983889", u: "https://doi.org/10.5281/zenodo.22983889"},
-  {g: 3, n: "[CERN Archive] Black Hole Page Curve Unitary Archive", s: "Zenodo Release: 10.5281/zenodo.22961999", u: "https://doi.org/10.5281/zenodo.22961999"},
-  {g: 3, n: "[CERN Archive] Foundational Fractal Cognition Theory", s: "Zenodo Concept: 10.5281/zenodo.22774934", u: "https://doi.org/10.5281/zenodo.22774934"}
+  {g: 3, n: "[Open Dataset] WERR Open Decisions (Hugging Face)", s: "4,369 Records • 8.64 ms p50", u: "https://huggingface.co/datasets/pCwOrM/werr_open_decisions"},
+  {g: 3, n: "[CERN Archive] Grand Research Corpus Portal", s: "21 Verified Works • corpus.html", u: "https://pcworm.github.io/fractal-neural-synthesis/corpus.html"},
+  {g: 3, n: "[CERN Archive] Black Hole Page Curve Synthesis v5", s: "Zenodo: 10.5281/zenodo.23072120", u: "https://doi.org/10.5281/zenodo.23072120"},
+  {g: 3, n: "[CERN Archive] WERR-Pi / WERR-Log6 CUDA Suite", s: "GitHub: Lexovian/werrpi", u: "https://github.com/Lexovian/werrpi"},
+  {g: 3, n: "[CERN Archive] FNS v4.0 Replication Bundle", s: "Zenodo: 10.5281/zenodo.24495977", u: "https://doi.org/10.5281/zenodo.24495977"}
 ];
 const GCOL = ["#3cc8ff", "#f6b73c", "#3ee6a8", "#b18cff"];
 function buildCorpusList(){
@@ -5715,22 +5716,22 @@ function buildCorpusList(){
       math: "O(1) VRAM · λ < 0 (Strict Invariance)"
     },
     {
-      badge: isTr ? "SÜTUN 02 · KRİPTOGRAFİ" : "PILLAR 02 · CRYPTOGRAPHY",
+      badge: isTr ? "SÜTUN 02 · KRİPTOGRAFİ & DEFI" : "PILLAR 02 · CRYPTOGRAPHY & DEFI",
       badgeColor: "rgba(16, 185, 129, 0.15)",
       badgeBorder: "rgba(16, 185, 129, 0.3)",
       badgeTextColor: "#10b981",
-      title: isTr ? "Werracle Blok İçi EVM AI" : "Werracle Intra-Block EVM AI",
-      desc: isTr ? "Ethereum, Arbitrum ve Base akıllı kontratlarında işlem bloğu içinde 15.000 gas altında çalışan otonom risk ve likidasyon oraklı." : "Sub-cent risk liquidation oracle executing within single EVM transactions under 15,000 gas execution cost.",
-      math: "< 15,000 gas · < $0.0008 on L2"
+      title: isTr ? "Werracle, Radar v3 & OrakExecRV" : "Werracle, Radar v3 & OrakExecRV",
+      desc: isTr ? "Base L2 ve Ethereum L1 üzerinde 43 Lean 4 teoremiyle doğrulanan EIP-1153 TSTORE tasfiye çözücüsü (%6,15 gas tasarrufu) ve blok içi AI oraklı." : "EIP-1153 TSTORE atomic liquidation solver (6.15% median gas savings) and intra-block AI oracle verified by 43 Lean 4 theorems across Base L2 & Ethereum L1.",
+      math: "43 Lean 4 Theorems · EIP-1153 TSTORE (-6.15% gas)"
     },
     {
-      badge: isTr ? "SÜTUN 03 · SAF MATEMATİK" : "PILLAR 03 · PURE MATH",
+      badge: isTr ? "SÜTUN 03 · SAF MATEMATİK & GPU" : "PILLAR 03 · PURE MATH & GPU",
       badgeColor: "rgba(246, 183, 60, 0.15)",
       badgeBorder: "rgba(246, 183, 60, 0.3)",
       badgeTextColor: "#f6b73c",
-      title: isTr ? "GDT & Schönhage Sıkıştırması" : "GDT & Schönhage Compression",
-      desc: isTr ? "General Divisor Theorem (GDT) ve CrocSwap PR #226 ile birleşen -377.000 R1CS tel sıkıştırmalı dünya çarpım rekoru." : "General Divisor Theorem and world-record -377K R1CS wire reduction merged into CrocSwap production DeFi.",
-      math: "-377K R1CS wires · O(N log N · 2^{log* N})"
+      title: isTr ? "GDT v3.1, Schönhage & WERR-Log6" : "GDT v3.1, Schönhage & WERR-Log6",
+      desc: isTr ? "60 teoremli GDT v3.1.0, CrocSwap PR #226 (-377.890 tel) dünya rekoru ve tek dizüstü GPU'da 6 trilyonuncu bitte 6 temel logaritma çıkarımı." : "60-theorem GDT v3.1.0, CrocSwap PR #226 (-377,890 wires) world record, and 6-trillionth-bit 128-bit CUDA extraction of 6 fundamental logarithms.",
+      math: "-377,890 wires · 2.104e9 modexps/s (32 KB VRAM)"
     },
     {
       badge: isTr ? "SÜTUN 04 · NÖRAL & BİYOLOJİ" : "PILLAR 04 · NEURAL & BIO",
@@ -5738,17 +5739,17 @@ function buildCorpusList(){
       badgeBorder: "rgba(168, 85, 247, 0.3)",
       badgeTextColor: "#a855f7",
       title: isTr ? "WerrSoma & 158K Nöron" : "WerrSoma & 158K Connectome",
-      desc: isTr ? "Drosophila tüm beyin konnektomunun (139K biyolojik nöron, 54.5M sinaps) 158.262 nöron ve 3.99M refleks sinapslı biyo-sentetik sentezi (TR 2026/016633)." : "Procedural whole-brain Drosophila connectome (139K biological core, 54.5M synapses) synthesized into 158,262 neurons with 3.99M core reflex synapses (TR 2026/016633).",
-      math: "158,262 Neurons · 3.99M Synapses (139K Core)"
+      desc: isTr ? "Drosophila tüm beyin konnektomunun (158.262 nöron, 3.99M sinaps) 0.461 ms refleks ve 1.23 µW güçle biyo-sentetik sentezi (TR 2026/016633)." : "Procedural whole-brain Drosophila connectome (158,262 neurons, 3.99M synapses) with 0.461 ms reflex evaluation at 1.23 µW (TR 2026/016633).",
+      math: "158,262 Neurons · 3.99M Synapses · 0.461 ms"
     },
     {
       badge: isTr ? "SÜTUN 05 · FORMAL İSPAT" : "PILLAR 05 · FORMAL PROOFS",
       badgeColor: "rgba(244, 63, 94, 0.15)",
       badgeBorder: "rgba(244, 63, 94, 0.3)",
       badgeTextColor: "#f43f5e",
-      title: isTr ? "Lean 4 Doğrulama Gauntlet" : "Lean 4 Verification Gauntlet",
-      desc: isTr ? "41 makine denetimli matematiksel teorem ve kesinlikle sıfır 'sorry' eksiksizliği. GAP-Lean 4 transpilasyon mimarisi." : "41 machine-checked formal theorems with strictly zero 'sorry' placeholders and GAP-to-Lean 4 automated transpiler.",
-      math: "41 Theorems · 0 sorry · Machine-Checked"
+      title: isTr ? "Lean 4 Doğrulama Külliyatı" : "Lean 4 Verification Suite",
+      desc: isTr ? "OrakExecRV, RadarRV, GDT v3.1, GAP Phase 1–3, Collatz ve Niemeier A8³ genelinde 215+ makine doğrulamalı teorem (0 sorry, 0 özel aksiyom)." : "215+ machine-checked theorems with zero sorry and zero custom axioms across OrakExecRV, RadarRV, GDT v3.1, GAP Phase 1–3, Collatz, and Niemeier A8³.",
+      math: "215+ Theorems · 0 sorry · 0 Custom Axioms"
     }
   ];
 
@@ -5769,8 +5770,8 @@ function buildCorpusList(){
       <h3 style="font-size:clamp(1.4rem, 2.5vw, 2rem); font-weight:700; color:#fff; margin-bottom:12px;">
         ${isTr ? "Tüm Akademik Külliyat, Ön Baskılar ve Veri Setleri" : "The Grand Academic Corpus, Preprints & Datasets"}
       </h3>
-      <p style="color:var(--mist); max-width:62ch; margin:0 auto 24px; font-size:0.95rem;">
-        ${isTr ? "11 ön baskı, kalıcı Zenodo CERN DOI arşivleri, SSRN kayıtları ve KaTeX destekli araştırma laboratuvarı merkezi portalımızda canlıdır." : "Explore 11 preprints, permanent Zenodo CERN DOI records, SSRN papers, and KaTeX-powered interactive labs at our central hub."}
+      <p style="color:var(--mist); max-width:64ch; margin:0 auto 24px; font-size:0.95rem;">
+        ${isTr ? "21 doğrulanmış eser, 19 kalıcı Zenodo CERN DOI arşivi, 8 arXiv ön baskısı, 3 SSRN makalesi, IAC 2026 bildirisi ve 215+ Lean 4 teoremi merkezi portalımızda canlıdır." : "Explore 21 verified works, 19 permanent Zenodo CERN DOI records, 8 arXiv preprints, 3 SSRN papers, IAC 2026 proceedings, and 215+ Lean 4 theorems at our central hub."}
       </p>
       <div style="display:flex; justify-content:center; gap:14px; flex-wrap:wrap;">
         <a href="https://pcworm.github.io/fractal-neural-synthesis/corpus.html" target="_blank" rel="noopener" class="corpus-portal-btn">
@@ -5827,34 +5828,117 @@ function buildCorpusList(){
     scene.add(new T.Points(sg, new T.PointsMaterial({color: 0x8fa3c2, size: .05, transparent: true, opacity: .7})));
     // pulses travelling from the core out to every node
     const pulses = nodes.map((n, i) => { const m = new T.Mesh(new T.SphereGeometry(.035, 8, 6), new T.MeshBasicMaterial({color: 0xeaf4ff})); root.add(m); return {m, n, off: Math.random()}; });
-    // HTML labels
+    // HTML labels (prevent native anchor drag & distinguish tap vs drag)
     const coreLbl = document.createElement("span"); coreLbl.className = "lbl core"; coreLbl.innerHTML = 'w<span style="color:#3cc8ff">e</span><span style="color:#f6b73c">rr</span>'; box.appendChild(coreLbl);
-    nodes.forEach(n => { const a = document.createElement("a"); a.className = "lbl"; a.href = n.c.u; a.textContent = n.c.n; a.style.borderLeft = `3px solid ${GCOL[n.c.g]}`; a.tabIndex = -1; box.appendChild(a); n.el = a; });
-    let yaw = .3, pitch = .18, auto = !RM, drag = false, px = 0, py = 0;
-    box.addEventListener("pointerdown", e => { drag = true; auto = false; px = e.clientX; py = e.clientY; });
-    addEventListener("pointerup", () => drag = false);
-    box.addEventListener("pointermove", e => { if (!drag) return; const dx = e.clientX - px, dy = e.clientY - py; if (e.pointerType === "touch" && Math.abs(dy) > Math.abs(dx) * 1.2) { drag = false; return; } yaw += dx * .008; pitch = Math.max(-.6, Math.min(.8, pitch + dy * .005)); px = e.clientX; py = e.clientY; });
+    nodes.forEach(n => {
+      const a = document.createElement("a");
+      a.className = "lbl"; a.href = n.c.u; a.target = "_blank"; a.rel = "noopener";
+      a.textContent = n.c.n; a.style.borderLeft = `3px solid ${GCOL[n.c.g]}`; a.tabIndex = -1;
+      a.draggable = false;
+      a.addEventListener("dragstart", ev => ev.preventDefault());
+      a.addEventListener("click", ev => { if (movedDist > 6) ev.preventDefault(); });
+      box.appendChild(a);
+      n.el = a; n.front = null;
+    });
+
+    let yaw = .3, pitch = .18, targetYaw = .3, targetPitch = .18;
+    let velX = 0, velY = 0, auto = !RM, drag = false, activeId = null;
+    let px = 0, py = 0, startX = 0, startY = 0, movedDist = 0, lastMoveTime = 0, idleTimer = null;
+
+    function endDrag(e){
+      if (!drag) return;
+      drag = false;
+      box.classList.remove("dragging");
+      if (activeId !== null && box.hasPointerCapture && box.hasPointerCapture(activeId)) {
+        try { box.releasePointerCapture(activeId); } catch(_) {}
+      }
+      activeId = null;
+      if (!RM) {
+        clearTimeout(idleTimer);
+        idleTimer = setTimeout(() => { auto = true; }, 3500);
+      }
+    }
+
+    box.addEventListener("dragstart", e => e.preventDefault());
+    box.addEventListener("pointerdown", e => {
+      if (e.button !== undefined && e.button !== 0 && e.pointerType === "mouse") return;
+      drag = true; auto = false; clearTimeout(idleTimer);
+      activeId = e.pointerId;
+      px = startX = e.clientX; py = startY = e.clientY;
+      movedDist = 0; velX = 0; velY = 0; lastMoveTime = performance.now();
+      box.classList.add("dragging");
+      if (e.pointerType !== "touch" && box.setPointerCapture) {
+        try { box.setPointerCapture(e.pointerId); } catch(_) {}
+      }
+    });
+    box.addEventListener("pointermove", e => {
+      if (!drag || (activeId !== null && e.pointerId !== activeId)) return;
+      const dx = e.clientX - px, dy = e.clientY - py;
+      movedDist += Math.hypot(dx, dy);
+      if (e.pointerType === "touch" && movedDist < 14 && Math.abs(e.clientY - startY) > Math.abs(e.clientX - startX) * 1.4) {
+        endDrag(e);
+        return;
+      }
+      const now = performance.now();
+      const dt = Math.max(8, now - lastMoveTime);
+      const scale = e.pointerType === "touch" ? .0075 : .0065;
+      const dYaw = dx * scale, dPitch = dy * (scale * 0.75);
+      targetYaw += dYaw;
+      targetPitch = Math.max(-.72, Math.min(.78, targetPitch + dPitch));
+      velX = (dYaw / dt) * 16;
+      velY = (dPitch / dt) * 16;
+      px = e.clientX; py = e.clientY; lastMoveTime = now;
+    });
+    box.addEventListener("pointerup", endDrag);
+    box.addEventListener("pointercancel", endDrag);
+    box.addEventListener("lostpointercapture", endDrag);
+    addEventListener("pointerup", endDrag);
+
     function size(){ const w = box.clientWidth, h = box.clientHeight; renderer.setSize(w, h, false); cam.aspect = w / h; cam.fov = w < 600 ? 62 : 45; cam.updateProjectionMatrix(); }
     size(); new ResizeObserver(size).observe(box);
     let vis = true; new IntersectionObserver(es => vis = es[0].isIntersecting).observe(box);
-    const v = new T.Vector3();
+    const v = new T.Vector3(), tmpW = new T.Vector3(), corePos = new T.Vector3(0, -.75, 0);
     function place(el, p3){
       v.copy(p3).applyMatrix4(root.matrixWorld).project(cam);
       const X = (v.x + 1) / 2 * box.clientWidth, Y = (1 - v.y) / 2 * box.clientHeight;
-      el.style.transform = `translate(${X}px, ${Y}px) translate(-50%, -150%)`;
+      el.style.transform = `translate3d(${X.toFixed(1)}px, ${Y.toFixed(1)}px, 0) translate(-50%, -150%)`;
       return v.z;
     }
     (function loop(now){
       if (vis && !document.hidden){
-        if (auto) yaw += .0016;
+        if (drag) {
+          if (now - lastMoveTime > 40) { velX *= 0.85; velY *= 0.85; }
+        } else {
+          if (Math.abs(velX) > 0.0002 || Math.abs(velY) > 0.0002) {
+            targetYaw += velX;
+            targetPitch = Math.max(-.72, Math.min(.78, targetPitch + velY));
+            velX *= 0.93; velY *= 0.90;
+          } else if (auto) {
+            targetYaw += .0016;
+          }
+        }
+        yaw += (targetYaw - yaw) * 0.16;
+        pitch += (targetPitch - pitch) * 0.16;
         root.rotation.y = yaw; root.rotation.x = pitch;
+        root.updateMatrixWorld();
         core.rotation.y = now / 2400; core.rotation.x = now / 3600;
         const R = box.clientWidth < 600 ? 10.5 : 9;
         cam.position.set(0, 1.2, R); cam.lookAt(0, 0, 0);
         pulses.forEach(q => { const f = ((now / 2600) + q.off) % 1; q.m.position.set(q.n.pos.x * f, q.n.pos.y * f, q.n.pos.z * f); });
         renderer.render(scene, cam);
-        place(coreLbl, new T.Vector3(0, -.75, 0));
-        nodes.forEach(n => { place(n.el, n.pos); const wz = n.pos.clone().applyMatrix4(root.matrixWorld).z; const front = wz > .6 || n.el.matches(':hover'); n.el.style.opacity = front ? 1 : 0; n.el.style.pointerEvents = front ? 'auto' : 'none'; n.el.style.zIndex = front ? 2 : 1; n.mesh.scale.setScalar(front ? 1.25 : .85); });
+        place(coreLbl, corePos);
+        nodes.forEach(n => {
+          tmpW.copy(n.pos).applyMatrix4(root.matrixWorld);
+          const front = tmpW.z > .45;
+          if (front) place(n.el, n.pos);
+          if (n.front !== front) {
+            n.front = front;
+            n.el.style.opacity = front ? '1' : '0';
+            n.el.style.pointerEvents = front ? 'auto' : 'none';
+            n.el.style.zIndex = front ? '2' : '1';
+            n.mesh.scale.setScalar(front ? 1.25 : .85);
+          }
+        });
       }
       requestAnimationFrame(loop);
     })(0);
