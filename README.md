@@ -305,6 +305,22 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
 
 ---
 
+## 🔬 Ecosystem Lean 4 Proof Registry (`werr.lean_registry`)
+
+`werr` ships an embedded, machine-checked registry of the Dagli Lab / WERR Lean 4 proof corpus (`10 suites · 63 files · 764 verified theorems/lemmas · 0 sorry`):
+
+```python
+from werr import list_verified_suites, find_theorems, verify_zero_sorry_corpus
+
+suites = list_verified_suites()
+matches = find_theorems("orbit", limit=10)
+status = verify_zero_sorry_corpus()  # {"total_theorems": 764, "total_real_sorry": 0, ...}
+```
+
+See [docs/LEAN4_ECOSYSTEM_PROOFS.md](docs/LEAN4_ECOSYSTEM_PROOFS.md) for the full suite breakdown.
+
+---
+
 ## ⚖️ License & Intellectual Property
 
 * **Kaggle / Google Gemma 4 Competition Apache 2.0 Exception ([`gemma4_swe_agent/`](gemma4_swe_agent/)):** All code, declarative ADK YAML configurations, dual-process routing implementations, verification bridges, and tests inside [`gemma4_swe_agent/`](gemma4_swe_agent/), together with the Competition interfaces required to reproduce our **Google - The Gemma 4 Developer Agent Paper Track** submission ([DOI: `10.34740/kaggle/w/125932`](https://doi.org/10.34740/kaggle/w/125932)), are explicitly dual-licensed **without commercial use restriction** under the OSI-approved **[Apache License, Version 2.0](gemma4_swe_agent/LICENSE)** (see [`LICENSE`](LICENSE) Additional Use Grant Section 4).

@@ -1,0 +1,17 @@
+# Canonical Lean 4 Verified Theorem Registry (`0 sorry` Ecosystem)
+
+- **Generated (UTC):** `2026-12-03T02:20:22.998026+00:00`
+- **Verified Suites:** `10` · **Files:** `63` · **Total Kernel-Checked Theorems/Lemmas:** **`764`** · **Real `sorry` Count:** **`0`**
+
+| Suite | Formalization Scope | Files | Theorems | Repository | Archive / arXiv |
+| :--- | :--- | :---: | :---: | :--- | :--- |
+| `schonhage-tensor` | Schönhage Trilinear Tensor Carrier Compression | 30 | **397** | [pCwOrM/integer-mult-bounds](https://github.com/pCwOrM/integer-mult-bounds) | `10.5281/zenodo.23232541` · `arXiv:2610.14263` |
+| `gap-lean4-phase1-2` | GAP -> Lean 4 Computational Group Theory (Phase 1-2, v0.2.0) | 8 | **75** | [pCwOrM/gap-lean4-port](https://github.com/pCwOrM/gap-lean4-port) | `10.5281/zenodo.23045504` · `arXiv:2609.38492` |
+| `gap-lean4-phase3` | GAP -> Lean 4 Permutation Group Orders & Orbit-Stabilizer (Phase 3, v0.3.0) | 9 | **115** | [Lexovian/gap-lean4-port](https://github.com/Lexovian/gap-lean4-port) | `10.5281/zenodo.24448459` · `arXiv:submit/8416655 [cs.LO]` |
+| `general-divisor-theorem` | General Divisor Theorem (GDT v3.1.0) & Bidirectional Equivalence | 10 | **82** | [pCwOrM/general-divisor-theorem](https://github.com/pCwOrM/general-divisor-theorem) | `10.5281/zenodo.24663045` · `arXiv:submit/8445788 [cs.LO]` |
+| `holomorphic-collatz` | Holomorphic Collatz Dynamics & 2-Adic Parity Barrier | 1 | **20** | [pCwOrM/hermes-verifiable-math](https://github.com/pCwOrM/hermes-verifiable-math) | `10.5281/zenodo.24060394` · `arXiv:2611.11641 [cs.LO]` |
+| `werracle-fixedpoint` | Werracle Procedural Boundary, ZMod 9 & Q16.16 Fixed-Point Safety | 1 | **41** | [pCwOrM/werracle](https://github.com/pCwOrM/werracle) | `10.5281/zenodo.22983889` · `arXiv:2609.33066 [cs.AI, cs.LO]` |
+| `niemeier-a8-moonshine` | 24D Niemeier Lattice A8^3, K3 Hodge Duality & Umbral Moonshine | 1 | **15** | [pCwOrM/niemeier-a8-umbral-moonshine](https://github.com/pCwOrM/niemeier-a8-umbral-moonshine) | `10.5281/zenodo.23324067` · `Zenodo Archival` |
+| `gunes-dili` | Gunes Dili Deterministic Morpho-Semantic Tokenization | 1 | **8** | [pCwOrM/gunes-dili](https://github.com/pCwOrM/gunes-dili) | `10.5281/zenodo.23273006` · `arXiv:submit/8248674` |
+| `werredur-horizon` | WerreduR Procedural Fractal Pedagogy & Horizon Complementarity | 1 | **7** | [jesmaat/WerreduR](https://github.com/jesmaat/WerreduR) | `10.5281/zenodo.23128224` · `Preprint` |
+| `werr-pitch-tracker` | WERR Pitch Tracker: MatchRV Monotonicity & Rational Safety | 1 | **4** | [pCwOrM/werr-pitch-tracker](https://github.com/pCwOrM/werr-pitch-tracker) | `GitHub Verified` · `Repository Formal Spec` |

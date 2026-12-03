@@ -44,6 +44,13 @@ from werr.modular_algebra import (
     neutralize_modular_perturbation,
     verify_gap0331_invariants,
 )
+from werr.lean_registry import (
+    load_lean_registry,
+    list_verified_suites,
+    get_suite,
+    find_theorems,
+    verify_zero_sorry_corpus,
+)
 
 __version__ = "0.5.2"
 __all__ = [
@@ -79,4 +86,10 @@ __all__ = [
     "is_resonant_subideal_i3",
     "neutralize_modular_perturbation",
     "verify_gap0331_invariants",
+    # Canonical 10-Suite Zero-Sorry Lean 4 Registry
+    "load_lean_registry",
+    "list_verified_suites",
+    "get_suite",
+    "find_theorems",
+    "verify_zero_sorry_corpus",
 ]
