@@ -177,4 +177,4 @@ To maintain unimpeachable academic integrity, all simulation artifacts, logs, an
 3. **Universal Fractal Natural Language Decision Map (Paper 3 / WERR):**  
    *Preprint:* [10.5281/zenodo.22939253](https://doi.org/10.5281/zenodo.22939253) &bull; *arXiv:* [2609.25498](https://arxiv.org/abs/2609.25498) &bull; *GitHub:* [`pCwOrM/werr`](https://github.com/pCwOrM/werr)
 4. **Werracle EVM AI Oracle:**  
-   *Zenodo:* [10.5281/zenodo.22942599](https://doi.org/10.5281/zenodo.22942599) &bull; *GitHub:* [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle)
+   *Zenodo:* [10.5281/zenodo.24732862](https://doi.org/10.5281/zenodo.24732862) &bull; *GitHub:* [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle)
