@@ -45,24 +45,29 @@ def get_suite(suite_id: str) -> Optional[Dict[str, Any]]:
     return None
 
 
-def find_theorems(query: str, limit: int = 25) -> List[Dict[str, str]]:
-    """Search verified Lean 4 theorem/lemma names across all 10 suites."""
+def find_theorems(query: str, limit: int = 25, include_external: bool = True) -> List[Dict[str, str]]:
+    """Search verified Lean 4 theorem/lemma names across all suites (and external MIT references)."""
     q = query.strip().lower()
     if not q:
         return []
     reg = load_lean_registry()
     hits: List[Dict[str, str]] = []
-    for s in reg.get("suites", []):
-        for thm in s.get("all_theorems", []):
-            if q in thm.lower():
-                hits.append({
-                    "suite_id": s["id"],
-                    "theorem": thm,
-                    "repo": s["repo"],
-                    "doi": s["doi"],
-                })
-                if len(hits) >= limit:
-                    return hits
+    pools = [("dagli-lab", reg.get("suites", []))]
+    if include_external:
+        pools.append(("external-mit", reg.get("external_reference_suites", [])))
+    for source, suite_list in pools:
+        for s in suite_list:
+            for thm in s.get("all_theorems", []):
+                if q in thm.lower():
+                    hits.append({
+                        "suite_id": s["id"],
+                        "theorem": thm,
+                        "repo": s["repo"],
+                        "doi": s["doi"],
+                        "source": source,
+                    })
+                    if len(hits) >= limit:
+                        return hits
     return hits
 
 
@@ -70,11 +75,14 @@ def verify_zero_sorry_corpus() -> Dict[str, Any]:
     """Verify that all registered suites report zero unproven sorry holes."""
     reg = load_lean_registry()
     suites = reg.get("suites", [])
-    failing = [s["id"] for s in suites if s.get("real_sorry_files")]
+    ext_suites = reg.get("external_reference_suites", [])
+    failing = [s["id"] for s in suites + ext_suites if s.get("real_sorry_files")]
     return {
         "total_suites": len(suites),
         "total_files": reg.get("total_files", 0),
         "total_verified_theorems": reg.get("total_verified_theorems", 0),
+        "external_reference_theorems": reg.get("external_reference_theorems", 0),
+        "total_searchable_theorems": reg.get("total_searchable_theorems", reg.get("total_verified_theorems", 0)),
         "zero_sorry_verified": (len(failing) == 0) and bool(reg.get("zero_sorry_verified")),
         "failing_suites": failing,
     }

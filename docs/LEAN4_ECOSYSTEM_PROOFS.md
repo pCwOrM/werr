@@ -1,7 +1,10 @@
 # Canonical Lean 4 Verified Theorem Registry (`0 sorry` Ecosystem)
 
-- **Generated (UTC):** `2026-12-03T02:20:22.998026+00:00`
-- **Verified Suites:** `10` · **Files:** `63` · **Total Kernel-Checked Theorems/Lemmas:** **`764`** · **Real `sorry` Count:** **`0`**
+- **Generated (UTC):** `2026-12-03T03:00:06.102969+00:00`
+- **Dagli Lab Original Suites:** `10` · **Files:** `63` · **Kernel-Checked Theorems/Lemmas:** **`764`** · **Real `sorry` Count:** **`0`**
+- **External MIT Reference Suites (Mathlib v4.36.0):** `1` · **Files:** `37` · **Theorems/Lemmas:** **`659`** · **Total Searchable Index:** **`1423`**
+
+## Dagli Lab / WERR Original Suites
 
 | Suite | Formalization Scope | Files | Theorems | Repository | Archive / arXiv |
 | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -15,3 +18,9 @@
 | `gunes-dili` | Gunes Dili Deterministic Morpho-Semantic Tokenization | 1 | **8** | [pCwOrM/gunes-dili](https://github.com/pCwOrM/gunes-dili) | `10.5281/zenodo.23273006` · `arXiv:submit/8248674` |
 | `werredur-horizon` | WerreduR Procedural Fractal Pedagogy & Horizon Complementarity | 1 | **7** | [jesmaat/WerreduR](https://github.com/jesmaat/WerreduR) | `10.5281/zenodo.23128224` · `Preprint` |
 | `werr-pitch-tracker` | WERR Pitch Tracker: MatchRV Monotonicity & Rational Safety | 1 | **4** | [pCwOrM/werr-pitch-tracker](https://github.com/pCwOrM/werr-pitch-tracker) | `GitHub Verified` · `Repository Formal Spec` |
+
+## External MIT Reference Suites (Upstream Libraries)
+
+| Suite | Scope | Files | Theorems | Upstream Repository | License / Toolchain |
+| :--- | :--- | :---: | :---: | :--- | :--- |
+| `lean-geometry-pde` | Lorentzian Geometry, Sobolev Spaces (H^1 -> L^6, Poincare, Trace) & Wave Decay (Mathlib v4.36.0) | 37 | **659** | [richardsondx/lean-geometry-pde](https://github.com/richardsondx/lean-geometry-pde) | `MIT` · `leanprover/lean4:v4.36.0` |
