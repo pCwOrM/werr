@@ -35,7 +35,7 @@
 </div>
 
 <p align="center">
-  <img src="assets/demo.gif" alt="WERR Zero-Memory Reflex Engine Demo" width="820" />
+  <img src="assets/demo.gif" alt="WERR Constant-Storage Reflex Engine Demo" width="820" />
 </p>
 
 ## ⚡ 30-Second Quick Start
@@ -196,7 +196,7 @@ WERR serves as the foundational mathematical engine across a tri-fold architectu
                           ┌─────────────────────────────┐
                           │            WERR             │
                           │   Core Mathematical Engine  │
-                          │  Zero-Memory System-1 Reflex │
+                          │  Constant-Storage System-1 Reflex │
                           └──────────────┬──────────────┘
                                          │
                  ┌───────────────────────┴───────────────────────┐
@@ -222,7 +222,7 @@ If you cite or replicate this research in scientific publications, please use th
 ```bibtex
 @software{dagli2026werr,
   author       = {Dagli, Volkan and Dagli, Zerrin and Dagli, Daghan},
-  title        = {{werr: Zero-Memory Fractal System-One Decision Engine (Waves & Errors)}},
+  title        = {{werr: Constant-Storage Fractal System-One Decision Engine (Waves & Errors)}},
   month        = oct,
   year         = 2026,
   publisher    = {Zenodo},
@@ -251,7 +251,7 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
 | **02** | **Paper 2: OED** | Orbital Error Dynamics: Boundary Surfing, Cauchy Escape & Adaptive Gradient Gating (v4.0) | [**`10.5281/zenodo.22896855`**](https://doi.org/10.5281/zenodo.22896855) | [`10.5281/zenodo.24642180`](https://doi.org/10.5281/zenodo.24642180) | [`arXiv:2609.30115`](https://arxiv.org/abs/2609.30115) (`v2: submit/8443161`) • [🤗 HF Paper](https://huggingface.co/papers/2609.30115) • `TR 2026/016285` | [`pCwOrM/fractal-neural-synthesis`](https://github.com/pCwOrM/fractal-neural-synthesis) |
 | **03** | **Paper 3: WERR Map (v3.0)** | Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage Across Heterogeneous Domains | [**`10.5281/zenodo.22867425`**](https://doi.org/10.5281/zenodo.22867425) | [`10.5281/zenodo.24664572`](https://doi.org/10.5281/zenodo.24664572) | [`arXiv:2609.25498`](https://arxiv.org/abs/2609.25498) • [🤗 HF Paper](https://huggingface.co/papers/2609.25498) • [🤗 HF Dataset](https://huggingface.co/datasets/pCwOrM/werr_open_decisions) | [`pCwOrM/werr`](https://github.com/pCwOrM/werr) • [`pCwOrM/answerr`](https://github.com/pCwOrM/answerr) |
 | **04** | **Paper 4: Werracle** | Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance & Formal Models (v2.0) | [**`10.5281/zenodo.22942598`**](https://doi.org/10.5281/zenodo.22942598) | [`10.5281/zenodo.24732862`](https://doi.org/10.5281/zenodo.24732862) | [`arXiv:2609.30719`](https://arxiv.org/abs/2609.30719) • [**SSRN: 7626279**](https://papers.ssrn.com/abstract=7626279) • [🤗 HF Paper](https://huggingface.co/papers/2609.30719) | [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) • [`pCwOrM/werrealm`](https://github.com/pCwOrM/werrealm) |
-| **05** | **Paper 5: Formal Lean 4** | Zero-Storage Procedural Synthesis: Lean 4 Verification & 40-Core Validation (v2) | [**`10.5281/zenodo.22974543`**](https://doi.org/10.5281/zenodo.22974543) | [`10.5281/zenodo.22983889`](https://doi.org/10.5281/zenodo.22983889) | [`arXiv:2609.33066`](https://arxiv.org/abs/2609.33066) • [🤗 HF Paper](https://huggingface.co/papers/2609.33066) • **Lean 4 (`10 Theorems, 0 sorry`)** | [`pCwOrM/werr`](https://github.com/pCwOrM/werr) • [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) |
+| **05** | **Paper 5: Formal Lean 4** | Constant-Storage Procedural Synthesis: Lean 4 Verification & 40-Core Validation (v2) | [**`10.5281/zenodo.22974543`**](https://doi.org/10.5281/zenodo.22974543) | [`10.5281/zenodo.22983889`](https://doi.org/10.5281/zenodo.22983889) | [`arXiv:2609.33066`](https://arxiv.org/abs/2609.33066) • [🤗 HF Paper](https://huggingface.co/papers/2609.33066) • **Lean 4 (`10 Theorems, 0 sorry`)** | [`pCwOrM/werr`](https://github.com/pCwOrM/werr) • [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) |
 | **06** | **Paper 6: GAP-Lean4** | Machine-Checked Computational Group Theory: Schreier-Sims & BSGS Sifting (v1) | [**`10.5281/zenodo.23045503`**](https://doi.org/10.5281/zenodo.23045503) | [`10.5281/zenodo.23045504`](https://doi.org/10.5281/zenodo.23045504) | [`arXiv:2609.38492`](https://arxiv.org/abs/2609.38492) • [🤗 HF Paper](https://huggingface.co/papers/2609.38492) • **Lean 4 (`35 Theorems, 0 sorry`)** | [`pCwOrM/gap-lean4-port`](https://github.com/pCwOrM/gap-lean4-port) |
 | **07** | **Paper 7: Black Hole v5** | Unitary Black Hole Page Curve via Dynamical Horizon Orbifolds & GKP Stabilizers (v5) | [**`10.5281/zenodo.22961999`**](https://doi.org/10.5281/zenodo.22961999) | [`10.5281/zenodo.23072120`](https://doi.org/10.5281/zenodo.23072120) | `S(t=1) = 0.00` · `Tr(ρ²) = 1.00` · `R² = 0.9822` · **573× Stress Quench** • **Lean 4 (`10 Theorems`)** | [`pCwOrM/fractal-neural-synthesis`](https://github.com/pCwOrM/fractal-neural-synthesis) • [`pCwOrM/werr`](https://github.com/pCwOrM/werr) |
 | **08** | **Paper 8: WerrSoma** | Bio-Synthetic Neuromorphic Interfacing with 158K-Neuron *Drosophila* Connectome (v2) | [**`10.5281/zenodo.22996625`**](https://doi.org/10.5281/zenodo.22996625) | [`10.5281/zenodo.23072929`](https://doi.org/10.5281/zenodo.23072929) | `arXiv:submit/8161759` • [Live 3D Portal (`werrsoma.answerr.me`)](https://werrsoma.answerr.me/) • `TR 2026/016633` | [`Lexovian/WerrSoma`](https://github.com/Lexovian/WerrSoma) |

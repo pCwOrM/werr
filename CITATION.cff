@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, formal proofs, or empirical datasets in your research, please cite our canonical works below."
 type: software
-title: "WERR: Zero-Memory Procedural System-1 Decision Engine via Polynomial Escape Dynamics"
-abstract: "Deterministic, zero-storage System-1 reflex decision engine synthesizing typed decisions (noul, choice, score) from 24-byte complex polynomial boundary seeds and ZMod 9 principal ideal invariants."
+title: "WERR: Constant-Storage Procedural System-1 Decision Engine via Polynomial Escape Dynamics"
+abstract: "Deterministic, constant-storage System-1 reflex decision engine synthesizing typed decisions (noul, choice, score) from 24-byte complex polynomial boundary seeds and ZMod 9 principal ideal invariants."
 authors:
   - family-names: "Dagli"
     given-names: "Volkan"
@@ -41,7 +41,7 @@ identifiers:
 keywords:
   - "procedural boundary dynamics"
   - "polynomial escape dynamics"
-  - "zero-storage neural synthesis"
+  - "constant-storage neural synthesis"
   - "lean4 formal verification"
   - "on-chain ai oracle"
   - "werr"
