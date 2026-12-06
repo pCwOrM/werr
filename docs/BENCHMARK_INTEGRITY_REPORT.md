@@ -1,4 +1,4 @@
-# Benchmark Governance, Queue Integrity, and the Zero-Memory Paradigm
+# Benchmark Governance, Queue Integrity, and the Constant-Storage Paradigm
 ## An Academic & Empirical Report on Evaluation Dynamics Across JevBench v1.2 and v1.3
 
 > **Author:** Volkan Dagli (pCwOrM Research)  
@@ -11,7 +11,7 @@
 
 ### Abstract
 
-Benchmark integrity is the bedrock of open-source artificial intelligence. When novel paradigms challenge prevailing industry assumptions—specifically demonstrating that discrete System-1 classification and decision tasks can be resolved with deterministic zero-memory mathematical engines rather than multi-billion parameter neural models—benchmark evaluation must adhere to strict, reproducible, and temporally frozen standards. 
+Benchmark integrity is the bedrock of open-source artificial intelligence. When novel paradigms challenge prevailing industry assumptions—specifically demonstrating that discrete System-1 classification and decision tasks can be resolved with deterministic constant-storage mathematical engines rather than multi-billion parameter neural models—benchmark evaluation must adhere to strict, reproducible, and temporally frozen standards. 
 
 This technical report documents the empirical evaluation of the **Werr** decision engine across JevBench v1.2 and prospective v1.3 specifications, addresses the methodological implications of shifting evaluation criteria while active submissions are queued, and demonstrates that Werr maintains state-of-the-art edge decision efficiency under both formulations.
 
@@ -24,7 +24,7 @@ Commercial cloud LLM infrastructure operates on a paradigm where every discrete 
 - Latencies ranging from 500 ms to 4,000 ms.
 - Ongoing API token costs ($0.01 to $1.00+ per 1,000 inferences).
 
-Werr was designed to provide an alternative: a **zero-memory (< 24 bytes seed), deterministic mathematical decision engine** executing numerical polynomial escape iterations along procedural boundary cusps on commodity CPUs in **sub-5 milliseconds** with **zero ongoing token cost ($0.0000)** and zero external cloud dependency.
+Werr was designed to provide an alternative: a **constant-storage (< 24 bytes seed), deterministic mathematical decision engine** executing numerical polynomial escape iterations along procedural boundary cusps on commodity CPUs in **sub-5 milliseconds** with **zero ongoing token cost ($0.0000)** and zero external cloud dependency.
 
 When evaluated on the public JevBench benchmark suite (231 tasks across Easy, Original, and Hard tiers), Werr demonstrated that edge heuristics and phase-resonance dynamics achieve competitive classification accuracy while operating orders of magnitude faster and at zero cost.
 
@@ -111,6 +111,6 @@ For full details on tokenization boundary calibration, phrase bonuses, and ablat
 
 ### 5. Conclusion & The Path Forward for Open Science
 
-Benchmarks exist to uncover truth, not to preserve artificial moats. Moving evaluation goalposts while an unorthodox architecture is queued does not weaken open source; it merely highlights the disruptive necessity of lightweight, zero-memory mathematical decision engines.
+Benchmarks exist to uncover truth, not to preserve artificial moats. Moving evaluation goalposts while an unorthodox architecture is queued does not weaken open source; it merely highlights the disruptive necessity of lightweight, constant-storage mathematical decision engines.
 
 Werr stands fully verified, mathematically documented, and open for academic research under the Business Source License 1.1 (BSL 1.1). We welcome independent replication by the global machine learning community.

@@ -127,7 +127,7 @@ All results from this optimization pass have been cryptographically sealed with 
 ## 7. Conclusion & Deployment Guidelines
 
 1. **Zero Weight Inflation:** The total model coordinate seed remains strictly **24 Bytes** (`cx`, `cy`, `zoom`). No neural weights or floating-point tensors were added.
-2. **Zero Memory Footprint:** Memory allocation remains **0 Bytes GPU VRAM** and $< 15$ MB process RSS.
+2. **Constant-Storage Footprint:** Memory allocation remains **0 Bytes GPU VRAM** and $< 15$ MB process RSS.
 3. **Reproducibility Command:**
    ```bash
    python scratch/sealed_benchmarks/run_complete_gauntlet_rebenchmark.py

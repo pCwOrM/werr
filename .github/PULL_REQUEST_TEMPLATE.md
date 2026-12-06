@@ -9,7 +9,7 @@
 - [ ] `python -m unittest discover tests -v` passes completely.
 - [ ] Isolated WindTunnel WebMCP benchmark passes: `python -m unittest tests.test_windtunnel_webmcp_isolated -v`
 - [ ] Isolated Jevenator 2 visual benchmark passes: `python -m unittest tests.test_jevenator2_isolated -v`
-- [ ] Zero-memory guarantee verified (0 Bytes VRAM, 24-Byte coordinate seed preserved).
+- [ ] Constant-storage guarantee verified (0 Bytes VRAM, 24-Byte coordinate seed preserved).
 - [ ] Air-gapped isolation maintained (no mandatory external internet calls).
 
 ## 📦 Component Checklist

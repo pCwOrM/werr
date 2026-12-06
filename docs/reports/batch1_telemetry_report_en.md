@@ -80,4 +80,4 @@ OVERALL AGGREGATE  | 223  |        63.7%         |      94.6%       | +30.9% (Hi
 ============================================================================================
 ```
 
-> **Scientific Insight:** The most profound finding of the 1st Wave was that while a monolithic coordinate collapsed to near coin-flip performance in financial risk (35.0%) and game combat (40.0%), the Auto-Seed Router instantly propelled them to **100.0%** and **95.0%** accuracy respectively. Overall aggregate accuracy leaped from **63.7% to 94.6% (+30.9% net gain)**, empirically validating the zero-memory System-One multi-domain concept for the first time.
+> **Scientific Insight:** The most profound finding of the 1st Wave was that while a monolithic coordinate collapsed to near coin-flip performance in financial risk (35.0%) and game combat (40.0%), the Auto-Seed Router instantly propelled them to **100.0%** and **95.0%** accuracy respectively. Overall aggregate accuracy leaped from **63.7% to 94.6% (+30.9% net gain)**, empirically validating the constant-storage System-One multi-domain concept for the first time.

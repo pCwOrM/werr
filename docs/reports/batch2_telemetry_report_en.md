@@ -29,7 +29,7 @@ To prevent duplicate samples following the initial 1–20 baseline runs, the **B
 | **Total Execution Duration** | **3.21 seconds** |
 | **Mean Inference Latency** | **7.734 ms / decision** |
 | **Approval Rate (Allowed: True)** | **47 / 100 (47.0%)** |
-| **Tensor Memory Footprint** | **0 Bytes (True Zero-Memory CPU Execution)** |
+| **Tensor Memory Footprint** | **0 Bytes (True Constant-Storage CPU Execution)** |
 
 ### Decision Distributions
 - **Route Pipeline Distribution (`route`):**  

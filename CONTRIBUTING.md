@@ -1,6 +1,6 @@
 # Contributing to WERR
 
-Thank you for your interest in contributing to **WERR (Waves & Errors)** — the open-source zero-memory, machine-native System-One fractal decision engine!
+Thank you for your interest in contributing to **WERR (Waves & Errors)** — the open-source constant-storage, machine-native System-One fractal decision engine!
 
 We welcome contributions ranging from edge optimizers, hardware porting (C/Rust/EVM), and new domain gates to empirical benchmark replications and documentation enhancements.
 
@@ -10,7 +10,7 @@ We welcome contributions ranging from edge optimizers, hardware porting (C/Rust/
 
 WERR operates under strict foundational contracts. Any proposed pull request must adhere to these non-negotiables:
 
-1. **Zero-Memory Tensor Contract:** Core decision loops must NOT allocate persistent multi-megabyte matrix weights or tensor parameter arrays. Coordinates are parameterized by a 24-byte tuple $\Theta = (c_x, c_y, \text{zoom})$.
+1. **Constant-Storage Tensor Contract:** Core decision loops must NOT allocate persistent multi-megabyte matrix weights or tensor parameter arrays. Coordinates are parameterized by a 24-byte tuple $\Theta = (c_x, c_y, \text{zoom})$.
 2. **Sub-Millisecond Execution:** Edge reflexes and domain gates must execute in low-millisecond/sub-millisecond timeframes on commodity CPU architectures.
 3. **Deterministic Reproducibility:** Given identical state inputs and coordinate seeds, decisions must evaluate identically across all platforms and operating systems.
 4. **Strict Air-Gap Capability:** The core engine must function with zero network access and zero external cloud dependencies.

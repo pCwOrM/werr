@@ -29,7 +29,7 @@
 | **Toplam Çalışma Süresi** | **3.21 saniye** |
 | **Ortalama Karar Gecikmesi (Latency)** | **7.734 ms / karar** |
 | **Onaylanan Kararlar (Allowed: True)** | **47 / 100 (%47.0)** |
-| **Bellek Tüketimi (VRAM/RAM)** | **0 Byte** (True Zero-Memory) |
+| **Bellek Tüketimi (VRAM/RAM)** | **0 Byte** (True Constant-Storage) |
 
 ### Karar Dağılımları
 - **Rota Dağılımı (`route`):**  

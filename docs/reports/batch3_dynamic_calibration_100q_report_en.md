@@ -34,7 +34,7 @@ In v0.2.2, 4 architectural improvements across 10 subcategories (100 scenarios) 
 | **Total Scenarios Evaluated** | **100 / 100** | 100 | Complete |
 | **Total Runtime** | **2.85 seconds** | < 10 s | Optimal |
 | **Average Decision Latency** | **8.406 ms / decision** | < 10.0 ms | **Passed** |
-| **Tensor Memory (VRAM)** | **0 Bytes** | Strict Zero-Memory | Preserved |
+| **Tensor Memory (VRAM)** | **0 Bytes** | Strict Constant-Storage | Preserved |
 | **Processed Calibration Samples** | 100 samples | 100 samples | Full Convergence |
 | **Adversarial Trap Selection** | **0% (0 / 10)** | < 5% | **Perfect** |
 | **MariaDB Total Decisions** | **1090** (+100 new) | - | Synchronized |

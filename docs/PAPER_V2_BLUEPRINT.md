@@ -77,7 +77,7 @@ Submitting as **v2 (`arXiv:2609.25498v2`)** on the existing arXiv identifier is 
   *Where $\alpha = 0.50$, $\beta = 0.15$, $\lambda = 0.10$.*
 * **Impact:** Dynamically forces a supercritical pitchfork bifurcation that opens up the decision boundary in borderline cases, resolving deadlocks deterministically.
 
-### Breakthrough 3: Tesla 3-6-9 Harmonic Resonance & Acceleration
+### Breakthrough 3: Z/9Z Modular Residue Ring Harmonic Resonance & Acceleration
 * **Discovery:** Evaluating the fractal grid at $36 \times 36$ with $36$ max escape iterations aligns with the $3\text{--}6\text{--}9$ digital root harmonic resonance ($3+6=9$).
 * **Empirical Validation:**
   - $64 \times 64$ grid (50 iters): $24.7\text{ ms}$ / decision.
@@ -98,7 +98,7 @@ Submitting as **v2 (`arXiv:2609.25498v2`)** on the existing arXiv identifier is 
 ### Table 1: Comprehensive Public Benchmark Suite (231 Items)
 Evaluated across JevBench v1.3 + v1.4 Public Splits (`easy`, `original`, `hard`):
 
-| Metric | Werr v0.4 (Baseline) | Werr v0.5 (Tripod + Tesla 369) | Delta / Significance |
+| Metric | Werr v0.4 (Baseline) | Werr v0.5 (Tripod + Z/9Z Modular Residue Ring) | Delta / Significance |
 |---|---|---|---|
 | **VRAM Allocated** | 0 Bytes | **0 Bytes** | Invariant |
 | **Network Outbound** | 0 Calls | **0 Calls** | 100% Air-Gapped |
@@ -123,12 +123,12 @@ Testing whether procedural fractal boundaries benefit from multi-domain gates:
 ## 4. Paper v2 Section-by-Section Update Plan for `paper/main.tex`
 
 1. **Title & Abstract:**
-   - Update version tag and highlight the Multi-Scale Harmonic Tripod, Pitchfork Bifurcation Operator, and Tesla 369 Acceleration.
+   - Update version tag and highlight the Multi-Scale Harmonic Tripod, Pitchfork Bifurcation Operator, and Z/9Z Modular Residue Ring Acceleration.
    - Emphasize the transition from early heuristic prototypes to the 100% pure mathematical, air-gapped fractal kernel.
 2. **Section 3 (Mathematical Architecture):**
    - Add **Subsection 3.4**: *The Multi-Scale Harmonic Tripod ($\mathcal{Z}$-triad zoom fusion)* with formal convex combination equations.
    - Add **Subsection 3.5**: *Supercritical Pitchfork Bifurcation Operator for Deadlock Disambiguation*.
-   - Add **Subsection 3.6**: *Harmonic Resonant Grid Discretization (Tesla 3-6-9 Root Dynamics)*.
+   - Add **Subsection 3.6**: *Harmonic Resonant Grid Discretization (Z/9Z Modular Residue Ring Root Dynamics)*.
 3. **Section 4 (Empirical Evaluation):**
    - Replace legacy calibrated engine mentions with clean `WerrLocalAdapter` and `WerrEngine`.
    - Insert Table 1 (Public 231-Item Strict Invariant Pass) and Table 2 (Domainless vs Multi-Domain).

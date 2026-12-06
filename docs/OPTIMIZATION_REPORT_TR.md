@@ -17,7 +17,7 @@ Ana hedefler şunlardı:
 1. Kalibre edilmiş puanlama motorundaki nitelik (attribute) ad alanı çakışmasını gidermek.
 2. Benchmark'a özel hileler (hardcoded overrides) eklemeden, yapılandırılmış çoktan seçmeli sınıflandırmadaki alt-token çakışmalarını çözmek.
 3. Easy (%87.5), Original (%90.3) ve Hard (%49.5) katmanlarında aşırı öğrenmeye (overfitting) yol açmayan muhafazakâr puan bonusları ile Pareto optimalliğini korumak.
-4. Sıfır-ağırlık, sıfır-VRAM ve milisaniye-altı icra değişmezlerinin Gauntlet'teki 4 benchmarkın (Snake AI, JevBench, WindTunnel WebMCP, Jevenator 2) tamamında korunduğunu teyit etmek.
+4. Sıfır-ağırlık, Sabit-Depolamalı (O(1)) ve milisaniye-altı icra değişmezlerinin Gauntlet'teki 4 benchmarkın (Snake AI, JevBench, WindTunnel WebMCP, Jevenator 2) tamamında korunduğunu teyit etmek.
 
 ---
 

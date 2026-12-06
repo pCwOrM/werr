@@ -8,7 +8,7 @@ This submission contains only the in-tree runtime adapter (`jevbench/adapters/we
 
 ## 1. Identity & Architectural Invariants
 
-* **Engine Name**: `WerrLocalAdapter` (`werr-v0.5.0-tripod-tesla369`)
+* **Engine Name**: `WerrLocalAdapter` (`werr-v0.5.0-tripod-Z/9Z Modular Residue Ring`)
 * **Repository**: [`https://github.com/pCwOrM/werr`](https://github.com/pCwOrM/werr)
 * **Memory / Weights Footprint**: Exactly **0 Bytes of VRAM**; zero stored tensor weights. The decision boundary is computed in real time from a **24-byte Mandelbrot coordinate triplet** `(cx, cy, zoom)`.
 * **Execution Footprint**: In-process standard CPU execution (`numpy` + pure Python). Zero GPU requirements.

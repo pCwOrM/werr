@@ -9,7 +9,7 @@
 ### 1. Publication Strategy & Academic Lineage
 
 * **Foundational Theoretical Companion:**
-  * Title: *Mandelbrot Fractal Neural Synthesis: Zero-Storage Procedural Weight Derivation and Non-Linear Decision Boundaries*
+  * Title: *Mandelbrot Fractal Neural Synthesis: Constant-Storage Procedural Weight Derivation and Non-Linear Decision Boundaries*
   * Status: Under review in IEEE Transactions on Pattern Analysis and Machine Intelligence (IEEE T-PAMI) / IEEE TNNLS (Q1 venue).
   * Preprint: Scheduled on arXiv for Monday, September 21, 2026 at 03:00 UTC+3 (`arXiv:2609.XXXXX [cs.AI]`).
   * Permanent Archival DOI: [10.5281/zenodo.22802921](https://doi.org/10.5281/zenodo.22802921).

@@ -26,7 +26,7 @@
   <img src="assets/werr_logo_core_fav_trans.svg" alt="werr Core 3D Crystal Logo" width="150" height="150" />
 </p>
 
-# ⚡ WERR: Zero-Memory Fractal System-One Decision Engine (Waves & Errors)
+# ⚡ WERR: Constant-Storage Fractal System-One Decision Engine (Waves & Errors)
 
 [![License: BSL 1.1](https://img.shields.io/badge/License-BSL%201.1-blue.svg)](./LICENSE)
 [![CI Workflow](https://github.com/pCwOrM/werr/actions/workflows/ci.yml/badge.svg)](https://github.com/pCwOrM/werr/actions/workflows/ci.yml)
@@ -92,7 +92,7 @@
 
 🌐 **Interactive Web Lab:** [Try the Live Decision Simulator on GitHub Pages](https://werr.io/) *(Supports English & Türkçe, Light & Dark mode).*  
 📄 **Official arXiv Paper:** [Read on arXiv:2609.25498 [cs.NE]](https://arxiv.org/abs/2609.25498) │ [Direct PDF](https://arxiv.org/pdf/2609.25498) │ [CERN Zenodo Archive](https://doi.org/10.5281/zenodo.22939253).  
-📜 **Lean 4 Formal Verification & 40-Core Gauntlet:** [Zero-Storage Neural Synthesis Monograph (v2)](https://doi.org/10.5281/zenodo.22983889) │ [Zenodo Record 22983889](https://zenodo.org/records/22983889) │ [Preprint PDF](https://zenodo.org/records/22983889/files/Zero_Storage_Neural_Synthesis_Lean4_OED_v2.pdf) │ [Replication Bundle](https://zenodo.org/records/22983889/files/zenodo_bundle_lean4_oed_verification_v2.zip).  
+📜 **Lean 4 Formal Verification & 40-Core Gauntlet:** [Constant-Storage Neural Synthesis Monograph (v2)](https://doi.org/10.5281/zenodo.22983889) │ [Zenodo Record 22983889](https://zenodo.org/records/22983889) │ [Preprint PDF](https://zenodo.org/records/22983889/files/Zero_Storage_Neural_Synthesis_Lean4_OED_v2.pdf) │ [Replication Bundle](https://zenodo.org/records/22983889/files/zenodo_bundle_lean4_oed_verification_v2.zip).  
 ⚡ **Online Live Benchmark Arena:** [Run WebMCP, JevBench, Gymnasium RL, Arena.ai Blind Match & Tau-Bench Live in Browser](https://werr.io/#benchmark-arena) *(100% Client-Side, 0 VRAM, Instant CPU Execution).*  
 ⚔️ **The Zero-VRAM Gauntlet (Master Benchmark Directory):** [Explore Complete Benchmarks Directory & Showdown](benchmarks/) *(Detailed Markdown monographs for Snake, Jevenator 2, WindTunnel & JevBench).*  
 📜 **Open-Source Benchmark Integrity Report:** [Read the full audit on JevBench v1.2 / v1.3 metric shifts and dual verification (81.36 / 76.90)](docs/BENCHMARK_INTEGRITY_REPORT.md).  
@@ -103,7 +103,7 @@
 🎓 **Procedural Fractal Pedagogy (WerreduR / PFP):** [Zero-Storage Educational Reflex Engine & 1PL Rasch Benchmarks](https://github.com/jesmaat/WerreduR) │ [Zenodo: 10.5281/zenodo.23128224 (v4.0)](https://doi.org/10.5281/zenodo.23128224) (Concept: [10.5281/zenodo.22999420](https://doi.org/10.5281/zenodo.22999420)) │ [SSRN: 7641538 (Approved)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7641538) │ *Target: Flagship Q1 Journal in Learning Technologies & Intelligent Educational Systems (Under Peer Review)* │ **TÜRKPATENT Priority: TR 2026/016285** │ [Live Simulator](https://pcworm.github.io/WerreduR/).  
 ☀️ **Güneş Dili Deterministik Morfoloji:** [Atatürk 1935 Mirası, 53 Koma & Fraktal Rezonans Mimarisi](https://github.com/pCwOrM/gunes-dili) │ [Zenodo: 10.5281/zenodo.23273006](https://doi.org/10.5281/zenodo.23273006) (Konsept: [10.5281/zenodo.23273005](https://doi.org/10.5281/zenodo.23273005)) │ [Canlı Portal: pcworm.github.io/gunes-dili](https://pcworm.github.io/gunes-dili/).  
 📐 **Core Algebra Formalization (GAP-0331):** [Verified Lean 4 Modular Ring Inversion](https://github.com/pCwOrM/gap-lean4-port) │ [GAP Discussion #6613](https://github.com/gap-system/gap/discussions/6613) │ Constructive Bézout Extended Euclidean inversion over $\mathbb{Z}/9\mathbb{Z}$ (`werr.modular_algebra`, 0 sorry).
-🤖 **Bare-Metal Edge Robotics & Arduino Reflex Kernel (WERRobotics):** [Zero-Memory Embedded C/C++11 System-1 Engine (`WerrCoreEdge.h`)](https://github.com/pCwOrM/WERRobotics) │ 0 Bytes Heap, < 128 Bytes Stack on ATmega328P / ESP32 / STM32 │ Obstacle Reflex, Bionic Kinematics & Market Router Firmware.
+🤖 **Bare-Metal Edge Robotics & Arduino Reflex Kernel (WERRobotics):** [Constant-Storage Embedded C/C++11 System-1 Engine (`WerrCoreEdge.h`)](https://github.com/pCwOrM/WERRobotics) │ 0 Bytes Heap, < 128 Bytes Stack on ATmega328P / ESP32 / STM32 │ Obstacle Reflex, Bionic Kinematics & Market Router Firmware.
 
 <p align="center">
   <img src="assets/twitter_lean4_tesla_gauntlet.png" alt="WERR Lean 4 Formal Verification, 40-Core Gauntlet & ZMod 9 Principal Ideal Subring (I_3 = {0, 3, 6})" width="100%">
@@ -134,7 +134,7 @@
 * **4. Tri-Ecosystem Synergy (`answerr` $\leftrightarrow$ `werr` $\leftrightarrow$ `werracle`):**
   * **`answerr`** ([answerr.me](https://answerr.me)): The deliberative System-2 Cloud Portal, AI IDE assistant, and cognitive reasoning hub.
   * **`werr`** (`pip install git+https://github.com/pCwOrM/werr.git`): The machine-native, in-process System-1 reflex kernel executing in $< 0.5$ ms with 0 Bytes of VRAM.
-  * **`werracle`** ([github.com/pCwOrM/werracle](https://github.com/pCwOrM/werracle)): The on-chain zero-storage AI oracle for EVM smart contracts (~21k gas, single `bytes32` slot, intra-block MEV defense; live simulator: [pcworm.github.io/werracle](https://pcworm.github.io/werracle/)).
+  * **`werracle`** ([github.com/pCwOrM/werracle](https://github.com/pCwOrM/werracle)): The on-chain constant-storage AI oracle for EVM smart contracts (~21k gas, single `bytes32` slot, intra-block MEV defense; live simulator: [pcworm.github.io/werracle](https://pcworm.github.io/werracle/)).
   * 📘 **Full Design & Terminology Specification:** See [`docs/werr_terminology_guide.md`](docs/werr_terminology_guide.md).
 
 ### 🎨 Official Vector Logos & Design Assets
@@ -507,7 +507,7 @@ Werr was evaluated against the official **WindTunnel WebMCP 49-task benchmark su
 
 Officially submitted and detailed in [nekuda-ai/WindTunnel#25](https://github.com/nekuda-ai/WindTunnel/issues/25).
 
-While standard LLM-based computer use models (such as GPT-6 Astra or Claude 3.7 Sonnet) require multi-second cloud roundtrips and high dollar costs per interaction, WebMCP transforms continuous browser DOM interaction into discrete MCP tool selections. Werr serves as a zero-memory procedural System-One router, resolving discrete tool selection and parameter routing in **3.35 ms median latency** with **0 Bytes of VRAM** and **$0.0000 model cost**.
+While standard LLM-based computer use models (such as GPT-6 Astra or Claude 3.7 Sonnet) require multi-second cloud roundtrips and high dollar costs per interaction, WebMCP transforms continuous browser DOM interaction into discrete MCP tool selections. Werr serves as a constant-storage procedural System-One router, resolving discrete tool selection and parameter routing in **3.35 ms median latency** with **0 Bytes of VRAM** and **$0.0000 model cost**.
 
 ### 📊 WebMCP Head-to-Head Benchmark Results
 
@@ -626,7 +626,7 @@ This research builds upon open science publications, formal machine-checked proo
   * **Authors:** Volkan Dağlı, Dr. Zerrin Dağlı, Dağhan Dağlı &bull; Lead Author: [ORCID: 0009-0000-1587-8703](https://orcid.org/0009-0000-1587-8703)  
   * **Status:** Version 2.0 Camera-Ready / Peer Review Revision (September 2026). Paper LaTeX source and camera-ready PDF synchronized.
 
-* **Foundational Companion Research:** *Mandelbrot Fractal Neural Synthesis: Zero-Storage Procedural Weight Derivation and Non-Linear Decision Boundaries*  
+* **Foundational Companion Research:** *Mandelbrot Fractal Neural Synthesis: Constant-Storage Procedural Weight Derivation and Non-Linear Decision Boundaries*  
   * **Preprint Archive:** CERN Zenodo ([DOI: 10.5281/zenodo.22774934](https://doi.org/10.5281/zenodo.22774934)) &bull; arXiv: [arXiv:2609.33066](https://arxiv.org/abs/2609.33066)  
   * **Authors:** Volkan Dağlı, Dr. Zerrin Dağlı, Dağhan Dağlı  
   * **Status:** Under academic review / CERN Zenodo registered.  
@@ -637,7 +637,7 @@ This research builds upon open science publications, formal machine-checked proo
   * **Authors:** Volkan Dağlı (`@pCwOrM`), Dr. Zerrin Dağlı, Dağhan Dağlı  
   * **Theoretical & Numerical Contribution:** Applying WERR's core principles (error as an information carrier, uncoupled $\mathbb{Z}/9\mathbb{Z}$ residue space, and boundary divergence) to the 50-year-old Black Hole Information Paradox. Bare-metal 40-core Dual Intel Xeon gauntlet validation demonstrates $S_{\text{final}} = 0.0000\text{ nats}$ (100% unitarity preserved), $R^2 = 0.9822$ Page curve replication, and suppression of the AMPS firewall by 573x ($\|T_{\mu\nu}\| \approx 1.35$ vs $773.67$). All raw data and simulation code published under verifiable SHA-256 seal.
 
-* **Phase III Paradigm Shift (Orbital Error Dynamics - OED):** *Orbital Error Dynamics: Self-Organized Criticality, Ephemeral Parameter Resonance, and Non-Linear Biological Ontologies in Zero-Storage Neural Synthesis*  
+* **Phase III Paradigm Shift (Orbital Error Dynamics - OED):** *Orbital Error Dynamics: Self-Organized Criticality, Ephemeral Parameter Resonance, and Non-Linear Biological Ontologies in Constant-Storage Neural Synthesis*  
   * **arXiv Preprint:** [arXiv:2609.30115](https://arxiv.org/abs/2609.30115) `[cs.NE]` &bull; DOI: [10.48550/arXiv.2609.30115](https://doi.org/10.48550/arXiv.2609.30115)  
   * **Permanent Archive:** CERN Zenodo ([DOI: 10.5281/zenodo.22900465](https://doi.org/10.5281/zenodo.22900465))  
   * **Patent Protection:** Turkish Patent and Trademark Office **TR 2026/016285** (Priority: September 22, 2026)  
@@ -648,7 +648,7 @@ This research builds upon open science publications, formal machine-checked proo
   * **Live Sandbox & Repo:** [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) &bull; [Interactive Simulator](https://pcworm.github.io/werracle/)  
   * **Authors:** Volkan Dağlı, Dr. Zerrin Dağlı, Dağhan Dağlı  
 
-* **Formal Verification & 40-Core Gauntlet (Lean 4):** *Zero-Storage Procedural Neural Synthesis via Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation*  
+* **Formal Verification & 40-Core Gauntlet (Lean 4):** *Constant-Storage Procedural Neural Synthesis via Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation*  
   * **Permanent Archive:** CERN Zenodo ([Version 2 DOI: 10.5281/zenodo.22983889](https://doi.org/10.5281/zenodo.22983889)) &bull; arXiv: `submit/8136026`  
   * **Lean 4 Proofs:** `WerracleProof.lean` (10 machine-verified theorems, 0 sorry, Lean v4.34.1 + Mathlib4)  
   * **Authors:** Volkan Dağlı, Dr. Zerrin Dağlı, Dağhan Dağlı  
@@ -752,7 +752,7 @@ werr --version
 # Output: werr 0.5.0 (0-VRAM Fractal System-One Decision Engine)
 
 # 2. Test security roles
-werr admin       # Allowed (0.00ms latency, zero memory)
+werr admin       # Allowed (0.00ms latency, constant-storage)
 werr attacker    # Denied (Instant reflex block)
 
 # 3. Interactive Decision Simulator
@@ -764,7 +764,7 @@ werr             # Interactive terminal simulator
 ## 🔗 Ecosystem Architecture & Connections
 
 1. **Foundational Scientific Theory & Interactive Client Labs:** [`mandelbrot-fractal-neural-synthesis`](https://github.com/pCwOrM/fractal-neural-synthesis)  
-   The mathematical basis for zero-storage procedural parameter derivation from the polynomial escape boundary ($\partial \mathcal{M}$) (Zenodo DOI: [10.5281/zenodo.22774934](https://doi.org/10.5281/zenodo.22774934)). Houses the interactive 1v1 AI Snake Arena GUI (`demos/snake.html` with mobile touch controls and human vs fractal autopilot) and quadrant visualizers.
+   The mathematical basis for constant-storage procedural parameter derivation from the polynomial escape boundary ($\partial \mathcal{M}$) (Zenodo DOI: [10.5281/zenodo.22774934](https://doi.org/10.5281/zenodo.22774934)). Houses the interactive 1v1 AI Snake Arena GUI (`demos/snake.html` with mobile touch controls and human vs fractal autopilot) and quadrant visualizers.
 
 2. **Machine-Native Reflex Engine & Benchmarks (This Repository):** [`werr`](https://github.com/pCwOrM/werr)  
    The in-process System-1 reflex kernel running on standard CPU with 0 Bytes VRAM, providing terminal benchmark visualizers (`benchmarks/snake/visualize_snake.py`) and verified world-record benchmark suites (WindTunnel WebMCP 49/49, JevBench #1, Jevenator 2).
@@ -810,7 +810,7 @@ Scientific progress is inherently bidirectional. We extend our sincere gratitude
 }
 
 @article{dagli2026orbital,
-  title         = {Orbital Error Dynamics: Self-Organized Criticality, Ephemeral Parameter Resonance, and Non-Linear Biological Ontologies in Zero-Storage Neural Synthesis},
+  title         = {Orbital Error Dynamics: Self-Organized Criticality, Ephemeral Parameter Resonance, and Non-Linear Biological Ontologies in Constant-Storage Neural Synthesis},
   author        = {Da{\u{g}}l{\i}, Volkan and Da{\u{g}}l{\i}, Zerrin and Da{\u{g}}l{\i}, Da{\u{g}}han},
   journal       = {arXiv preprint arXiv:2609.30115},
   year          = {2026},
@@ -823,7 +823,7 @@ Scientific progress is inherently bidirectional. We extend our sincere gratitude
 }
 
 @article{dagli2026mandelbrot,
-  title         = {Mandelbrot Fractal Neural Synthesis: Zero-Storage Procedural Weight Derivation and Non-Linear Decision Boundaries},
+  title         = {Mandelbrot Fractal Neural Synthesis: Constant-Storage Procedural Weight Derivation and Non-Linear Decision Boundaries},
   author        = {Da{\u{g}}l{\i}, Volkan and Da{\u{g}}l{\i}, Zerrin and Da{\u{g}}l{\i}, Da{\u{g}}han},
   journal       = {Zenodo Open Science Archive},
   year          = {2026},
@@ -855,7 +855,7 @@ Scientific progress is inherently bidirectional. We extend our sincere gratitude
 }
 @software{werr2026,
   author    = {Volkan Dağlı and Zerrin Dağlı and Dağhan Dağlı},
-  title     = {werr: Zero-Memory System-One Decision Engine via Waves and Errors},
+  title     = {werr: Constant-Storage System-One Decision Engine via Waves and Errors},
   year      = {2026},
   url       = {https://github.com/pCwOrM/werr},
   doi       = {10.5281/zenodo.22939253}
@@ -873,7 +873,7 @@ Scientific progress is inherently bidirectional. We extend our sincere gratitude
 }
 
 @article{dagli2026lean4_oed,
-  title        = {Zero-Storage Procedural Neural Synthesis via Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation},
+  title        = {Constant-Storage Procedural Neural Synthesis via Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation},
   author       = {Da{\u{g}}l{\i}, Volkan and Da{\u{g}}l{\i}, Zerrin and Da{\u{g}}l{\i}, Da{\u{g}}han},
   journal      = {arXiv preprint arXiv:2609.33066 [cs.LG, cs.AI, cs.LO]},
   year         = {2026},
@@ -895,7 +895,7 @@ Scientific progress is inherently bidirectional. We extend our sincere gratitude
 }
 
 @article{dagli2026werrsoma,
-  title        = {Bio-Synthetic Neuromorphic Interfacing: Integration of a Zero-Memory Fractal Decision Engine with the Whole-Brain Drosophila Melanogaster Connectome},
+  title        = {Bio-Synthetic Neuromorphic Interfacing: Integration of a Constant-Storage Fractal Decision Engine with the Whole-Brain Drosophila Melanogaster Connectome},
   author       = {Da{\u{g}}l{\i}, Da{\u{g}}han and Da{\u{g}}l{\i}, Volkan and Da{\u{g}}l{\i}, Zerrin},
   journal      = {Zenodo Open Science Archive},
   year         = {2026},
@@ -948,7 +948,7 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
 | **02** | **Paper 2: OED** | Orbital Error Dynamics, Ephemeral Parameter Resonance & CD4+ Gating (v2) | [**`10.5281/zenodo.22896855`**](https://doi.org/10.5281/zenodo.22896855) | [`10.5281/zenodo.22900465`](https://doi.org/10.5281/zenodo.22900465) | [`arXiv:2609.30115`](https://arxiv.org/abs/2609.30115) • [🤗 HF Paper](https://huggingface.co/papers/2609.30115) *(Verified)* • `TR 2026/016285` | [`pCwOrM/fractal-neural-synthesis`](https://github.com/pCwOrM/fractal-neural-synthesis) |
 | **03** | **Paper 3: WERR Map** | Universal Natural Language Decision Map & Real-Time Edge Triage (v2) | [**`10.5281/zenodo.22867425`**](https://doi.org/10.5281/zenodo.22867425) | [`10.5281/zenodo.22939253`](https://doi.org/10.5281/zenodo.22939253) | [`arXiv:2609.25498`](https://arxiv.org/abs/2609.25498) • [🤗 HF Paper](https://huggingface.co/papers/2609.25498) • [🤗 HF Dataset](https://huggingface.co/datasets/pCwOrM/werr_open_decisions) | [`pCwOrM/werr`](https://github.com/pCwOrM/werr) • [`pCwOrM/answerr`](https://github.com/pCwOrM/answerr) |
 | **04** | **Paper 4: Werracle** | Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance & Formal Models (v2.0) | [**`10.5281/zenodo.22942598`**](https://doi.org/10.5281/zenodo.22942598) | [`10.5281/zenodo.24732862`](https://doi.org/10.5281/zenodo.24732862) | [`arXiv:2609.30719`](https://arxiv.org/abs/2609.30719) • [**SSRN: 7626279**](https://papers.ssrn.com/abstract=7626279) • [🤗 HF Paper](https://huggingface.co/papers/2609.30719) | [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) • [`pCwOrM/werrealm`](https://github.com/pCwOrM/werrealm) |
-| **05** | **Paper 5: Formal Lean 4** | Zero-Storage Procedural Synthesis: Lean 4 Verification & 40-Core Validation (v2) | [**`10.5281/zenodo.22974543`**](https://doi.org/10.5281/zenodo.22974543) | [`10.5281/zenodo.22983889`](https://doi.org/10.5281/zenodo.22983889) | [`arXiv:2609.33066`](https://arxiv.org/abs/2609.33066) • [🤗 HF Paper](https://huggingface.co/papers/2609.33066) • **Lean 4 (`10 Theorems, 0 sorry`)** | [`pCwOrM/werr`](https://github.com/pCwOrM/werr) • [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) |
+| **05** | **Paper 5: Formal Lean 4** | Constant-Storage Procedural Synthesis: Lean 4 Verification & 40-Core Validation (v2) | [**`10.5281/zenodo.22974543`**](https://doi.org/10.5281/zenodo.22974543) | [`10.5281/zenodo.22983889`](https://doi.org/10.5281/zenodo.22983889) | [`arXiv:2609.33066`](https://arxiv.org/abs/2609.33066) • [🤗 HF Paper](https://huggingface.co/papers/2609.33066) • **Lean 4 (`10 Theorems, 0 sorry`)** | [`pCwOrM/werr`](https://github.com/pCwOrM/werr) • [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) |
 | **06** | **Paper 6: GAP-Lean4** | Machine-Checked Computational Group Theory: Schreier-Sims & BSGS Sifting (v1) | [**`10.5281/zenodo.23045503`**](https://doi.org/10.5281/zenodo.23045503) | [`10.5281/zenodo.23045504`](https://doi.org/10.5281/zenodo.23045504) | [`arXiv:2609.38492`](https://arxiv.org/abs/2609.38492) • [🤗 HF Paper](https://huggingface.co/papers/2609.38492) • **Lean 4 (`35 Theorems, 0 sorry`)** | [`pCwOrM/gap-lean4-port`](https://github.com/pCwOrM/gap-lean4-port) |
 | **07** | **Paper 7: Black Hole v5** | Unitary Black Hole Page Curve via Dynamical Horizon Orbifolds & GKP Stabilizers (v5) | [**`10.5281/zenodo.22961999`**](https://doi.org/10.5281/zenodo.22961999) | [`10.5281/zenodo.23072120`](https://doi.org/10.5281/zenodo.23072120) | `S(t=1) = 0.00` · `Tr(ρ²) = 1.00` · `R² = 0.9822` · **573× Stress Quench** • **Lean 4 (`10 Theorems`)** | [`pCwOrM/fractal-neural-synthesis`](https://github.com/pCwOrM/fractal-neural-synthesis) • [`pCwOrM/werr`](https://github.com/pCwOrM/werr) |
 | **08** | **Paper 8: WerrSoma** | Bio-Synthetic Neuromorphic Interfacing with 158K-Neuron *Drosophila* Connectome (v2) | [**`10.5281/zenodo.22996625`**](https://doi.org/10.5281/zenodo.22996625) | [`10.5281/zenodo.23072929`](https://doi.org/10.5281/zenodo.23072929) | `arXiv:submit/8161759` • [Live 3D Portal (`werrsoma.answerr.me`)](https://werrsoma.answerr.me/) • `TR 2026/016633` | [`Lexovian/WerrSoma`](https://github.com/Lexovian/WerrSoma) |
@@ -1052,7 +1052,7 @@ In accordance with open science archival integrity, all preceding versions and i
   <img src="assets/werr_logo_core.svg" alt="werr çekirdek amblemi" width="130">
 </p>
 
-# ⚡ WERR: Sıfır-Bellekli Fraktal Sistem-1 Karar Motoru (Dalgalar ve Hatalar)
+# ⚡ WERR: Sabit-Depolamalı Fraktal Sistem-1 Karar Motoru (Dalgalar ve Hatalar)
 
 [![Lisans: BSL 1.1](https://img.shields.io/badge/Lisans-BSL%201.1-blue.svg)](./LICENSE)
 [![arXiv: 2609.25498](https://img.shields.io/badge/arXiv-2609.25498-b31b1b.svg)](https://arxiv.org/abs/2609.25498)
@@ -1102,7 +1102,7 @@ In accordance with open science archival integrity, all preceding versions and i
 
 🌐 **Etkileşimli Web Laboratuvarı:** [GitHub Pages Üzerindeki Canlı Simülatörü Deneyin](https://pcworm.github.io/werr/) *(Türkçe & İngilizce, Açık & Koyu Tema).*  
 📄 **Resmi arXiv Makalesi:** [arXiv:2609.25498 [cs.NE] Makalesini Oku](https://arxiv.org/abs/2609.25498) │ [Doğrudan PDF İndir](https://arxiv.org/pdf/2609.25498) │ [CERN Zenodo Arşivi](https://doi.org/10.5281/zenodo.22939253).  
-📜 **Lean 4 Formel Doğrulama & 40-Çekirdek Gauntlet:** [Sıfır-Bellekli Nöral Sentez Monografı](https://doi.org/10.5281/zenodo.22974544) │ [Zenodo Kayıt 22974544](https://zenodo.org/records/22974544) │ [Preprint PDF](https://zenodo.org/records/22974544/files/Zero_Storage_Neural_Synthesis_Lean4_OED.pdf) │ [Replikasyon Paketi](https://zenodo.org/records/22974544/files/zenodo_bundle_lean4_oed_verification.zip).  
+📜 **Lean 4 Formel Doğrulama & 40-Çekirdek Gauntlet:** [Sabit-Depolamalı Nöral Sentez Monografı](https://doi.org/10.5281/zenodo.22974544) │ [Zenodo Kayıt 22974544](https://zenodo.org/records/22974544) │ [Preprint PDF](https://zenodo.org/records/22974544/files/Zero_Storage_Neural_Synthesis_Lean4_OED.pdf) │ [Replikasyon Paketi](https://zenodo.org/records/22974544/files/zenodo_bundle_lean4_oed_verification.zip).  
 ⚡ **Çevrimiçi Canlı Kıyaslama Arenası:** [WebMCP, JevBench, Gymnasium, Arena.ai Körleme Testi ve Tau-Bench'i Tarayıcıda Canlı Koşun](https://pcworm.github.io/werr/#benchmark-arena) *(%100 İstemci Taraflı, 0 VRAM, Anlık CPU İcrası).*  
 ⚔️ **The Zero-VRAM Gauntlet (Merkezi Kıyaslama Dizini):** [Eksiksiz Kıyaslama Dizinini ve Meydan Okumayı Keşfedin](benchmarks/) *(Yılan, Jevenator 2, WindTunnel & JevBench Markdown Monografları).*  
 📜 **Açık Kaynak Benchmark Bütünlüğü Raporu:** [JevBench v1.2 / v1.3 metrik değişimleri ve çift-standart doğrulaması (81.36 / 76.90) teknik denetim raporu](docs/BENCHMARK_INTEGRITY_REPORT.md).  
@@ -1111,7 +1111,7 @@ In accordance with open science archival integrity, all preceding versions and i
 🌌 **Kuantum Kütleçekimi & Termodinamik Monografı:** [Kara Delik Don Page Eğrisi Simülasyonu ve Solucan Deliği Hata Çekirdeği](docs/BLACKHOLE_PAGE_CURVE_WORMHOLE_RESEARCH_TR.md) │ [Zenodo Kaydı](https://zenodo.org/records/22978460) │ [Konsept DOI: 10.5281/zenodo.22961999](https://doi.org/10.5281/zenodo.22961999).  
 🧬 **Biyo-Sentetik Tüm Beyin Drosophila Konnektomu (WerrSoma):** [158 Bin Biyolojik Nöron & 3.99 Milyon Sinaps Entegrasyonu](https://github.com/Lexovian/WerrSoma) │ [Canlı 3D Web Portalı: werrsoma.answerr.me](https://werrsoma.answerr.me/) │ [Versiyon DOI: 10.5281/zenodo.23072929](https://doi.org/10.5281/zenodo.23072929) (Çatı: [10.5281/zenodo.22996625](https://doi.org/10.5281/zenodo.22996625)) │ [TÜRKPATENT Patent Başvurusu: TR 2026/016633](https://doi.org/10.5281/zenodo.23072929).  
 📐 **Çekirdek Cebir Formalizasyonu (GAP-0331):** [Lean 4 Modüler Halka Tersinirlik Portu](https://github.com/pCwOrM/gap-lean4-port) │ [GAP Tartışması #6613](https://github.com/gap-system/gap/discussions/6613) │ Genişletilmiş Öklid Algoritması ile $\mathbb{Z}/9\mathbb{Z}$ yapıcı Bézout tersinirlik (`werr.modular_algebra`, 0 sorry).
-🤖 **Gömülü Robotik ve Arduino Uç Karar Çekirdeği (WERRobotics):** [Sıfır-Bellekli C/C++11 Sistem-1 Gömülü Motoru (`WerrCoreEdge.h`)](https://github.com/pCwOrM/WERRobotics) │ ATmega328P / ESP32 / STM32 üzerinde 0 Byte Heap, < 128 Byte Stack │ Otonom Engelden Kaçan, Biyonik Kelebek ve Market Yönlendirme Donanım Yazılımları.
+🤖 **Gömülü Robotik ve Arduino Uç Karar Çekirdeği (WERRobotics):** [Sabit-Depolamalı C/C++11 Sistem-1 Gömülü Motoru (`WerrCoreEdge.h`)](https://github.com/pCwOrM/WERRobotics) │ ATmega328P / ESP32 / STM32 üzerinde 0 Byte Heap, < 128 Byte Stack │ Otonom Engelden Kaçan, Biyonik Kelebek ve Market Yönlendirme Donanım Yazılımları.
 
 <p align="center">
   <img src="assets/twitter_lean4_tesla_gauntlet.png" alt="WERR Lean 4 Formel Doğrulama, 40-Çekirdek Gauntlet & ZMod 9 Ideal (I_3 = {0, 3, 6}) Harmonikleri" width="100%">
@@ -1129,7 +1129,7 @@ In accordance with open science archival integrity, all preceding versions and i
 * **4. Üçlü Ekosistem Sinerjisi (`answerr` $\leftrightarrow$ `werr` $\leftrightarrow$ `werracle`):**
   * **`answerr`** ([answerr.me](https://answerr.me)): Sistem-2 derin akıl yürütme, kod sentezi ve bulut yapay zeka portalı.
   * **`werr`** (`pip install git+https://github.com/pCwOrM/werr.git`): Makine-yerel Sistem-1 uç refleks çekirdeği ($< 0.5$ ms gecikme, 0 Bayt VRAM).
-  * **`werracle`** ([github.com/pCwOrM/werracle](https://github.com/pCwOrM/werracle)): EVM akıllı sözleşmeleri için sıfır-depolamalı yapay zeka kahini (~21k gas, tek bir `bytes32` depolama yuvası, blok-içi flaş kredi savunması; canlı simülatör: [pcworm.github.io/werracle](https://pcworm.github.io/werracle/)).
+  * **`werracle`** ([github.com/pCwOrM/werracle](https://github.com/pCwOrM/werracle)): EVM akıllı sözleşmeleri için sabit-depolamalı yapay zeka kahini (~21k gas, tek bir `bytes32` depolama yuvası, blok-içi flaş kredi savunması; canlı simülatör: [pcworm.github.io/werracle](https://pcworm.github.io/werracle/)).
 
 ---
 
@@ -1402,7 +1402,7 @@ Werr, 8 gerçek dünya web uygulamasını (`nextjs-starter-medusa`, `hi-events`,
 
 Resmî olarak [nekuda-ai/WindTunnel#25](https://github.com/nekuda-ai/WindTunnel/issues/25) altında sunulmuştur.
 
-WebMCP, karmaşık DOM ağaçlarını ayrık araç seçim uzaylarına indirger. Werr, sıfır-bellekli yordamsal Sistem-1 yönlendiricisi olarak görev yaparak **3.35 ms medyan gecikme**, **0 Bayt VRAM** ve **$0.0000 model maliyetiyle** tüm görevleri başarıyla tamamlamıştır.
+WebMCP, karmaşık DOM ağaçlarını ayrık araç seçim uzaylarına indirger. Werr, sabit-depolamalı yordamsal Sistem-1 yönlendiricisi olarak görev yaparak **3.35 ms medyan gecikme**, **0 Bayt VRAM** ve **$0.0000 model maliyetiyle** tüm görevleri başarıyla tamamlamıştır.
 
 ### 📊 WebMCP Karşılaştırma Tablosu
 
@@ -1513,7 +1513,7 @@ werr attacker    # Engellendi (Anlık omurilik refleksi)
 ## 🔗 Ekosistem Mimarisi ve Kardeş Depo Bağlantıları
 
 1. **Temel Bilimsel Teori ve İnteraktif İstemci Laboratuvarları:** [`mandelbrot-fractal-neural-synthesis`](https://github.com/pCwOrM/fractal-neural-synthesis)  
-   polinomiyal kaçış sınırından ($\partial \mathcal{M}$) sıfır-depolamalı yordamsal parametre türetiminin kuramsal temeli (Zenodo DOI: [10.5281/zenodo.22774934](https://doi.org/10.5281/zenodo.22774934)). İnteraktif 1v1 Yılan Arenası web arayüzü (`demos/snake.html`) ve kadran görselleştiricilerini barındırır.
+   polinomiyal kaçış sınırından ($\partial \mathcal{M}$) sabit-depolamalı yordamsal parametre türetiminin kuramsal temeli (Zenodo DOI: [10.5281/zenodo.22774934](https://doi.org/10.5281/zenodo.22774934)). İnteraktif 1v1 Yılan Arenası web arayüzü (`demos/snake.html`) ve kadran görselleştiricilerini barındırır.
 
 2. **Makine-Yerel Refleks Motoru ve Kıyaslama Paketleri (Bu Depo):** [`werr`](https://github.com/pCwOrM/werr)  
    Standart CPU üzerinde 0 Bayt VRAM ile çalışan süreç-içi Sistem-1 omurilik motoru; terminal görselleştiricileri (`visualize_snake.py`) ve bağımsız kıyaslama paketlerini (WindTunnel WebMCP 49/49, JevBench, Jevenator 2) sunar.
@@ -1521,7 +1521,7 @@ werr attacker    # Engellendi (Anlık omurilik refleksi)
 3. **İkili Bilişsel Üretim Platformu ve REST Ağ Geçidi:** [`answerr`](https://github.com/pCwOrM/answerr)  
    `werr` Sistem-1 omurilik reflekslerini Google Gemini Flash Sistem-2 müzakeresiyle birleştiren, `POST /v1/systemone` ve `/v1/decide` uç noktalarını sunan tam yığın üretim platformu ([answerr.me](https://answerr.me), `api.answerr.me`).
 
-4. **Sıfır-Depolamalı Zincir-Üstü Yapay Zekâ Kahini (EVM & Web3):** [`werracle`](https://github.com/pCwOrM/werracle)  
+4. **Sabit-Depolamalı Zincir-Üstü Yapay Zekâ Kahini (EVM & Web3):** [`werracle`](https://github.com/pCwOrM/werracle)  
    EVM akıllı sözleşmeleri içinde tek bir 32 baytlık depolama yuvasında (`bytes32`) çalışan ve 21.438 gas (`noul`) ile blok-içi (intra-block) atomik flaş kredi ve MEV savunması sağlayan on-chain karar kahini. Anvil testnet üzerinde (`mechsrv`, Chain ID 4242) ve Uniswap v4 dinamik likidite kancası (`WerracleFeeHook.sol`, 23.150 gas) ile doğrulanmıştır (Canlı Simülatör: [pcworm.github.io/werracle](https://pcworm.github.io/werracle/)).
 
 ---
@@ -1536,7 +1536,7 @@ Bu araştırma hakemli açık bilim standartları doğrultusunda şu şekilde ya
   * **Yazarlar:** Volkan Dağlı, Dr. Zerrin Dağlı, Dağhan Dağlı &bull; Sorumlu Yazar: [ORCID: 0009-0000-1587-8703](https://orcid.org/0009-0000-1587-8703)  
   * **Durum:** Versiyon 2.0 Camera-Ready / Hakem Değerlendirme Revizyonu (Eylül 2026). Makale LaTeX ve Camera-Ready PDF senkronize edildi.
 
-* **Kuramsal Temel Araştırması:** *Mandelbrot Fractal Neural Synthesis: Zero-Storage Procedural Weight Derivation and Non-Linear Decision Boundaries*  
+* **Kuramsal Temel Araştırması:** *Mandelbrot Fractal Neural Synthesis: Constant-Storage Procedural Weight Derivation and Non-Linear Decision Boundaries*  
   * **Ön Baskı Arşivi:** CERN Zenodo ([DOI: 10.5281/zenodo.22774934](https://doi.org/10.5281/zenodo.22774934)) &bull; arXiv: [arXiv:2609.33066](https://arxiv.org/abs/2609.33066)  
   * **Yazarlar:** Volkan Dağlı, Dr. Zerrin Dağlı, Dağhan Dağlı  
   * **Durum:** Akademik incelemede / CERN Zenodo tescilli.
@@ -1592,7 +1592,7 @@ Bilimsel ilerleme doğası gereği çift yönlüdür. **Florian Standhartinger**
 
 @software{werr2026,
   author    = {Volkan Dağlı and Zerrin Dağlı and Dağhan Dağlı},
-  title     = {werr: Zero-Memory System-One Decision Engine via Waves and Errors},
+  title     = {werr: Constant-Storage System-One Decision Engine via Waves and Errors},
   year      = {2026},
   url       = {https://github.com/pCwOrM/werr},
   doi       = {10.5281/zenodo.22939253}
@@ -1631,7 +1631,7 @@ Bilimsel ilerleme doğası gereği çift yönlüdür. **Florian Standhartinger**
   url           = {https://ssrn.com/abstract=7626279}
 }
 @article{dagli2026lean4_oed,
-  title        = {Zero-Storage Procedural Neural Synthesis via Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation},
+  title        = {Constant-Storage Procedural Neural Synthesis via Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation},
   author       = {Da{\u{g}}l{\i}, Volkan and Da{\u{g}}l{\i}, Zerrin and Da{\u{g}}l{\i}, Da{\u{g}}han},
   journal      = {arXiv preprint arXiv:2609.33066 [cs.LG, cs.AI, cs.LO]},
   year         = {2026},
@@ -1653,7 +1653,7 @@ Bilimsel ilerleme doğası gereği çift yönlüdür. **Florian Standhartinger**
 }
 
 @article{dagli2026werrsoma,
-  title        = {Bio-Synthetic Neuromorphic Interfacing: Integration of a Zero-Memory Fractal Decision Engine with the Whole-Brain Drosophila Melanogaster Connectome},
+  title        = {Bio-Synthetic Neuromorphic Interfacing: Integration of a Constant-Storage Fractal Decision Engine with the Whole-Brain Drosophila Melanogaster Connectome},
   author       = {Da{\u{g}}l{\i}, Da{\u{g}}han and Da{\u{g}}l{\i}, Volkan and Da{\u{g}}l{\i}, Zerrin},
   journal      = {Zenodo Open Science Archive},
   year         = {2026},
@@ -1682,7 +1682,7 @@ Bu yazılım ve refleks karar algoritmaları **[Business Source License 1.1 (BSL
 [![GitHub Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=github&logoColor=white)](https://github.com/sponsors/pCwOrM)
 [![Support on USDT TRC20](https://img.shields.io/badge/Destek-USDT%20TRC20-009393?logo=tether&logoColor=white)](#-sponsorluk-ve-hibe-destekleri)
 
-WERR, bağımsız ve patent korumalı açık kaynaklı matematiksel yapay zekâ araştırma projesidir. Katkılarınız; Sıfır-VRAM uç yapay zekâ kıyaslamalarımızı, EVM zincir-üstü karar orakıllarımızı ve kamu yararına açık akademik geliştirme araçlarımızı hızlandırır.
+WERR, bağımsız ve patent korumalı açık kaynaklı matematiksel yapay zekâ araştırma projesidir. Katkılarınız; Sabit-Depolamalı (O(1)) uç yapay zekâ kıyaslamalarımızı, EVM zincir-üstü karar orakıllarımızı ve kamu yararına açık akademik geliştirme araçlarımızı hızlandırır.
 
 ### 🏛️ Kurumsal ve Akademik Künye
 

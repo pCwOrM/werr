@@ -15,7 +15,7 @@
 > **Title:** *Unitary Black Hole Page Curve Reconstruction via Wormhole Error-Kernel Invariants: Non-Dissipative State Preservation, 40-Core Bare-Metal Telemetry, and Formal Verification*  
 > **Authors:** Volkan Dağlı¹ (Corresponding Author), Dr. Zerrin Dağlı², Dağhan Dağlı³  
 > ¹ *Anadolu University, Eskişehir, Turkey & ITouch Systems Research Group, Mersin, Turkey* (ORCID: [0009-0000-1587-8703](https://orcid.org/0009-0000-1587-8703))  
-> ² *Mersin University & Yusuf Kalkavan Anatolian High School, Mersin, Turkey* (ORCID: [0000-0001-9490-6425](https://orcid.org/0000-0001-9490-6425))  
+> ² *Mersin University, Mersin, Turkey* (ORCID: [0000-0001-9490-6425](https://orcid.org/0000-0001-9490-6425))  
 > ³ *Toros Science College, Mersin, Turkey* (ORCID: [0009-0003-2492-8313](https://orcid.org/0009-0003-2492-8313))  
 > **Permanent DOI:** [https://doi.org/10.5281/zenodo.22961999](https://doi.org/10.5281/zenodo.22961999) (Concept) │ [https://doi.org/10.5281/zenodo.22978460](https://doi.org/10.5281/zenodo.22978460) (v2) │ [v1 Archived: 22962000](https://zenodo.org/records/22962000)  
 > **Direct Zenodo Record:** [https://zenodo.org/records/22978460](https://zenodo.org/records/22978460)  

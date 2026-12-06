@@ -9,7 +9,7 @@ Every tweet is strictly validated for Twitter's 280-character limit (accounting 
 ```text
 1/8 ⚡ AI dogma claimed deterministic System-1 needs 80GB H100s & gigabytes of weights.
 We reject that paradigm.
-Introducing WERR: the first Zero-Memory Fractal Decision Engine.
+Introducing WERR: the first Constant-Storage Fractal Decision Engine.
 0 Bytes VRAM. 24-Byte Seed. Sub-1ms on CPU! 🧵👇
 @karpathy @fchollet #AI #ZeroVRAM #EdgeAI
 ```

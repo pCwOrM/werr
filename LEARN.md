@@ -66,7 +66,7 @@ python -m unittest discover tests -v
 ```bash
 python benchmarks/snake/benchmark_snake.py --steps 300 --mode compare
 ```
-Observe how the zero-memory reflex engine steers the agent with zero VRAM overhead.
+Observe how the constant-storage reflex engine steers the agent with zero VRAM overhead.
 
 ---
 

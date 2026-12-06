@@ -1,6 +1,6 @@
 # ⚡ WERR Ecosystem Contributors & Open-Science Collaborators
 
-We gratefully acknowledge the researchers, engineers, and open-science contributors who have advanced the **WERR (Waves & Errors)** Zero-Memory Fractal System-One Decision Engine and its companion mathematical & formal verification repositories.
+We gratefully acknowledge the researchers, engineers, and open-science contributors who have advanced the **WERR (Waves & Errors)** Constant-Storage Fractal System-One Decision Engine and its companion mathematical & formal verification repositories.
 
 ---
 
@@ -9,9 +9,9 @@ We gratefully acknowledge the researchers, engineers, and open-science contribut
 * **Volkan Dağlı ([@pCwOrM](https://github.com/pCwOrM))** — *Principal Investigator & Creator of the WERR / Answerr / Werracle Tri-Ecosystem*  
   Anadolu University & ITouch Systems Research Labs • ORCID: [`0009-0000-1587-8703`](https://orcid.org/0009-0000-1587-8703)
 * **Zerrin Dağlı** — *Co-Author, Formal Verification & Mathematical Physics*  
-  Mersin University & Yusuf Kalkavan Anadolu Lisesi • ORCID: [`0000-0001-9490-6425`](https://orcid.org/0000-0001-9490-6425)
+  Mersin University • ORCID: [`0000-0001-9490-6425`](https://orcid.org/0000-0001-9490-6425)
 * **Dağhan Dağlı** — *Co-Author, Computational Synthesis & Connectome Dynamics*  
-  Toros Science High School, MEV (Toros University) • ORCID: [`0009-0003-2492-8313`](https://orcid.org/0009-0003-2492-8313)
+  Toros University • ORCID: [`0009-0003-2492-8313`](https://orcid.org/0009-0003-2492-8313)
 
 ---
 

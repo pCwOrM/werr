@@ -34,7 +34,7 @@ v0.2.2 ile hayata geçirilen 4 ana iyileştirme ve 10 alt kategoride 100 senaryo
 | **Toplam Senaryo** | **100 / 100** | 100 | Eksiksiz |
 | **Toplam Çalışma Süresi** | **2.85 saniye** | < 10 s | Mükemmel |
 | **Ortalama Karar Gecikmesi** | **8.406 ms / karar** | < 10.0 ms | **Başarılı** |
-| **Tensör Bellek (VRAM)** | **0 Byte** | Strict Zero-Memory | Korundu |
+| **Tensör Bellek (VRAM)** | **0 Byte** | Strict Constant-Storage | Korundu |
 | **İşlenen Kalibrasyon Adedi** | 100 örnek | 100 örnek | Tam Adaptasyon |
 | **Tuzak Kelime Seçilme Oranı** | **%0 (0 / 10)** | <%5 | **Kusursuz** |
 | **MariaDB Toplam Karar** | **1090** (+100 yeni) | - | Senkronize |

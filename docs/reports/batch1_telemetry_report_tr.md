@@ -80,4 +80,4 @@ GENEL ORTALAMA     | 223  |      63.7%       |      94.6%       | +30.9% (Tarihi
 ============================================================================================
 ```
 
-> **Bilimsel Not:** 1. Dalganın en kritik bulgusu, tek koordinatın finansal risk (%35.0) ve oyun taktiğinde (%40.0) kaotik biçimde çakılmasına karşın, Auto-Seed Router ile anında sırasıyla **%100.0** ve **%95.0** doğruluk eşiğine fırlamış olmasıdır. Genel doğruluk **%63.7'den %94.6'ya (+%30.9 net artış)** sıçramış, sıfır-bellekli Sistem-1 karar motorunun çok alanlı geçerliliğini ilk kez ampirik olarak ispatlamıştır.
+> **Bilimsel Not:** 1. Dalganın en kritik bulgusu, tek koordinatın finansal risk (%35.0) ve oyun taktiğinde (%40.0) kaotik biçimde çakılmasına karşın, Auto-Seed Router ile anında sırasıyla **%100.0** ve **%95.0** doğruluk eşiğine fırlamış olmasıdır. Genel doğruluk **%63.7'den %94.6'ya (+%30.9 net artış)** sıçramış, sabit-depolamalı Sistem-1 karar motorunun çok alanlı geçerliliğini ilk kez ampirik olarak ispatlamıştır.

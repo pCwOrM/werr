@@ -24,11 +24,11 @@ This document contains pre-formatted Pull Request (PR) snippets, direct submissi
 * **Target Repositories:**
   - [`awesome-decentralized-ai`](https://github.com/topics/decentralized-ai)
   - [`awesome-web3-ai`](https://github.com/topics/web3-ai)
-* **PR / Issue Title:** `Add Werracle: Zero-Storage On-Chain AI Decision Oracle in 32-Byte Slot (~21k gas)`
+* **PR / Issue Title:** `Add Werracle: Constant-Storage On-Chain AI Decision Oracle in 32-Byte Slot (~21k gas)`
 * **Category:** *On-Chain AI / Smart Contract Oracles*
 * **Snippet to Add into `README.md`:**
 ```markdown
-- [Werracle](https://github.com/pCwOrM/werracle) - Zero-storage on-chain AI decision oracle running inside a single 32-byte EVM storage slot (`bytes32`). Uses Q16.16 fixed-point polynomial escape dynamics to execute intra-block reflex triage in 21,438 gas, providing sub-millisecond MEV and flash-loan defense (15x cheaper than ZK-ML).
+- [Werracle](https://github.com/pCwOrM/werracle) - Constant-storage on-chain AI decision oracle running inside a single 32-byte EVM storage slot (`bytes32`). Uses Q16.16 fixed-point polynomial escape dynamics to execute intra-block reflex triage in 21,438 gas, providing sub-millisecond MEV and flash-loan defense (15x cheaper than ZK-ML).
 ```
 
 ---

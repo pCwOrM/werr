@@ -16,8 +16,8 @@
 > **Başlık:** *Unitary Black Hole Page Curve Reconstruction via Wormhole Error-Kernel Invariants: Non-Dissipative State Preservation, 40-Core Bare-Metal Telemetry, and Formal Verification*  
 > **Yazarlar:** Volkan Dağlı¹ (Sorumlu Yazar), Dr. Zerrin Dağlı², Dağhan Dağlı³  
 > ¹ *Anadolu Üniversitesi, Eskişehir & ITouch Bilişim Sistemleri Araştırma Grubu, Mersin* (ORCID: [0009-0000-1587-8703](https://orcid.org/0009-0000-1587-8703))  
-> ² *Mersin Üniversitesi & Yusuf Kalkavan Anadolu Lisesi, Mersin* (ORCID: [0000-0001-9490-6425](https://orcid.org/0000-0001-9490-6425))  
-> ³ *Toros Fen Lisesi, Mersin* (ORCID: [0009-0003-2492-8313](https://orcid.org/0009-0003-2492-8313))  
+> ² *Mersin Üniversitesi, Mersin* (ORCID: [0000-0001-9490-6425](https://orcid.org/0000-0001-9490-6425))  
+> ³ *Toros Üniversitesi, Mersin* (ORCID: [0009-0003-2492-8313](https://orcid.org/0009-0003-2492-8313))  
 > **Kalıcı DOI:** [https://doi.org/10.5281/zenodo.22961999](https://doi.org/10.5281/zenodo.22961999) (Ana Konsept) │ [https://doi.org/10.5281/zenodo.22978460](https://doi.org/10.5281/zenodo.22978460) (v2) │ [v1 Arşiv: 22962000](https://zenodo.org/records/22962000)  
 > **Zenodo Kaydı:** [https://zenodo.org/records/22978460](https://zenodo.org/records/22978460)  
 > **Preprint Makale (PDF):** [`Dagli_2026_Wormhole_Error-Kernel_Page_Curve_preprint_v2.pdf`](https://zenodo.org/records/22978460/files/Dagli_2026_Wormhole_Error-Kernel_Page_Curve_preprint_v2.pdf/content)
