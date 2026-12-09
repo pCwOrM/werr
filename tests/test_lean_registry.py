@@ -12,8 +12,8 @@ class TestLeanRegistry(unittest.TestCase):
         summary = verify_zero_sorry_corpus()
         self.assertTrue(summary["zero_sorry_verified"])
         self.assertEqual(summary["failing_suites"], [])
-        self.assertEqual(summary["total_suites"], 10)
-        self.assertGreaterEqual(summary["total_verified_theorems"], 764)
+        self.assertGreaterEqual(summary["total_suites"], 11)
+        self.assertGreaterEqual(summary["total_verified_theorems"], 793)
 
     def test_suites_and_lookup(self) -> None:
         suites = list_verified_suites()
@@ -21,6 +21,7 @@ class TestLeanRegistry(unittest.TestCase):
         for expected in (
             "general-divisor-theorem",
             "gap-lean4-phase3",
+            "single-seed-procedural-xor",
             "holomorphic-collatz",
             "werracle-fixedpoint",
             "niemeier-a8-moonshine",
