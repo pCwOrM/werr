@@ -309,14 +309,14 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
 
 ## 🔬 Ecosystem Lean 4 Proof Registry (`werr.lean_registry`)
 
-`werr` ships an embedded, machine-checked registry of the Dagli Lab / WERR Lean 4 proof corpus (`10 suites · 63 files · 764 verified theorems/lemmas · 0 sorry`):
+`werr` ships an embedded, machine-checked registry of the Dagli Lab / WERR Lean 4 proof corpus (`11 suites · 64 files · 865 original theorems/lemmas + 1,289 external axiom-free references = 2,154 searchable · 0 sorry`):
 
 ```python
 from werr import list_verified_suites, find_theorems, verify_zero_sorry_corpus
 
 suites = list_verified_suites()
 matches = find_theorems("orbit", limit=10)
-status = verify_zero_sorry_corpus()  # {"total_theorems": 764, "total_real_sorry": 0, ...}
+status = verify_zero_sorry_corpus()  # {"total_verified_theorems": 865, "total_searchable_theorems": 2154, ...}
 ```
 
 See [docs/LEAN4_ECOSYSTEM_PROOFS.md](docs/LEAN4_ECOSYSTEM_PROOFS.md) for the full suite breakdown.

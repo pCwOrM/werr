@@ -13,7 +13,7 @@ class TestLeanRegistry(unittest.TestCase):
         self.assertTrue(summary["zero_sorry_verified"])
         self.assertEqual(summary["failing_suites"], [])
         self.assertGreaterEqual(summary["total_suites"], 11)
-        self.assertGreaterEqual(summary["total_verified_theorems"], 793)
+        self.assertGreaterEqual(summary["total_verified_theorems"], 865)
 
     def test_suites_and_lookup(self) -> None:
         suites = list_verified_suites()

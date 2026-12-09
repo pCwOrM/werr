@@ -1,16 +1,16 @@
 # Canonical Lean 4 Verified Theorem Registry (`0 sorry` Ecosystem)
 
-- **Generated (UTC):** `2026-12-09T16:52:50.878903+00:00`
-- **Dagli Lab Original Suites:** `11` · **Files:** `64` · **Kernel-Checked Theorems/Lemmas:** **`793`** · **Real `sorry` Count:** **`0`**
-- **External MIT Reference Suites (Mathlib v4.36.0):** `2` · **Files:** `52` · **Theorems/Lemmas:** **`1203`** · **Total Searchable Index:** **`1996`**
+- **Generated (UTC):** `2026-12-09T17:59:12.333091+00:00`
+- **Dagli Lab Original Suites:** `11` · **Files:** `64` · **Kernel-Checked Theorems/Lemmas:** **`865`** · **Real `sorry` Count:** **`0`**
+- **External MIT Reference Suites (Mathlib v4.36.0):** `2` · **Files:** `52` · **Theorems/Lemmas:** **`1289`** · **Total Searchable Index:** **`2154`**
 
 ## Dagli Lab / WERR Original Suites
 
 | Suite | Formalization Scope | Files | Theorems | Repository | Archive / arXiv |
 | :--- | :--- | :---: | :---: | :--- | :--- |
 | `schonhage-tensor` | Schönhage Trilinear Tensor Carrier Compression | 30 | **397** | [pCwOrM/integer-mult-bounds](https://github.com/pCwOrM/integer-mult-bounds) | `10.5281/zenodo.23232541` · `arXiv:2610.14263` |
-| `gap-lean4-phase1-2` | GAP -> Lean 4 Computational Group Theory (Phase 1-2, v0.2.0) | 8 | **75** | [pCwOrM/gap-lean4-port](https://github.com/pCwOrM/gap-lean4-port) | `10.5281/zenodo.23045504` · `arXiv:2609.38492` |
-| `gap-lean4-phase3` | GAP -> Lean 4 Permutation Group Orders & Orbit-Stabilizer (Phase 3, v0.3.0) | 9 | **115** | [Lexovian/gap-lean4-port](https://github.com/Lexovian/gap-lean4-port) | `10.5281/zenodo.24448459` · `arXiv:submit/8416655 [cs.LO]` |
+| `gap-lean4-phase1-2` | GAP -> Lean 4 Computational Group Theory (Phase 1-2, v2.0.1 / Codebase v0.2.0) | 8 | **100** | [pCwOrM/gap-lean4-port](https://github.com/pCwOrM/gap-lean4-port) | `10.5281/zenodo.25019442` · `arXiv:2609.38492 (v2 submit/8504409)` |
+| `gap-lean4-phase3` | GAP -> Lean 4 Permutation Group Orders & Orbit-Stabilizer (Phase 3, v0.3.0) | 9 | **162** | [Lexovian/gap-lean4-port](https://github.com/Lexovian/gap-lean4-port) | `10.5281/zenodo.24448459` · `arXiv:submit/8416655 [cs.LO]` |
 | `general-divisor-theorem` | General Divisor Theorem (GDT v3.1.0) & Bidirectional Equivalence | 10 | **82** | [pCwOrM/general-divisor-theorem](https://github.com/pCwOrM/general-divisor-theorem) | `10.5281/zenodo.24663045` · `Zenodo Preprint (v3.1.0)` |
 | `single-seed-procedural-xor` | Single-Seed Procedural XOR & Complete 16/16 Boolean Expressivity (XorBoundaryProof.lean) | 1 | **29** | [pCwOrM/fractal-neural-synthesis](https://github.com/pCwOrM/fractal-neural-synthesis) | `10.5281/zenodo.24808068` · `arXiv:2612.10752 [cs.LG]` |
 | `holomorphic-collatz` | Holomorphic Collatz Dynamics & 2-Adic Parity Barrier | 1 | **20** | [pCwOrM/hermes-verifiable-math](https://github.com/pCwOrM/hermes-verifiable-math) | `10.5281/zenodo.24060394` · `arXiv:2611.11641 [cs.LO]` |
@@ -25,4 +25,4 @@
 | Suite | Scope | Files | Theorems | Upstream Repository | License / Toolchain |
 | :--- | :--- | :---: | :---: | :--- | :--- |
 | `lean-geometry-pde` | Lorentzian Geometry, Sobolev Spaces (H^1 -> L^6, Poincare, Trace) & Wave Decay (Mathlib v4.36.0) | 37 | **659** | [richardsondx/lean-geometry-pde](https://github.com/richardsondx/lean-geometry-pde) | `MIT` · `leanprover/lean4:v4.36.0` |
-| `deepmind-paperlib-werr-core` | Google DeepMind PaperLib Curated Axiom-Free Core (Complex Quadratic/Fatou-Julia, Niemeier Glue/Alcove, Strassen Bilinear Tensor, Collatz Krasikov, ZMod Congruence, Normalizer Orbit) | 15 | **544** | [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) | `Apache-2.0` · `leanprover/lean4:v4.36.0` |
+| `deepmind-paperlib-werr-core` | Google DeepMind PaperLib Curated Axiom-Free Core (Complex Quadratic/Fatou-Julia, Niemeier Glue/Alcove, Strassen Bilinear Tensor, Collatz Krasikov, ZMod Congruence, Normalizer Orbit) | 15 | **630** | [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) | `Apache-2.0` · `leanprover/lean4:v4.36.0` |
