@@ -6,7 +6,7 @@
 [![arXiv Flagship: 2611.32393](https://img.shields.io/badge/arXiv-2611.32393_%7C_2609.25498_%7C_2609.33066-b31b1b.svg?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.32393)
 [![alphaXiv: 2609.25498](https://img.shields.io/badge/alphaXiv-2609.25498_(Poster%20v2)-6d28d9.svg)](https://www.alphaxiv.org/abs/2609.25498)
 [![Elsevier SSRN](https://img.shields.io/badge/SSRN-7659198_(v4.0)_%7C_7641538_%7C_7626279_%7C_7741559-005a9c.svg?logo=elsevier&logoColor=white)](https://dx.doi.org/10.2139/ssrn.7741559)
-[![Hugging Face: WERR Lab](https://img.shields.io/badge/Hugging_Face-WERR_Lab_%C2%B7_8_Papers_%C2%B7_2_Models_%C2%B7_2_Datasets_%C2%B7_1_Space-FFD21E.svg?logo=huggingface&logoColor=black)](https://huggingface.co/werr-lab)
+[![Hugging Face: WERR Lab](https://img.shields.io/badge/Hugging_Face-WERR_Lab_%C2%B7_9_Papers_%C2%B7_2_Models_%C2%B7_2_Datasets_%C2%B7_1_Space-FFD21E.svg?logo=huggingface&logoColor=black)](https://huggingface.co/werr-lab)
 [![License: BSL 1.1](https://img.shields.io/badge/License-BSL_1.1-0ea5e9.svg)](LICENSE)
 [![Gemma 4 SWE Agent: Apache 2.0](https://img.shields.io/badge/Gemma4_SWE_Agent-Apache_2.0-22c55e.svg)](gemma4_swe_agent/LICENSE)
 [![Kaggle Paper DOI](https://img.shields.io/badge/Kaggle_Paper-10.34740%2Fkaggle%2Fw%2F125932-20beff.svg)](https://doi.org/10.34740/kaggle/w/125932)
@@ -307,14 +307,14 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
 
 ## 🔬 Ecosystem Lean 4 Proof Registry (`werr.lean_registry`)
 
-`werr` ships an embedded, machine-checked registry of the Dagli Lab / WERR Lean 4 proof corpus (`11 suites · 64 files · 865 original theorems/lemmas + 1,578 external axiom-free references = 2,443 searchable · 0 sorry`):
+`werr` ships an embedded, machine-checked registry of the Dagli Lab / WERR Lean 4 proof corpus (`13 suites · 67 files · 986 original theorems/lemmas + 1,578 external axiom-free references = 2,564 searchable · 0 sorry`):
 
 ```python
 from werr import list_verified_suites, find_theorems, verify_zero_sorry_corpus
 
 suites = list_verified_suites()
 matches = find_theorems("orbit", limit=10)
-status = verify_zero_sorry_corpus()  # {"total_verified_theorems": 865, "total_searchable_theorems": 2443, ...}
+status = verify_zero_sorry_corpus()  # {"total_verified_theorems": 986, "total_searchable_theorems": 2564, ...}
 ```
 
 See [docs/LEAN4_ECOSYSTEM_PROOFS.md](docs/LEAN4_ECOSYSTEM_PROOFS.md) for the full suite breakdown.
