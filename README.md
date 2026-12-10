@@ -275,14 +275,12 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
 ### 1. Certified Mathematical Records & Formal Verification (`0 sorry`)
 * **🥇 NSF ICARM Elliptic Curve Rank Leaderboard ([`elliptic-rank.icarm.cloud/user/114`](https://elliptic-rank.icarm.cloud/user/114)):** **230 certified high-rank elliptic curves** (`#4308–#4537`) over $\mathbb{Q}$ with **100% complete prime conductor factorization ($\log N$)** up to Rank $\ge 19$ (`#4323`), achieving **30 First-Place (#1 Gold) Records**, **80 Podium (Top-3)**, and **418 Top-10** placements across 43 categories (building upon the foundational fibration families of Elkies, Dujella, Rubinstein, and Klagsbrun; supported under NSF Grant `DMS-2425401`).
 * **🥇 Schönhage Trilinear Multiplication Tensor Bound ([`arXiv:2610.14263`](https://arxiv.org/abs/2610.14263) • [`CrocSwap/integer-mult-bounds#226`](https://github.com/CrocSwap/integer-mult-bounds/pull/226)):** Constructive 15-round bipartite carrier matching at dimensions $h=23, 25$ eliminating 185 carrier roles and **377,890 physical wires** ($W = 177,284,805 \to 176,906,915$), certifying $\kappa = 826,215,307 / 20,000,000,000,000 \approx 4.131076535 \times 10^{-5}$ ($1.377\times$ net gain over PR #49), formally incorporated into `CrocSwap/integer-mult-bounds` (`commit 50d76881`) and verified in Lean 4 (`0 sorry`).
-* **📐 865 Machine-Checked Theorems/Lemmas in Lean 4 (`11 Suites · 64 Files · 0 sorry`):**
-  * **Single-Seed Procedural XOR & 16/16 Boolean Completeness (`XorBoundaryProof.lean`):** 27 zero-dependency Lean 4.21.0 theorems (`0 sorry`, `[propext]` only) certifying the 1969 affine XOR obstruction and constructive 3-scalar seeds for all 16/16 two-input Boolean gates ([`arXiv:2612.10752`](https://arxiv.org/abs/2612.10752) • [`10.5281/zenodo.24808068`](https://doi.org/10.5281/zenodo.24808068)).
-  * **Holomorphic Collatz Dynamics (`CollatzAttractor.lean`):** 20 theorems/lemmas (`0 sorry`) certifying multiplier cohomology invariance ($\mu_f(\{1,2\}) = 3/4 < 1$), Koenigs linearization jets, negative Schwarzian derivative, and 2-adic Haar–Fatou resonance ([`arXiv:2611.11641`](https://arxiv.org/abs/2611.11641) • [`10.5281/zenodo.24060394`](https://doi.org/10.5281/zenodo.24060394)).
-  * **General Divisor Theorem (`GDT v3.0`):** 81 theorems/lemmas (`0 sorry`) formalizing Dan Hawkley's residue density framework ([`10.5281/zenodo.23316068`](https://doi.org/10.5281/zenodo.23316068)).
-  * **Computational Group Theory (`gap-lean4-port`):** 35 theorems (`0 sorry`) formalizing Charles Sims' Schreier-Sims stabilizer chains (`GAP-0299`), backtrack ordered partitions (`GAP-0332`), and modular ring inverses (`GAP-0331`) ([`arXiv:2609.38492`](https://arxiv.org/abs/2609.38492)).
-  * **Procedural Boundary Synthesis & EVM Fixed-Point Bounds (Paper 5 v3):** 20 core zero-dep theorems (`WerracleProofV3.lean`, Lean 4.21.0, `0 sorry`) + extended lemmas verifying `ZMod 9` ($\mathbb{Z}/9\mathbb{Z}$) principal ideal closure ($\mathcal{I}_3 = \{0,3,6\}$), inductive loop-invariant Q16.16 overflow safety, and calibrated opcode gas bounds ([`arXiv:2609.33066`](https://arxiv.org/abs/2609.33066) • [`10.5281/zenodo.24856848`](https://doi.org/10.5281/zenodo.24856848)).
-  * **24D Niemeier Lattice $A_8^3$, WerreduR & Güneş Dili:** Complete formal specifications (`0 sorry`) across lattice unimodularity ($\chi=24, \ell=9$), horizon complementarity ($B(t)+S(t)=1$), and deterministic morphological parsing.
-
+* **📐 865 Machine-Checked Theorems/Lemmas in Lean 4 (`11 Suites · 64 Files · 0 sorry`, plus `1,578` Curated External Axiom-Free Reference Theorems = `2,443` Searchable):**
+  * **Schönhage Trilinear Tensor Compression (`integer-mult-bounds`):** 397 theorems/lemmas (`0 sorry`, [`arXiv:2610.14263`](https://arxiv.org/abs/2610.14263) · [`10.5281/zenodo.23232541`](https://doi.org/10.5281/zenodo.23232541)).
+  * **Computational Group Theory (`gap-lean4-port` Phases 1–3):** 100 theorems/lemmas in Phase 1–2 (`pCwOrM/gap-lean4-port`, `v2.0.1`, [`arXiv:2609.38492`](https://arxiv.org/abs/2609.38492) · [`10.5281/zenodo.25019442`](https://doi.org/10.5281/zenodo.25019442)) + 162 theorems/lemmas in Phase 3 (`Lexovian/gap-lean4-port`, `arXiv:submit/8416655 [cs.LO]`, [`10.5281/zenodo.24448459`](https://doi.org/10.5281/zenodo.24448459)).
+  * **General Divisor Theorem (`GDT v3.1.0`):** 82 theorems/lemmas (`0 sorry`, [`10.5281/zenodo.24663045`](https://doi.org/10.5281/zenodo.24663045)) · **Single-Seed Procedural XOR (`XorBoundaryProof.lean`):** 29 theorems/lemmas (`0 sorry`, [`arXiv:2612.10752`](https://arxiv.org/abs/2612.10752) · [`10.5281/zenodo.24808068`](https://doi.org/10.5281/zenodo.24808068)).
+  * **Werracle Fixed-Point, `ZMod 9` & Page Curve:** 41 theorems/lemmas (`WerracleProofV3.lean`, `0 sorry`, [`arXiv:2609.33066v2`](https://arxiv.org/abs/2609.33066)) · **Holomorphic Collatz & 2-Adic Parity:** 20 theorems/lemmas (`0 sorry`, [`arXiv:2611.11641`](https://arxiv.org/abs/2611.11641)).
+  * **24D Niemeier Lattice $A_8^3$ (15), Güneş Dili (8, `arXiv:submit/8248674`), WerreduR (7) & `werr-pitch-tracker` (4):** All `0 sorry` · **External Axiom-Free References (Cited with Attribution):** [`richardsondx/lean-geometry-pde`](https://github.com/richardsondx/lean-geometry-pde) (659 MIT), [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) curated `PaperLib` core (630 Apache-2.0, `0 megatheorem`), and [`OperatorPhoenix/lean4-standalone-proofs`](https://github.com/OperatorPhoenix/lean4-standalone-proofs) (289 Apache-2.0/CC-BY-4.0, Phoenix 2026: Quadro $H \le 2$ XOR wall, $H=3$ witness, VC-dimension ceiling, Q16.16 rounding, Schur-Jury/Bernstein) indexed in [`werr.lean_registry`](https://github.com/pCwOrM/werr) & [`hermes-verifiable-math`](https://github.com/pCwOrM/hermes-verifiable-math).
 ### 2. Curated Ecosystem Recognitions & Benchmark Evaluations
 * **Merged Upstream Pull Requests:**
   * ✅ **[`wbierbower/awesome-physics#16`](https://github.com/wbierbower/awesome-physics/pull/16):** Featured in *Quantum Physics* for unitary Black Hole Page Curve simulation.
@@ -309,14 +307,14 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
 
 ## 🔬 Ecosystem Lean 4 Proof Registry (`werr.lean_registry`)
 
-`werr` ships an embedded, machine-checked registry of the Dagli Lab / WERR Lean 4 proof corpus (`11 suites · 64 files · 865 original theorems/lemmas + 1,289 external axiom-free references = 2,154 searchable · 0 sorry`):
+`werr` ships an embedded, machine-checked registry of the Dagli Lab / WERR Lean 4 proof corpus (`11 suites · 64 files · 865 original theorems/lemmas + 1,578 external axiom-free references = 2,443 searchable · 0 sorry`):
 
 ```python
 from werr import list_verified_suites, find_theorems, verify_zero_sorry_corpus
 
 suites = list_verified_suites()
 matches = find_theorems("orbit", limit=10)
-status = verify_zero_sorry_corpus()  # {"total_verified_theorems": 865, "total_searchable_theorems": 2154, ...}
+status = verify_zero_sorry_corpus()  # {"total_verified_theorems": 865, "total_searchable_theorems": 2443, ...}
 ```
 
 See [docs/LEAN4_ECOSYSTEM_PROOFS.md](docs/LEAN4_ECOSYSTEM_PROOFS.md) for the full suite breakdown.

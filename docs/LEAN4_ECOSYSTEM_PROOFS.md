@@ -1,8 +1,8 @@
 # Canonical Lean 4 Verified Theorem Registry (`0 sorry` Ecosystem)
 
-- **Generated (UTC):** `2026-12-09T17:59:12.333091+00:00`
+- **Generated (UTC):** `2026-12-10T09:44:45.428249+00:00`
 - **Dagli Lab Original Suites:** `11` · **Files:** `64` · **Kernel-Checked Theorems/Lemmas:** **`865`** · **Real `sorry` Count:** **`0`**
-- **External MIT Reference Suites (Mathlib v4.36.0):** `2` · **Files:** `52` · **Theorems/Lemmas:** **`1289`** · **Total Searchable Index:** **`2154`**
+- **External MIT Reference Suites (Mathlib v4.36.0):** `3` · **Files:** `56` · **Theorems/Lemmas:** **`1578`** · **Total Searchable Index:** **`2443`**
 
 ## Dagli Lab / WERR Original Suites
 
@@ -26,3 +26,4 @@
 | :--- | :--- | :---: | :---: | :--- | :--- |
 | `lean-geometry-pde` | Lorentzian Geometry, Sobolev Spaces (H^1 -> L^6, Poincare, Trace) & Wave Decay (Mathlib v4.36.0) | 37 | **659** | [richardsondx/lean-geometry-pde](https://github.com/richardsondx/lean-geometry-pde) | `MIT` · `leanprover/lean4:v4.36.0` |
 | `deepmind-paperlib-werr-core` | Google DeepMind PaperLib Curated Axiom-Free Core (Complex Quadratic/Fatou-Julia, Niemeier Glue/Alcove, Strassen Bilinear Tensor, Collatz Krasikov, ZMod Congruence, Normalizer Orbit) | 15 | **630** | [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) | `Apache-2.0` · `leanprover/lean4:v4.36.0` |
+| `operatorphoenix-quadro-vc` | OperatorPhoenix Independent Lean 4 Proofs: Quadro H<=2 XOR Impossibility, Sharp H=3 Witness, n-Bit Parity Wall, Q16.16 Rounding, VC-Dimension Ceiling & Schur-Jury/Bernstein (Phoenix, 2026) | 4 | **289** | [OperatorPhoenix/lean4-standalone-proofs](https://github.com/OperatorPhoenix/lean4-standalone-proofs) | `Apache-2.0 / CC-BY-4.0` · `leanprover/lean4:v4.32.1 (commit 3944cb2)` |
