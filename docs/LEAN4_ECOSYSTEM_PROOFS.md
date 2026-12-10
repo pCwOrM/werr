@@ -1,12 +1,12 @@
 # Canonical Lean 4 Verified Theorem Registry (`0 sorry` Ecosystem)
 
-- **Generated (UTC):** `2026-12-10T09:44:45.428249+00:00`
-- **Dagli Lab Original Suites:** `11` · **Files:** `64` · **Kernel-Checked Theorems/Lemmas:** **`865`** · **Real `sorry` Count:** **`0`**
-- **External MIT Reference Suites (Mathlib v4.36.0):** `3` · **Files:** `56` · **Theorems/Lemmas:** **`1578`** · **Total Searchable Index:** **`2443`**
+- **Generated (UTC):** `2026-12-10T18:20:51.479430+00:00`
+- **Dagli Lab Original Suites:** `12` · **Files:** `66` · **Kernel-Checked Theorems/Lemmas:** **`935`** · **Real `sorry` Count:** **`0`**
+- **External Axiom-Free Reference Suites (Cited with Attribution):** `3` · **Files:** `56` · **Theorems/Lemmas:** **`1578`** · **Total Searchable Index:** **`2513`**
 
 ## Dagli Lab / WERR Original Suites
 
-| Suite | Formalization Scope | Files | Theorems | Repository | Archive / arXiv |
+| Suite | Formalization Scope | Files | Theorems | Public Repository / Archive | Archive / arXiv |
 | :--- | :--- | :---: | :---: | :--- | :--- |
 | `schonhage-tensor` | Schönhage Trilinear Tensor Carrier Compression | 30 | **397** | [pCwOrM/integer-mult-bounds](https://github.com/pCwOrM/integer-mult-bounds) | `10.5281/zenodo.23232541` · `arXiv:2610.14263` |
 | `gap-lean4-phase1-2` | GAP -> Lean 4 Computational Group Theory (Phase 1-2, v2.0.1 / Codebase v0.2.0) | 8 | **100** | [pCwOrM/gap-lean4-port](https://github.com/pCwOrM/gap-lean4-port) | `10.5281/zenodo.25019442` · `arXiv:2609.38492 (v2 submit/8504409)` |
@@ -19,8 +19,9 @@
 | `gunes-dili` | Gunes Dili Deterministic Morpho-Semantic Tokenization | 1 | **8** | [pCwOrM/gunes-dili](https://github.com/pCwOrM/gunes-dili) | `10.5281/zenodo.23273006` · `arXiv:submit/8248674` |
 | `werredur-horizon` | WerreduR Procedural Fractal Pedagogy & Horizon Complementarity | 1 | **7** | [jesmaat/WerreduR](https://github.com/jesmaat/WerreduR) | `10.5281/zenodo.23128224` · `Preprint` |
 | `werr-pitch-tracker` | WERR Pitch Tracker: MatchRV Monotonicity & Rational Safety | 1 | **4** | [pCwOrM/werr-pitch-tracker](https://github.com/pCwOrM/werr-pitch-tracker) | `GitHub Verified` · `Repository Formal Spec` |
+| `erdos30-sidon-renewal` | Erdos Problem #30: Closed-Form Renewal Proof of h(N) <= sqrt(N) + (2*sqrt(2)/3) N^(1/4) + 1 & Cyclic Anti-Hyperuniformity | 2 | **70** | [Zenodo 25064340](https://zenodo.org/records/25064340) | `10.5281/zenodo.25064340` · `arXiv:submit/8510442 [cs.LO]` |
 
-## External MIT Reference Suites (Upstream Libraries)
+## External Axiom-Free Reference Suites (Upstream Libraries)
 
 | Suite | Scope | Files | Theorems | Upstream Repository | License / Toolchain |
 | :--- | :--- | :---: | :---: | :--- | :--- |

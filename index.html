@@ -5666,6 +5666,7 @@ const CORPUS = [
   {g: 0, n: "[Paper] Orbital Error Dynamics (OED v4.0.1)", s: "arXiv:2609.30115v3 · Zenodo: 24899614", u: "https://arxiv.org/abs/2609.30115"},
   {g: 0, n: "[Paper] Constant-Storage Neural Synthesis & Lean 4 (v3)", s: "arXiv:2609.33066v2 · Zenodo: 24856848", u: "https://arxiv.org/abs/2609.33066"},
   {g: 0, n: "[Paper] Single-Seed Procedural XOR in Lean 4", s: "arXiv:2612.10752 · Zenodo: 24808068", u: "https://arxiv.org/abs/2612.10752"},
+  {g: 0, n: "[Paper] Erdős #30 Sidon Renewal & Barrier in Lean 4", s: "Zenodo: 25064340 · arXiv:submit/8510442 [cs.LO]", u: "https://doi.org/10.5281/zenodo.25064340"},
   {g: 0, n: "[Paper] Werracle: Intra-Block EVM Reflex Oracles", s: "arXiv:2609.30719 · SSRN: 7626279", u: "https://arxiv.org/abs/2609.30719"},
   {g: 0, n: "[Paper] Radar v3.0: Cross-Chain Liquidation RV", s: "Zenodo: 24665254 (v3.0.0)", u: "https://doi.org/10.5281/zenodo.24665254"},
   {g: 0, n: "[Paper] Schönhage Tensor Wire Bounds", s: "arXiv:2610.14263 · Zenodo: 23268580", u: "https://arxiv.org/abs/2610.14263"},
@@ -5677,7 +5678,8 @@ const CORPUS = [
   {g: 0, n: "[Paper] Dual-Process Gemma 4 SWE Agent", s: "Kaggle DOI: 10.34740/kaggle/w/125932", u: "https://doi.org/10.34740/kaggle/w/125932"},
 
   // Cluster 1: Machine-Verified Formal Proofs & Certified Records (Gold #f6b73c)
-  {g: 1, n: "[Lean 4] Single-Seed Procedural XOR & 16/16 Boolean Basis", s: "27 Zero-Dep Theorems • 0 sorry • arXiv:2612.10752", u: "https://arxiv.org/abs/2612.10752"},
+  {g: 1, n: "[Lean 4] Erdős #30 Sidon Renewal & Anti-Hyperuniformity", s: "70 Theorems • 3,312 lines • 0 sorry • Zenodo: 25064340", u: "https://doi.org/10.5281/zenodo.25064340"},
+  {g: 1, n: "[Lean 4] Single-Seed Procedural XOR & 16/16 Boolean Basis", s: "29 Zero-Dep Theorems • 0 sorry • arXiv:2612.10752", u: "https://arxiv.org/abs/2612.10752"},
   {g: 1, n: "[Lean 4] OrakExecRV: Sequencer & EIP-1153 Solvers", s: "22 Theorems • 0 sorry • Zenodo: 24668311", u: "https://doi.org/10.5281/zenodo.24668311"},
   {g: 1, n: "[Lean 4] General Divisor Theorem (GDT v3.1.0)", s: "82 Theorems • 0 sorry • Zenodo: 24663045", u: "https://doi.org/10.5281/zenodo.24663045"},
   {g: 1, n: "[Lean 4] GAP-Lean4 v2.0.1 (Schreier-Sims & BSGS)", s: "arXiv:2609.38492v2 • 0 sorry • Zenodo: 25019442", u: "https://doi.org/10.5281/zenodo.25019442"},
@@ -5699,7 +5701,7 @@ const CORPUS = [
 
   // Cluster 3: CERN Zenodo Archives & Open Datasets (Purple #b18cff)
   {g: 3, n: "[Open Dataset] WERR Open Decisions (Hugging Face)", s: "4,369 Records • 8.64 ms p50", u: "https://huggingface.co/datasets/pCwOrM/werr_open_decisions"},
-  {g: 3, n: "[CERN Archive] Grand Research Corpus Portal", s: "22 Verified Works • 2,154 Lean 4 Index", u: "https://pcworm.github.io/fractal-neural-synthesis/corpus.html"},
+  {g: 3, n: "[CERN Archive] Grand Research Corpus Portal", s: "23 Verified Works • 2,513 Lean 4 Index", u: "https://pcworm.github.io/fractal-neural-synthesis/corpus.html"},
   {g: 3, n: "[CERN Archive] Black Hole Page Curve Synthesis v5", s: "Zenodo: 10.5281/zenodo.23072120", u: "https://doi.org/10.5281/zenodo.23072120"},
   {g: 3, n: "[CERN Archive] WERR-Pi / WERR-Log6 CUDA Suite", s: "GitHub: Lexovian/werrpi", u: "https://github.com/Lexovian/werrpi"},
   {g: 3, n: "[CERN Archive] FNS v4.0 Replication Bundle", s: "Zenodo: 10.5281/zenodo.24495977", u: "https://doi.org/10.5281/zenodo.24495977"}
@@ -5752,8 +5754,8 @@ function buildCorpusList(){
       badgeBorder: "rgba(244, 63, 94, 0.3)",
       badgeTextColor: "#f43f5e",
       title: isTr ? "Lean 4 Doğrulama Külliyatı" : "Lean 4 Verification Suite",
-      desc: isTr ? "11 paket ve 64 dosyada 865 özgün teorem + 1.289 dış referans ile toplam 2.154 aranabilir makine-doğrulamalı Lean 4 teoremi (0 sorry, 0 özel aksiyom)." : "11 suites across 64 files: 865 original Lean 4 theorems plus 1,289 axiom-free references (2,154 searchable theorems, 0 sorry, 0 custom axioms).",
-      math: "865 Original + 1,289 Refs = 2,154 · 0 sorry"
+      desc: isTr ? "12 paket ve 66 dosyada 935 özgün teorem + 1.578 dış referans ile toplam 2.513 aranabilir makine-doğrulamalı Lean 4 teoremi (0 sorry, 0 özel aksiyom)." : "12 suites across 66 files: 935 original Lean 4 theorems plus 1,578 axiom-free references (2,513 searchable theorems, 0 sorry, 0 custom axioms).",
+      math: "935 Original + 1,578 Refs = 2,513 · 0 sorry"
     }
   ];
 
@@ -5775,7 +5777,7 @@ function buildCorpusList(){
         ${isTr ? "Tüm Akademik Külliyat, Ön Baskılar ve Veri Setleri" : "The Grand Academic Corpus, Preprints & Datasets"}
       </h3>
       <p style="color:var(--mist); max-width:64ch; margin:0 auto 24px; font-size:0.95rem;">
-        ${isTr ? "21 doğrulanmış eser, 19 kalıcı Zenodo CERN DOI arşivi, 8 arXiv ön baskısı, 4 SSRN makalesi, IAC 2026 bildirisi ve 215+ Lean 4 teoremi merkezi portalımızda canlıdır." : "Explore 21 verified works, 19 permanent Zenodo CERN DOI records, 8 arXiv preprints, 4 SSRN papers, IAC 2026 proceedings, and 215+ Lean 4 theorems at our central hub."}
+        ${isTr ? "23 doğrulanmış eser, 21 kalıcı Zenodo CERN DOI arşivi, 9 canlı arXiv ön baskısı (+ cs.LO işlemde), 4 SSRN makalesi, IAC 2026 bildirisi ve 935 özgün Lean 4 teoremi merkezi portalımızda canlıdır." : "Explore 23 verified works, 21 permanent Zenodo CERN DOI records, 9 live arXiv preprints (+ cs.LO in processing), 4 SSRN papers, IAC 2026 proceedings, and 935 original Lean 4 theorems at our central hub."}
       </p>
       <div style="display:flex; justify-content:center; gap:14px; flex-wrap:wrap;">
         <a href="https://pcworm.github.io/fractal-neural-synthesis/corpus.html" target="_blank" rel="noopener" class="corpus-portal-btn">
