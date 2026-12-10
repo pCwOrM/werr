@@ -1,8 +1,8 @@
 # Canonical Lean 4 Verified Theorem Registry (`0 sorry` Ecosystem)
 
-- **Generated (UTC):** `2026-12-10T20:27:30.346152+00:00`
-- **Dagli Lab Original Suites:** `13` · **Files:** `67` · **Kernel-Checked Theorems/Lemmas:** **`948`** · **Real `sorry` Count:** **`0`**
-- **External Axiom-Free Reference Suites (Cited with Attribution):** `3` · **Files:** `56` · **Theorems/Lemmas:** **`1578`** · **Total Searchable Index:** **`2526`**
+- **Generated (UTC):** `2026-12-10T20:38:25.801267+00:00`
+- **Dagli Lab Original Suites:** `13` · **Files:** `67` · **Kernel-Checked Theorems/Lemmas:** **`986`** · **Real `sorry` Count:** **`0`**
+- **External Axiom-Free Reference Suites (Cited with Attribution):** `3` · **Files:** `56` · **Theorems/Lemmas:** **`1578`** · **Total Searchable Index:** **`2564`**
 
 ## Dagli Lab / WERR Original Suites
 
@@ -20,8 +20,7 @@
 | `werredur-horizon` | WerreduR Procedural Fractal Pedagogy & Horizon Complementarity | 1 | **7** | [jesmaat/WerreduR](https://github.com/jesmaat/WerreduR) | `10.5281/zenodo.23128224` · `Preprint` |
 | `werr-pitch-tracker` | WERR Pitch Tracker: MatchRV Monotonicity & Rational Safety | 1 | **4** | [pCwOrM/werr-pitch-tracker](https://github.com/pCwOrM/werr-pitch-tracker) | `GitHub Verified` · `Repository Formal Spec` |
 | `erdos30-sidon-renewal` | Erdos Problem #30: Closed-Form Renewal Proof of h(N) <= sqrt(N) + (2*sqrt(2)/3) N^(1/4) + 1 & Cyclic Anti-Hyperuniformity | 2 | **70** | [Zenodo 25064340](https://zenodo.org/records/25064340) | `10.5281/zenodo.25064340` · `arXiv:submit/8510442 [cs.LO]` |
-
-| `werr-maritime-helm` | WERR Maritime Helm v2.0: Z/9Z, Q16.16 Safety, Paper 16 GPS/AIS Spoofing Isolation & Cadence Symmetry Breaking (`WerrMaritimeHelmProof.lean`) | 1 | **13** | [pCwOrM/WERRobotics](https://github.com/pCwOrM/WERRobotics) · [PrensesMTN/pico-dumen-hub#1](https://github.com/PrensesMTN/pico-dumen-hub/pull/1) | `Lean 4.21.0 (0 sorry)` · `TR 2026/020266` |
+| `erdos30-sidon-galois-lasserre` | Erdos Problem #30: Universal-Field Galois Self-Reciprocal Parity, Eisenstein/Gaussian Norms & Lasserre-2 Meta-Barrier | 1 | **51** | [Zenodo 25069726](https://zenodo.org/records/25069726) | `10.5281/zenodo.25069726` · `arXiv:submit/8511047 [cs.LO]` |
 
 ## External Axiom-Free Reference Suites (Upstream Libraries)
 
