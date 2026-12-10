@@ -51,6 +51,14 @@ from werr.lean_registry import (
     find_theorems,
     verify_zero_sorry_corpus,
 )
+from werr.spectral_guards import (
+    RENEWAL_EXACT_CONSTANT,
+    closed_form_renewal_upper_bound,
+    cyclic_anti_hyperuniformity_fano,
+    build_autocorr_from_ruler,
+    algebraic_parity_norm_guard,
+    verify_farkas_dual_certificate,
+)
 
 __version__ = "0.5.2"
 __all__ = [
@@ -86,10 +94,17 @@ __all__ = [
     "is_resonant_subideal_i3",
     "neutralize_modular_perturbation",
     "verify_gap0331_invariants",
-    # Canonical 10-Suite Zero-Sorry Lean 4 Registry
+    # Canonical 13-Suite Zero-Sorry Lean 4 Registry (986 Original / 2,564 Searchable)
     "load_lean_registry",
     "list_verified_suites",
     "get_suite",
     "find_theorems",
     "verify_zero_sorry_corpus",
+    # Papers 23-24 Zero-Dependency Spectral, Parity & Farkas Dual Guards
+    "RENEWAL_EXACT_CONSTANT",
+    "closed_form_renewal_upper_bound",
+    "cyclic_anti_hyperuniformity_fano",
+    "build_autocorr_from_ruler",
+    "algebraic_parity_norm_guard",
+    "verify_farkas_dual_certificate",
 ]
