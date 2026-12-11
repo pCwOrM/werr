@@ -16,12 +16,12 @@ class TestLeanRegistry(unittest.TestCase):
         summary = verify_zero_sorry_corpus()
         self.assertTrue(summary["zero_sorry_verified"])
         self.assertEqual(summary["failing_suites"], [])
-        self.assertGreaterEqual(summary["total_suites"], 14)
-        self.assertGreaterEqual(summary["total_verified_theorems"], 1020)
-        self.assertGreaterEqual(summary["external_reference_theorems"], 1578)
-        self.assertGreaterEqual(summary["total_searchable_theorems"], 2598)
-        self.assertGreaterEqual(summary["bridge_links_count"], 4)
-        self.assertGreaterEqual(summary["science_catalog_count"], 9)
+        self.assertGreaterEqual(summary["total_suites"], 15)
+        self.assertGreaterEqual(summary["total_verified_theorems"], 1061)
+        self.assertGreaterEqual(summary["external_reference_theorems"], 1653)
+        self.assertGreaterEqual(summary["total_searchable_theorems"], 2714)
+        self.assertGreaterEqual(summary["bridge_links_count"], 5)
+        self.assertGreaterEqual(summary["science_catalog_count"], 11)
 
     def test_suites_and_lookup(self) -> None:
         suites = list_verified_suites()
@@ -38,6 +38,7 @@ class TestLeanRegistry(unittest.TestCase):
             "gunes-dili",
             "werr-pitch-tracker",
             "werr-science-bridge",
+            "lean-tr-law",
         ):
             self.assertIn(expected, ids)
         gdt = get_suite("general-divisor-theorem")
@@ -70,6 +71,16 @@ class TestLeanRegistry(unittest.TestCase):
 
         catalog = list_science_catalog("physics")
         self.assertTrue(any(c["id"] == "physlean-heplean" for c in catalog))
+
+        law_hits = find_theorems("hierarchy_prevailing_consistent", domain="formal-law-turkish")
+        self.assertGreaterEqual(len(law_hits), 1)
+        law_cert = resolve_theorem_certificate("tck_m31_consistent")
+        self.assertIsNotNone(law_cert)
+        self.assertEqual(law_cert["suite_id"], "lean-tr-law")
+        self.assertTrue(law_cert["zero_sorry"])
+        law_bridges = get_bridge_links("formal-law")
+        self.assertEqual(len(law_bridges), 1)
+        self.assertEqual(law_bridges[0]["upstream_suite"], "lexifina-lean-us-law-logic")
 
 
 if __name__ == "__main__":
