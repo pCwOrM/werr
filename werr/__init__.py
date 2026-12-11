@@ -1,7 +1,7 @@
 """
-werr: Zero-Memory Fractal System-One Decision Engine (Waves & Errors)
+werr: Constant-Storage (24-Byte) Fractal System-One Decision Engine (Waves & Errors)
 Open-source machine-native intuitive decision framework for software.
-Synchronized with GAP-0331 Z/nZ Constructive Modular Arithmetic & Invariants.
+Synchronized with GAP-0331 Z/nZ Constructive Modular Arithmetic & Lean 4 Science Bridge.
 """
 
 from werr.datatypes import (
@@ -48,7 +48,11 @@ from werr.lean_registry import (
     load_lean_registry,
     list_verified_suites,
     get_suite,
+    list_domains,
+    list_science_catalog,
+    get_bridge_links,
     find_theorems,
+    resolve_theorem_certificate,
     verify_zero_sorry_corpus,
 )
 from werr.spectral_guards import (
@@ -94,11 +98,15 @@ __all__ = [
     "is_resonant_subideal_i3",
     "neutralize_modular_perturbation",
     "verify_gap0331_invariants",
-    # Canonical 13-Suite Zero-Sorry Lean 4 Registry (986 Original / 2,564 Searchable)
+    # Canonical 14-Suite Zero-Sorry Lean 4 Science Bridge Registry (1,020 Original / 2,598 Searchable)
     "load_lean_registry",
     "list_verified_suites",
     "get_suite",
+    "list_domains",
+    "list_science_catalog",
+    "get_bridge_links",
     "find_theorems",
+    "resolve_theorem_certificate",
     "verify_zero_sorry_corpus",
     # Papers 23-24 Zero-Dependency Spectral, Parity & Farkas Dual Guards
     "RENEWAL_EXACT_CONSTANT",

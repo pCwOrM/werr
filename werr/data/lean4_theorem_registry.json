@@ -1,13 +1,13 @@
 {
-  "schema": "werr-lean4-registry-v1",
-  "generated_utc": "2026-12-10T20:38:25.801267+00:00",
-  "total_suites": 13,
-  "total_files": 67,
-  "total_verified_theorems": 986,
+  "schema": "werr.lean4_science_bridge.v2",
+  "generated_utc": "2026-12-11T11:44:41.836974+00:00",
+  "total_suites": 14,
+  "total_files": 68,
+  "total_verified_theorems": 1020,
   "external_reference_suites_count": 3,
   "external_reference_files": 56,
   "external_reference_theorems": 1578,
-  "total_searchable_theorems": 2564,
+  "total_searchable_theorems": 2598,
   "zero_sorry_verified": true,
   "suites": [
     {
@@ -553,7 +553,8 @@
           "file": "formal/lean/SchonhageTensorMatch.lean",
           "theorems": 11
         }
-      ]
+      ],
+      "domain": "algebra-complexity"
     },
     {
       "id": "gap-lean4-phase1-2",
@@ -713,7 +714,8 @@
           "file": "RequestProject/Verify.lean",
           "theorems": 0
         }
-      ]
+      ],
+      "domain": "algebra-group-theory"
     },
     {
       "id": "gap-lean4-phase3",
@@ -939,7 +941,8 @@
           "file": "RequestProject/Verify.lean",
           "theorems": 0
         }
-      ]
+      ],
+      "domain": "algebra-group-theory"
     },
     {
       "id": "general-divisor-theorem",
@@ -1089,7 +1092,8 @@
           "file": "VolkanBridge.lean",
           "theorems": 10
         }
-      ]
+      ],
+      "domain": "number-theory"
     },
     {
       "id": "single-seed-procedural-xor",
@@ -1150,7 +1154,8 @@
           "file": "XorBoundaryProof.lean",
           "theorems": 29
         }
-      ]
+      ],
+      "domain": "complex-dynamics"
     },
     {
       "id": "holomorphic-collatz",
@@ -1202,7 +1207,8 @@
           "file": "CollatzAttractor.lean",
           "theorems": 20
         }
-      ]
+      ],
+      "domain": "complex-dynamics"
     },
     {
       "id": "werracle-fixedpoint",
@@ -1275,7 +1281,8 @@
           "file": "WerracleProof_40Theorems_DynamicTurnover.lean",
           "theorems": 41
         }
-      ]
+      ],
+      "domain": "formal-verification-ai"
     },
     {
       "id": "niemeier-a8-moonshine",
@@ -1322,7 +1329,8 @@
           "file": "NiemeierA8UmbralMoonshine.lean",
           "theorems": 15
         }
-      ]
+      ],
+      "domain": "algebra-geometry"
     },
     {
       "id": "gunes-dili",
@@ -1358,7 +1366,8 @@
           "file": "GunesDiliProof.lean",
           "theorems": 8
         }
-      ]
+      ],
+      "domain": "linguistics-morphology"
     },
     {
       "id": "werredur-horizon",
@@ -1392,7 +1401,8 @@
           "file": "PFP_HorizonProof.lean",
           "theorems": 7
         }
-      ]
+      ],
+      "domain": "physics-horizon-pedagogy"
     },
     {
       "id": "werr-pitch-tracker",
@@ -1420,7 +1430,8 @@
           "file": "MatchRV.lean",
           "theorems": 4
         }
-      ]
+      ],
+      "domain": "acoustics-telemetry"
     },
     {
       "id": "erdos30-sidon-renewal",
@@ -1526,7 +1537,8 @@
           "file": "Erdos30_Cyclic_AntiHyperuniformity_And_L2_Stability.lean",
           "theorems": 36
         }
-      ]
+      ],
+      "domain": "combinatorics-number-theory"
     },
     {
       "id": "erdos30-sidon-galois-lasserre",
@@ -1609,6 +1621,57 @@
           "file": "Erdos30_Root_Key_Mold.lean",
           "theorems": 51
         }
+      ],
+      "domain": "combinatorics-number-theory"
+    },
+    {
+      "id": "werr-science-bridge",
+      "title": "WERR Cross-Disciplinary Lean 4 Science Bridge (Geometry/PDE, DeepMind PaperLib Complex Dynamics/ZMod9/Niemeier, OperatorPhoenix Q16.16/Escape)",
+      "domain": "cross-domain-bridge",
+      "repo": "https://github.com/pCwOrM/fractal-neural-synthesis",
+      "mirror_repo": "https://github.com/pCwOrM/werr",
+      "entry_file": "formal_bridge/WerrScienceBridge.lean",
+      "toolchain": "leanprover/lean4:v4.21.0",
+      "doi": "10.5281/zenodo.22774934",
+      "arxiv": "arXiv:2611.32393",
+      "files_count": 1,
+      "theorems_count": 34,
+      "real_sorry_files": [],
+      "all_theorems": [
+        "minkowski_diag_trace_eq_two",
+        "minkowski_null_cone_zero",
+        "int_sq_nonneg",
+        "minkowski_spacelike_nonneg",
+        "minkowski_timelike_nonpos",
+        "waveDatumEnergy_nonneg",
+        "waveDatumEnergy_zero_zero",
+        "waveDatumEnergy_smul",
+        "EnergyDecay.energy_le_initial",
+        "EnergyDecay.energy_bounded",
+        "horizon_complementarity",
+        "gNormSq_nonneg",
+        "quadMap_zero_right",
+        "quadMap_neg_eq",
+        "quadIter_zero",
+        "quadIter_succ",
+        "quadIter_one_from_zero",
+        "gNormSq_mul",
+        "gNormSq_sq",
+        "zmod9_ideal_add_closed",
+        "zmod9_ideal_mul_closed",
+        "zmod9_partition_unit_or_ideal",
+        "zmod9_unit_constructive_inv",
+        "zmod9_ideal_zero_divisors",
+        "tensor_rank_subadditive",
+        "schonhage_wire_reduction_positive",
+        "niemeier_a8_cube_invariants",
+        "boolSign_false",
+        "boolSign_true",
+        "boolSign_sq",
+        "boolSign_mul_comm",
+        "q16_square_no_int64_overflow",
+        "boundedThrough_antitone",
+        "boundedThrough_zero_iff"
       ]
     }
   ],
@@ -2448,7 +2511,8 @@
         }
       ],
       "license": "MIT",
-      "toolchain": "leanprover/lean4:v4.36.0"
+      "toolchain": "leanprover/lean4:v4.36.0",
+      "domain": "geometry-pde"
     },
     {
       "id": "deepmind-paperlib-werr-core",
@@ -3168,7 +3232,8 @@
         }
       ],
       "license": "Apache-2.0",
-      "toolchain": "leanprover/lean4:v4.36.0"
+      "toolchain": "leanprover/lean4:v4.36.0",
+      "domain": "multi-domain-deepmind"
     },
     {
       "id": "operatorphoenix-quadro-vc",
@@ -3503,7 +3568,205 @@
         }
       ],
       "license": "Apache-2.0 / CC-BY-4.0",
-      "toolchain": "leanprover/lean4:v4.32.1 (commit 3944cb2)"
+      "toolchain": "leanprover/lean4:v4.32.1 (commit 3944cb2)",
+      "domain": "formal-verification-ai"
+    }
+  ],
+  "bridge_links": [
+    {
+      "domain": "geometry-pde",
+      "werr_theorems": [
+        "minkowski_diag_trace_eq_two",
+        "minkowski_null_cone_zero",
+        "minkowski_spacelike_nonneg",
+        "minkowski_timelike_nonpos",
+        "waveDatumEnergy_nonneg",
+        "waveDatumEnergy_smul",
+        "EnergyDecay.energy_le_initial",
+        "EnergyDecay.energy_bounded",
+        "horizon_complementarity"
+      ],
+      "upstream_suite": "lean-geometry-pde",
+      "upstream_repo": "https://github.com/richardsondx/lean-geometry-pde",
+      "upstream_theorems": [
+        "waveDatumEnergy_nonneg",
+        "waveDatumEnergy_smul",
+        "EnergyDecay.energy_le_initial",
+        "EnergyDecay.energy_bounded",
+        "minkowski_trace_identity",
+        "minkowski_vacuum_iff"
+      ],
+      "werr_application": "OED orbital energy contraction, Black Hole Page Curve v5 unitarity & Lorentzian horizon bounds"
+    },
+    {
+      "domain": "complex-dynamics",
+      "werr_theorems": [
+        "gNormSq_nonneg",
+        "quadMap_zero_right",
+        "quadMap_neg_eq",
+        "quadIter_zero",
+        "quadIter_succ",
+        "quadIter_one_from_zero",
+        "gNormSq_mul",
+        "gNormSq_sq"
+      ],
+      "upstream_suite": "deepmind-paperlib-werr-core",
+      "upstream_repo": "https://github.com/google-deepmind/formal-papers",
+      "upstream_theorems": [
+        "quadraticPoly_def",
+        "quadraticMap_def",
+        "quadraticMap_zero_right",
+        "criticalPoints_quadraticPoly",
+        "deriv_quadraticMap"
+      ],
+      "werr_application": "FNS v4.0 constant-storage (24-byte) complex quadratic boundary dynamics (dM) & single-seed XOR expressivity"
+    },
+    {
+      "domain": "algebra-group-theory",
+      "werr_theorems": [
+        "zmod9_ideal_add_closed",
+        "zmod9_ideal_mul_closed",
+        "zmod9_partition_unit_or_ideal",
+        "zmod9_unit_constructive_inv",
+        "zmod9_ideal_zero_divisors",
+        "tensor_rank_subadditive",
+        "schonhage_wire_reduction_positive",
+        "niemeier_a8_cube_invariants"
+      ],
+      "upstream_suite": "deepmind-paperlib-werr-core",
+      "upstream_repo": "https://github.com/google-deepmind/formal-papers",
+      "upstream_theorems": [
+        "ZMod congruence core",
+        "Strassen bilinear tensor rank",
+        "Niemeier glue/alcove invariants"
+      ],
+      "werr_application": "WERR Tripod Z/9Z closed sub-ideal I_3, GAP-0331 constructive units, Schonhage wire record & Niemeier A_8^3"
+    },
+    {
+      "domain": "formal-verification-ai",
+      "werr_theorems": [
+        "boolSign_false",
+        "boolSign_true",
+        "boolSign_sq",
+        "boolSign_mul_comm",
+        "q16_square_no_int64_overflow",
+        "boundedThrough_antitone",
+        "boundedThrough_zero_iff"
+      ],
+      "upstream_suite": "operatorphoenix-quadro-vc",
+      "upstream_repo": "https://github.com/OperatorPhoenix/lean4-standalone-proofs",
+      "upstream_theorems": [
+        "quadIter_zero",
+        "quadIter_succ",
+        "boundedThrough_iff_not_escapedBy",
+        "boolSign_false",
+        "boolSign_true",
+        "boolSign_sq"
+      ],
+      "werr_application": "Werracle EVM Q16.16 fixed-point overflow safety & bounded escape-time reflex gating"
+    }
+  ],
+  "science_discipline_catalog": [
+    {
+      "id": "lean-geometry-pde",
+      "domain": "geometry-pde",
+      "discipline": "Lorentzian Geometry, Pseudo-Riemannian Metrics, Sobolev Spaces & Wave PDE",
+      "repo": "https://github.com/richardsondx/lean-geometry-pde",
+      "license": "MIT",
+      "toolchain": "leanprover/lean4:v4.36.0",
+      "status": "indexed-and-bridged",
+      "indexed_theorems": 659,
+      "local_path": "lean-geometry-pde",
+      "bridge_section": "WerrScienceBridge Section 1 (Minkowski, Wave Energy, EnergyDecay, Horizon)"
+    },
+    {
+      "id": "deepmind-paperlib-werr-core",
+      "domain": "multi-domain-deepmind",
+      "discipline": "Complex Quadratic / Fatou-Julia, Niemeier Glue/Alcove, Strassen Tensor, Collatz Krasikov, ZMod",
+      "repo": "https://github.com/google-deepmind/formal-papers",
+      "license": "Apache-2.0",
+      "toolchain": "leanprover/lean4:v4.36.0",
+      "status": "indexed-and-bridged",
+      "indexed_theorems": 630,
+      "bridge_section": "WerrScienceBridge Sections 2-4 (quadMap, gNormSq_mul, ZMod 9, Tensor, Niemeier)"
+    },
+    {
+      "id": "operatorphoenix-quadro-vc",
+      "domain": "formal-verification-ai",
+      "discipline": "Quadro H<=2 XOR Wall, Escape-Time Monotonicity, Q16.16 Fixed-Point & VC-Dimension",
+      "repo": "https://github.com/OperatorPhoenix/lean4-standalone-proofs",
+      "license": "Apache-2.0 / CC-BY-4.0",
+      "toolchain": "leanprover/lean4:v4.32.1",
+      "status": "indexed-and-bridged",
+      "indexed_theorems": 289,
+      "local_path": "operatorphoenix-lean4-proofs",
+      "bridge_section": "WerrScienceBridge Section 5 (boolSign, Q16.16 overflow safety, boundedThrough)"
+    },
+    {
+      "id": "physlean-heplean",
+      "domain": "physics",
+      "discipline": "High-Energy Physics, Quantum Mechanics, Special/General Relativity & Standard Model",
+      "repo": "https://github.com/HEPLean/PhysLean",
+      "license": "Apache-2.0",
+      "toolchain": "lean4 / mathlib4",
+      "status": "preserved-catalog",
+      "indexed_theorems": 0,
+      "bridge_section": "On-demand lakefile dependency for relativistic & quantum WERR theorems"
+    },
+    {
+      "id": "prime-number-theorem-and",
+      "domain": "number-theory",
+      "discipline": "Analytic Number Theory, Prime Number Theorem & Complex Zeta Bounds",
+      "repo": "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd",
+      "license": "Apache-2.0",
+      "toolchain": "lean4 / mathlib4",
+      "status": "preserved-catalog",
+      "indexed_theorems": 0,
+      "bridge_section": "On-demand lakefile dependency for GDT, Erdos #30 & elliptic sieve"
+    },
+    {
+      "id": "flt-lean4",
+      "domain": "algebra-number-theory",
+      "discipline": "Algebraic Number Theory, Modular Forms & Elliptic Curves (Fermat Last Theorem Project)",
+      "repo": "https://github.com/imperialcollegelondon/FLT",
+      "license": "Apache-2.0",
+      "toolchain": "lean4 / mathlib4",
+      "status": "preserved-catalog",
+      "indexed_theorems": 0,
+      "bridge_section": "On-demand lakefile dependency for werr-elliptic-sieve & modular forms"
+    },
+    {
+      "id": "carleson-harmonic-analysis",
+      "domain": "analysis",
+      "discipline": "Harmonic Analysis, Carleson Theorem & Spectral Inequalities",
+      "repo": "https://github.com/fpvandoorn/carleson",
+      "license": "Apache-2.0",
+      "toolchain": "lean4 / mathlib4",
+      "status": "preserved-catalog",
+      "indexed_theorems": 0,
+      "bridge_section": "On-demand lakefile dependency for spectral guards & Fourier/53-TET analysis"
+    },
+    {
+      "id": "sphere-eversion-diffgeom",
+      "domain": "geometry-topology",
+      "discipline": "Differential Geometry, Manifolds & h-Principle (Sphere Eversion)",
+      "repo": "https://github.com/leanprover-community/sphere-eversion",
+      "license": "Apache-2.0",
+      "toolchain": "lean4 / mathlib4",
+      "status": "preserved-catalog",
+      "indexed_theorems": 0,
+      "bridge_section": "On-demand lakefile dependency for smooth manifold & dynamical boundary embeddings"
+    },
+    {
+      "id": "mathlib4-core",
+      "domain": "foundations",
+      "discipline": "Unified Mathematics Library for Lean 4 (Algebra, Analysis, Geometry, Number Theory, Topology)",
+      "repo": "https://github.com/leanprover-community/mathlib4",
+      "license": "Apache-2.0",
+      "toolchain": "lean4",
+      "status": "preserved-catalog",
+      "indexed_theorems": 0,
+      "bridge_section": "Universal foundation for all WERR Mathlib-backed Lean 4 suites"
     }
   ]
 }
