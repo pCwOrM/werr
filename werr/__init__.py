@@ -53,6 +53,7 @@ from werr.lean_registry import (
     get_bridge_links,
     find_theorems,
     resolve_theorem_certificate,
+    recommend_theorems_for_task,
     verify_zero_sorry_corpus,
 )
 from werr.spectral_guards import (
@@ -98,7 +99,7 @@ __all__ = [
     "is_resonant_subideal_i3",
     "neutralize_modular_perturbation",
     "verify_gap0331_invariants",
-    # Canonical 14-Suite Zero-Sorry Lean 4 Science Bridge Registry (1,020 Original / 2,598 Searchable)
+    # Canonical 17-Suite Zero-Sorry Lean 4 Science & Law Bridge Registry (1,642 Original / 3,295 Searchable)
     "load_lean_registry",
     "list_verified_suites",
     "get_suite",
@@ -107,6 +108,7 @@ __all__ = [
     "get_bridge_links",
     "find_theorems",
     "resolve_theorem_certificate",
+    "recommend_theorems_for_task",
     "verify_zero_sorry_corpus",
     # Papers 23-24 Zero-Dependency Spectral, Parity & Farkas Dual Guards
     "RENEWAL_EXACT_CONSTANT",

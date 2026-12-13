@@ -1,12 +1,12 @@
 # WERR / Dagli Lab Canonical Lean 4 Science & Law Bridge Proofs
 
-> **Schema:** `werr.lean4_science_bridge.v3` | **Generated (UTC):** `2026-12-11T11:58:56Z` | **Zero-Sorry Verified:** `True`
+> **Schema:** `werr.lean4_science_bridge.v3` | **Generated (UTC):** `2026-12-13T11:23:24Z` | **Zero-Sorry Verified:** `True`
 
 ## Summary Metrics
 
-- **Original Verified Corpus:** `15` suites | `76` files | **`1,061` machine-checked theorems** (`0 real sorry`)
+- **Original Verified Corpus:** `17` suites | `105` files | **`1,642` machine-checked theorems** (`0 real sorry`)
 - **Indexed External Axiom-Free Reference Libraries (Cited Separately with Upstream Licenses):** `4` libraries | `69` files | **`1,653` verified theorems**
-- **Total Searchable `0 sorry` Theorems:** **`2,714`** across **`11` preserved disciplines** and **`5` verified formal bridges**
+- **Total Searchable `0 sorry` Theorems:** **`3,295`** across **`11` preserved disciplines** and **`6` verified formal bridges**
 
 ## 1. Original Verified Suites (`0 real sorry`)
 
@@ -20,13 +20,15 @@
 | `holomorphic-collatz` | `complex-dynamics` | 1 | **20** | https://github.com/pCwOrM/hermes-verifiable-math |
 | `werracle-fixedpoint` | `formal-verification-ai` | 1 | **41** | https://github.com/pCwOrM/werracle |
 | `niemeier-a8-moonshine` | `algebra-geometry` | 1 | **15** | https://github.com/pCwOrM/niemeier-a8-umbral-moonshine |
-| `gunes-dili` | `linguistics-morphology` | 1 | **8** | https://github.com/pCwOrM/gunes-dili |
 | `werredur-horizon` | `physics-horizon-pedagogy` | 1 | **7** | https://github.com/jesmaat/WerreduR |
 | `werr-pitch-tracker` | `acoustics-telemetry` | 1 | **4** | https://github.com/pCwOrM/werr-pitch-tracker |
-| `erdos30-sidon-renewal` | `combinatorics-number-theory` | 2 | **70** | https://zenodo.org/records/25064340 |
-| `erdos30-sidon-galois-lasserre` | `combinatorics-number-theory` | 1 | **51** | https://zenodo.org/records/25069726 |
 | `werr-science-bridge` | `cross-domain-bridge` | 1 | **34** | https://github.com/pCwOrM/fractal-neural-synthesis |
-| `lean-tr-law` | `formal-law-turkish` | 8 | **41** | https://github.com/pCwOrM/lean-tr-law |
+| `lean-tr-law` | `formal-law-turkish` | 27 | **441** | https://github.com/pCwOrM/lean-tr-law |
+| `gunes-dili` | `linguistics-morphology` | 4 | **73** | https://github.com/pCwOrM/gunes-dili |
+| `werrobotics-maritime-helm` | `robotics-maritime-cybernetics` | 1 | **13** | https://github.com/pCwOrM/WERRobotics |
+| `erdos30-sidon-renewal` | `combinatorics-number-theory` | 3 | **91** | https://zenodo.org/records/25064340 |
+| `erdos30-sidon-galois-lasserre` | `combinatorics-number-theory` | 1 | **51** | https://zenodo.org/records/25069726 |
+| `erdos30-sidon-waves-42-46` | `combinatorics-number-theory` | 5 | **82** | https://zenodo.org/records/25069726 |
 
 ## 2. Indexed External Axiom-Free Reference Suites (Upstream Libraries)
 
@@ -45,7 +47,8 @@
 | `complex-dynamics` | `` | `deepmind-paperlib-werr-core` | `gNormSq_nonneg`, `quadMap_zero_right`, `quadMap_neg_eq`, `quadIter_zero` |
 | `algebra-group-theory` | `` | `deepmind-paperlib-werr-core` | `zmod9_ideal_add_closed`, `zmod9_ideal_mul_closed`, `zmod9_partition_unit_or_ideal`, `zmod9_unit_constructive_inv` |
 | `formal-verification-ai` | `` | `operatorphoenix-quadro-vc` | `boolSign_false`, `boolSign_true`, `boolSign_sq`, `boolSign_mul_comm` |
-| `formal-law` | `TrLaw/Logic/{Hierarchy,AYM,DeonticTR}.lean + TrLaw/Acts/{Anayasa1982,KVKK6698,TCK5237}.lean` | `lexifina-lean-us-law-logic` | `hierarchy_prevailing_consistent`, `replacement_closes_annulment_gap`, `kvkk_m18_limits_compliable`, `tck_m31_consistent` |
+| `formal-law` | `TrLaw/Logic/{Hierarchy,AYM,DeonticTR,OpenTexture,AlgebraicLaw}.lean + TrLaw/Acts/*` | `lexifina-lean-us-law-logic` | `hierarchy_prevailing_consistent`, `replacement_closes_annulment_gap`, `kvkk_m18_limits_compliable`, `tck_m31_consistent` |
+| `robotics-maritime-cybernetics` | `WERRobotics/lean/WerrMaritimeHelmProof.lean` | `operatorphoenix-quadro-vc` | `mod9_ideal_closed_add`, `mod9_ideal_closed_mul`, `mod9_unit_inv_spec`, `q16_square_no_int64_overflow` |
 
 ## 4. Preserved Multi-Discipline Lean 4 Catalog (`science_discipline_catalog`)
 

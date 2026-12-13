@@ -6,6 +6,7 @@ from werr import (
     list_domains,
     list_science_catalog,
     list_verified_suites,
+    recommend_theorems_for_task,
     resolve_theorem_certificate,
     verify_zero_sorry_corpus,
 )
@@ -16,11 +17,11 @@ class TestLeanRegistry(unittest.TestCase):
         summary = verify_zero_sorry_corpus()
         self.assertTrue(summary["zero_sorry_verified"])
         self.assertEqual(summary["failing_suites"], [])
-        self.assertGreaterEqual(summary["total_suites"], 15)
-        self.assertGreaterEqual(summary["total_verified_theorems"], 1061)
+        self.assertGreaterEqual(summary["total_suites"], 17)
+        self.assertGreaterEqual(summary["total_verified_theorems"], 1642)
         self.assertGreaterEqual(summary["external_reference_theorems"], 1653)
-        self.assertGreaterEqual(summary["total_searchable_theorems"], 2714)
-        self.assertGreaterEqual(summary["bridge_links_count"], 5)
+        self.assertGreaterEqual(summary["total_searchable_theorems"], 3295)
+        self.assertGreaterEqual(summary["bridge_links_count"], 6)
         self.assertGreaterEqual(summary["science_catalog_count"], 11)
 
     def test_suites_and_lookup(self) -> None:
@@ -31,6 +32,7 @@ class TestLeanRegistry(unittest.TestCase):
             "gap-lean4-phase3",
             "erdos30-sidon-renewal",
             "erdos30-sidon-galois-lasserre",
+            "erdos30-sidon-waves-42-46",
             "single-seed-procedural-xor",
             "holomorphic-collatz",
             "werracle-fixedpoint",
@@ -39,6 +41,7 @@ class TestLeanRegistry(unittest.TestCase):
             "werr-pitch-tracker",
             "werr-science-bridge",
             "lean-tr-law",
+            "werrobotics-maritime-helm",
         ):
             self.assertIn(expected, ids)
         gdt = get_suite("general-divisor-theorem")
@@ -81,6 +84,14 @@ class TestLeanRegistry(unittest.TestCase):
         law_bridges = get_bridge_links("formal-law")
         self.assertEqual(len(law_bridges), 1)
         self.assertEqual(law_bridges[0]["upstream_suite"], "lexifina-lean-us-law-logic")
+
+        recs = recommend_theorems_for_task("maritime spoofing rudder q16", repo_name="WERRobotics", limit=5)
+        self.assertGreaterEqual(len(recs), 1)
+        self.assertTrue(any(r["suite_id"] == "werrobotics-maritime-helm" for r in recs))
+
+        er_recs = recommend_theorems_for_task("cyclic uncertainty spectral idempotency sidon", limit=5)
+        self.assertGreaterEqual(len(er_recs), 1)
+        self.assertTrue(any(r["suite_id"] == "erdos30-sidon-waves-42-46" for r in er_recs))
 
 
 if __name__ == "__main__":

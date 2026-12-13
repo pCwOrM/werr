@@ -157,7 +157,7 @@ def verify_zero_sorry_corpus() -> Dict[str, Any]:
     ext_suites = reg.get("external_reference_suites", [])
     failing = [s["id"] for s in suites + ext_suites if s.get("real_sorry_files")]
     return {
-        "schema": reg.get("schema", "werr.lean4_science_bridge.v2"),
+        "schema": reg.get("schema", "werr.lean4_science_bridge.v3"),
         "zero_sorry_verified": len(failing) == 0,
         "failing_suites": failing,
         "total_suites": len(suites),
@@ -169,3 +169,75 @@ def verify_zero_sorry_corpus() -> Dict[str, Any]:
         "bridge_links_count": len(reg.get("bridge_links", [])),
         "science_catalog_count": len(reg.get("science_discipline_catalog", [])),
     }
+
+
+_REPO_DOMAIN_HINTS: Dict[str, List[str]] = {
+    "lean-tr-law": ["formal-law-turkish", "formal-law-universal"],
+    "gunes-dili": ["linguistics-morphology", "cross-domain-bridge"],
+    "werrobotics": ["robotics-maritime-cybernetics", "cross-domain-bridge", "formal-verification-ai"],
+    "werracle": ["formal-verification-ai", "cross-domain-bridge"],
+    "hermes-werracle-guard": ["formal-verification-ai", "cross-domain-bridge"],
+    "hermes-verifiable-math": ["combinatorics-number-theory", "number-theory", "complex-dynamics", "cross-domain-bridge"],
+    "werr-lean-triage": ["formal-verification-ai", "cross-domain-bridge", "algebra-group-theory"],
+    "gap-lean4-port": ["algebra-group-theory", "cross-domain-bridge"],
+    "general-divisor-theorem": ["number-theory", "combinatorics-number-theory"],
+    "werr-elliptic-sieve": ["number-theory", "combinatorics-number-theory"],
+    "niemeier-a8-umbral-moonshine": ["algebra-geometry", "multi-domain-deepmind", "cross-domain-bridge"],
+    "werredur": ["physics-horizon-pedagogy", "geometry-pde", "cross-domain-bridge"],
+    "werrsoma": ["physics-horizon-pedagogy", "geometry-pde", "complex-dynamics"],
+    "werr-pitch-tracker": ["acoustics-telemetry", "linguistics-morphology"],
+    "fractal-neural-synthesis": ["complex-dynamics", "cross-domain-bridge", "formal-verification-ai"],
+    "werr": ["complex-dynamics", "cross-domain-bridge", "formal-verification-ai", "combinatorics-number-theory"],
+    "answerr": ["formal-verification-ai", "complex-dynamics", "cross-domain-bridge"],
+    "aegissat": ["robotics-maritime-cybernetics", "geometry-pde", "cross-domain-bridge"],
+    "jumper-werr-reflex": ["robotics-maritime-cybernetics", "complex-dynamics", "formal-verification-ai"],
+}
+
+
+def recommend_theorems_for_task(
+    task_text: str,
+    repo_name: Optional[str] = None,
+    limit: int = 15,
+    include_external: bool = True,
+) -> List[Dict[str, Any]]:
+    """Recommend the highest-relevance verified 0-sorry Lean 4 theorems for a repo or task description."""
+    tokens = [t for t in task_text.lower().replace("-", " ").replace("_", " ").split() if len(t) >= 2]
+    preferred_domains: List[str] = []
+    if repo_name:
+        preferred_domains = _REPO_DOMAIN_HINTS.get(repo_name.strip().lower(), [])
+
+    reg = load_lean_registry()
+    pools = [("dagli-lab", reg.get("suites", []))]
+    if include_external:
+        pools.append(("external-reference", reg.get("external_reference_suites", [])))
+
+    scored: List[tuple[int, Dict[str, Any]]] = []
+    for source, suite_list in pools:
+        for s in suite_list:
+            s_dom = str(s.get("domain", "mathematics")).lower()
+            s_id = str(s.get("id", "")).lower()
+            s_title = str(s.get("title", "")).lower()
+            dom_bonus = 4 if s_dom in preferred_domains else 0
+            orig_bonus = 1 if source == "dagli-lab" else 0
+            suite_meta_hits = sum(1 for tok in tokens if tok in s_id or tok in s_dom or tok in s_title)
+
+            for thm in s.get("all_theorems", []):
+                tl = thm.lower()
+                thm_hits = sum(3 for tok in tokens if tok in tl)
+                score = thm_hits + suite_meta_hits + dom_bonus + orig_bonus
+                if thm_hits > 0 or (dom_bonus > 0 and suite_meta_hits > 0):
+                    scored.append((
+                        score,
+                        {
+                            "score": score,
+                            "suite_id": s["id"],
+                            "domain": s_dom,
+                            "theorem": thm,
+                            "source": source,
+                            "repo": s["repo"],
+                            "doi": s.get("doi", ""),
+                        },
+                    ))
+
+    scored.sort(key=lambda pair: (-pair[0], pair[1]["source"] != "dagli-lab", pair[1]["theorem"]))
+    return [item for _, item in scored[:limit]]
