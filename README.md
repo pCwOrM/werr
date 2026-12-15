@@ -18,6 +18,7 @@
 [![NSF ICARM](https://img.shields.io/badge/NSF_ICARM-230_Curves_%C2%B7_30x_%231_Gold-0ea5e9.svg)](https://elliptic-rank.icarm.cloud/user/114)
 [![Schönhage Record](https://img.shields.io/badge/Sch%C3%B6nhage_Tensor-%E2%88%92377%2C890_Wires_(CrocSwap_%23226)-10b981.svg)](https://github.com/CrocSwap/integer-mult-bounds/pull/226)
 [![Featured: Awesome Physics & Lean 4](https://img.shields.io/badge/Featured-Awesome_Physics_%2316_%7C_Best_of_Lean4_%23292-8b5cf6.svg)](https://github.com/wbierbower/awesome-physics/pull/16)
+[![Awesome Jev (ICT-CAS): Author Verified](https://img.shields.io/badge/Awesome_Jev_(ICT--CAS)-Author_Verified_(arXiv%3A2609.25498)-f97316.svg)](https://github.com/boyuh/Awesome-Jev)
 
 <p align="center">
   <b>A deterministic, procedural System-1 reflex engine that derives typed decisions directly from complex quadratic boundary dynamics—requiring a constant 24-byte coordinate seed (0 B hidden weight tensors, 0 B VRAM) and sub-microsecond compute latency.</b>
@@ -288,7 +289,7 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
   * ✅ **[`yh-yao/awesome-edge-ai-agents#13`](https://github.com/yh-yao/awesome-edge-ai-agents/pull/13) & [`#16`](https://github.com/yh-yao/awesome-edge-ai-agents/pull/16):** Featured for both `werr` / `answerr` and `WerreduR` edge reflex engines.
   * ✅ **[`MartinuzziFrancesco/awesome-scientific-machine-learning#9`](https://github.com/MartinuzziFrancesco/awesome-scientific-machine-learning/pull/9) & [`#10`](https://github.com/MartinuzziFrancesco/awesome-scientific-machine-learning/pull/10):** Featured under *Model Discovery*.
   * ✅ **[`meta-introspector/lean-workers-union#2`](https://github.com/meta-introspector/lean-workers-union/pull/2):** Registered verified member (`gap-lean4-port`).
-  * ✅ **Jev Ecosystem & Agentic Benchmarks:** Listed on [`boyuh/Awesome-Jev`](https://github.com/boyuh/Awesome-Jev) (ICT-CAS Survey) & [`awesome-jev#69`](https://github.com/hellogumbo/awesome-jev/issues/69) / `madewithjev`; **100% (49/49)** on [WindTunnel WebMCP (`3.35 ms`, `constant-storage`)](https://github.com/nekuda-ai/WindTunnel/issues/25); **100% Tool Schema Adherence (`0.38 ms`)** on [Sierra Tau-Bench](https://github.com/sierra-research/tau-bench/issues/95); **23.74** on [JevBench v1.4.1 (`7.32 ms`)](https://github.com/fstandhartinger/jevbench/issues/10); **38.0× speedup** on [Jevenator 2](https://github.com/mmastrac/jevenator2/issues/1).
+  * ✅ **Jev Ecosystem & Agentic Benchmarks:** Listed with the **Author Verified** badge on [`boyuh/Awesome-Jev`](https://github.com/boyuh/Awesome-Jev) (ICT-CAS Survey, *WERR Map v3.0* · [`arXiv:2609.25498`](https://arxiv.org/abs/2609.25498)) & [`awesome-jev#69`](https://github.com/hellogumbo/awesome-jev/issues/69) / `madewithjev`; **100% (49/49)** on [WindTunnel WebMCP (`3.35 ms`, `constant-storage`)](https://github.com/nekuda-ai/WindTunnel/issues/25); **100% Tool Schema Adherence (`0.38 ms`)** on [Sierra Tau-Bench](https://github.com/sierra-research/tau-bench/issues/95); **23.74** on [JevBench v1.4.1 (`7.32 ms`)](https://github.com/fstandhartinger/jevbench/issues/10); **38.0× speedup** on [Jevenator 2](https://github.com/mmastrac/jevenator2/issues/1).
 
 ### 3. Sovereign On-Chain Deployments (`Werrium / $WERR`), Multi-Chain Testnets & Grant Pipelines
 * **💎 Base L2 Mainnet (`Chain ID: 8453`) — Live & BaseScan Verified:**
