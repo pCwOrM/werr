@@ -7,9 +7,9 @@ We gratefully acknowledge the researchers, engineers, and open-science contribut
 ## Core Authors & Principal Architects
 
 * **Volkan Dağlı ([@pCwOrM](https://github.com/pCwOrM))** — *Principal Investigator & Creator of the WERR / Answerr / Werracle Tri-Ecosystem*  
-  Anadolu University & ITouch Systems Research Labs • ORCID: [`0009-0000-1587-8703`](https://orcid.org/0009-0000-1587-8703)
+  Middle East Technical University & ITouch Systems Research Labs • ORCID: [`0009-0000-1587-8703`](https://orcid.org/0009-0000-1587-8703)
 * **Zerrin Dağlı** — *Co-Author, Formal Verification & Mathematical Physics*  
-  Mersin University • ORCID: [`0000-0001-9490-6425`](https://orcid.org/0000-0001-9490-6425)
+  Toros University • ORCID: [`0000-0001-9490-6425`](https://orcid.org/0000-0001-9490-6425)
 * **Dağhan Dağlı** — *Co-Author, Computational Synthesis & Connectome Dynamics*  
   Toros University • ORCID: [`0009-0003-2492-8313`](https://orcid.org/0009-0003-2492-8313)
 

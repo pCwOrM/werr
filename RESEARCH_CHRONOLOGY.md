@@ -4,7 +4,7 @@
 > **Repository:** [pCwOrM/werr](https://github.com/pCwOrM/werr)  
 > **Archival Snapshot Date:** October 2026  
 > **Licensor:** ITouch Bilişim Sistemleri Ltd. Şti. (`ITouch Systems` · Cukurova University Technopark)  
-> **Scientific Co-Authors & Inventors:** Volkan Dağlı (Anadolu University), Dr. Zerrin Dağlı (Mersin University), Dağhan Dağlı (Toros University)  
+> **Scientific Co-Authors & Inventors:** Volkan Dağlı (Middle East Technical University), Dr. Zerrin Dağlı (Toros University), Dağhan Dağlı (Toros University)  
 >
 > *Notice: This document permanently preserves the cumulative historical research logs, ablation matrices, experimental hardware telemetry, and empirical benchmarks of the werr initiative. It serves as an unalterable academic ledger supporting our published monographs, CERN Zenodo records, and patent disclosures.*
 
@@ -783,10 +783,10 @@ Scientific progress is inherently bidirectional. We extend our sincere gratitude
 ## 👥 Authors & Academic Affiliations
 
 * **Volkan Dağlı** *(Corresponding Author)*  
-  Anadolu University, Eskişehir, Turkey & ITouch Systems, Çukurova Üniversitesi Teknokent, Mersin, Turkey &bull; ORCID: [0009-0000-1587-8703](https://orcid.org/0009-0000-1587-8703) &bull; GitHub: [`@pCwOrM`](https://github.com/pCwOrM)
+  Middle East Technical University, Eskişehir, Turkey & ITouch Systems, Çukurova Üniversitesi Teknokent, Mersin, Turkey &bull; ORCID: [0009-0000-1587-8703](https://orcid.org/0009-0000-1587-8703) &bull; GitHub: [`@pCwOrM`](https://github.com/pCwOrM)
 
 * **Dr. Zerrin Dağlı**  
-  Mersin University, Mersin, Turkey &bull; ORCID: [0000-0001-9490-6425](https://orcid.org/0000-0001-9490-6425)
+  Toros University, Mersin, Turkey &bull; ORCID: [0000-0001-9490-6425](https://orcid.org/0000-0001-9490-6425)
 
 * **Dağhan Dağlı**  
   Toros University, Mersin, Turkey &bull; ORCID: [0009-0003-2492-8313](https://orcid.org/0009-0003-2492-8313) &bull; GitHub: [`@Lexovian`](https://github.com/Lexovian)
@@ -950,7 +950,7 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
 | **04** | **Paper 4: Werracle** | Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance & Formal Models (v2.0) | [**`10.5281/zenodo.22942598`**](https://doi.org/10.5281/zenodo.22942598) | [`10.5281/zenodo.24732862`](https://doi.org/10.5281/zenodo.24732862) | [`arXiv:2609.30719`](https://arxiv.org/abs/2609.30719) • [**SSRN: 7626279**](https://papers.ssrn.com/abstract=7626279) • [🤗 HF Paper](https://huggingface.co/papers/2609.30719) | [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) • [`pCwOrM/werrealm`](https://github.com/pCwOrM/werrealm) |
 | **05** | **Paper 5: Formal Lean 4** | Constant-Storage Procedural Synthesis: Lean 4 Verification & 40-Core Validation (v2) | [**`10.5281/zenodo.22974543`**](https://doi.org/10.5281/zenodo.22974543) | [`10.5281/zenodo.22983889`](https://doi.org/10.5281/zenodo.22983889) | [`arXiv:2609.33066`](https://arxiv.org/abs/2609.33066) • [🤗 HF Paper](https://huggingface.co/papers/2609.33066) • **Lean 4 (`10 Theorems, 0 sorry`)** | [`pCwOrM/werr`](https://github.com/pCwOrM/werr) • [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) |
 | **06** | **Paper 6: GAP-Lean4** | Machine-Checked Computational Group Theory: Schreier-Sims & BSGS Sifting (v1) | [**`10.5281/zenodo.23045503`**](https://doi.org/10.5281/zenodo.23045503) | [`10.5281/zenodo.23045504`](https://doi.org/10.5281/zenodo.23045504) | [`arXiv:2609.38492`](https://arxiv.org/abs/2609.38492) • [🤗 HF Paper](https://huggingface.co/papers/2609.38492) • **Lean 4 (`35 Theorems, 0 sorry`)** | [`pCwOrM/gap-lean4-port`](https://github.com/pCwOrM/gap-lean4-port) |
-| **07** | **Paper 7: Black Hole v6.1** | Unitary Black Hole Page Curve via Dynamical Horizon Orbifolds, Dual GKP Stabilizers, Procedural Yang-Baxter Braiding & Gate-Axis Overlap (v6.1) | [**`10.5281/zenodo.22961999`**](https://doi.org/10.5281/zenodo.22961999) | [`10.5281/zenodo.25873642`](https://doi.org/10.5281/zenodo.25873642) *(v6.1)* | `32 B` Yang-Baxter `R² = 0.999987` (`524,288×`) · `Q[i]` `0.0` drift (`T=1,000`) · Gate-Axis Overlap (`+0.441` nats) · RLT 3-Kernel Audit • **Lean 4.21 (`28 Theorems: 20 WERR + 8 PR #10, 0 sorry`)** | [`pCwOrM/fractal-neural-synthesis`](https://github.com/pCwOrM/fractal-neural-synthesis) • [`pCwOrM/werr`](https://github.com/pCwOrM/werr) |
+| **07** | **Paper 7: Black Hole v6.1** | Unitary Black Hole Page Curve via Dynamical Horizon Orbifolds, Dual GKP Stabilizers, Procedural Yang-Baxter Braiding & Gate-Axis Overlap (v6.1) | [**`10.5281/zenodo.22961999`**](https://doi.org/10.5281/zenodo.22961999) | [`10.5281/zenodo.25873642`](https://doi.org/10.5281/zenodo.25873642) *(v6.1)* | `32 B` Yang-Baxter `R² = 0.999987` (`524,288×`) · `Q[i]` `0.0` drift (`T=1,000`) · Gate-Axis Overlap (`+0.441` nats) · RLT 3-Kernel Audit • **Lean 4.21 (`28 Constructive Theorems: 20 WERR + 8 PR #10, 0 sorry, 0 Classical.choice`)** | [`pCwOrM/fractal-neural-synthesis`](https://github.com/pCwOrM/fractal-neural-synthesis) • [`pCwOrM/werr`](https://github.com/pCwOrM/werr) |
 | **08** | **Paper 8: WerrSoma** | Bio-Synthetic Neuromorphic Interfacing with 158K-Neuron *Drosophila* Connectome (v2) | [**`10.5281/zenodo.22996625`**](https://doi.org/10.5281/zenodo.22996625) | [`10.5281/zenodo.23072929`](https://doi.org/10.5281/zenodo.23072929) | `arXiv:submit/8161759` • [Live 3D Portal (`werrsoma.answerr.me`)](https://werrsoma.answerr.me/) • `TR 2026/016633` | [`Lexovian/WerrSoma`](https://github.com/Lexovian/WerrSoma) |
 | **09** | **Paper 9: WerreduR** | Procedural Pedagogy: Resolving the Saturn School Disequilibrium Paradox (v4) | [**`10.5281/zenodo.22999420`**](https://doi.org/10.5281/zenodo.22999420) | [`10.5281/zenodo.23128224`](https://doi.org/10.5281/zenodo.23128224) | [**SSRN: 7641538**](https://papers.ssrn.com/abstract=7641538) *(Distributed)* • **Lean 4 (`7 Theorems, 0 sorry`)** • [Live Portal](https://pcworm.github.io/WerreduR/) | [`jesmaat/WerreduR`](https://github.com/jesmaat/WerreduR) • [`pCwOrM/WerreduR`](https://github.com/pCwOrM/WerreduR) |
 | **10** | **Paper 10: Schönhage** | Bipartite Carrier Compression in Schönhage Trilinear Multiplication Tensors (v1) | [**`10.5281/zenodo.23268579`**](https://doi.org/10.5281/zenodo.23268579) | [`10.5281/zenodo.23268580`](https://doi.org/10.5281/zenodo.23268580) | [`arXiv:2610.14263`](https://arxiv.org/abs/2610.14263) • [🤗 HF Paper](https://huggingface.co/papers/2610.14263) • [CrocSwap #226 (`50d76881`)](https://github.com/CrocSwap/integer-mult-bounds/pull/226) | [`pCwOrM/integer-mult-bounds`](https://github.com/pCwOrM/integer-mult-bounds) |
@@ -1021,7 +1021,7 @@ WERR is an independent, patented open-source mathematical AI research project. C
 ### 🏛️ Corporate & Academic Attribution
 
 * **Commercial Operations & Licensing:** Developed and operated by **ITouch Systems** (*ITouch Bilişim Sistemleri Mühendislik Danışmanlık Sanayi ve Ticaret Ltd. Şti.*, Çukurova Üniversitesi Teknokent, Adana, Türkiye). *Werr™*, *Werracle™*, and *Answerr™* are registered trademarks of ITouch Systems.
-* **Scientific Research & Patents:** Authored by **Volkan Dağlı** (*Anadolu University*), **Dr. Zerrin Dağlı** (*Mersin University*), and **Dağhan Dağlı** (*Toros University — Toros University*). Patent applications: **TÜRKPATENT TR 2026/016285** & **TR 2026/016633**.
+* **Scientific Research & Patents:** Authored by **Volkan Dağlı** (*Middle East Technical University*), **Dr. Zerrin Dağlı** (*Toros University*), and **Dağhan Dağlı** (*Toros University — Toros University*). Patent applications: **TÜRKPATENT TR 2026/016285** & **TR 2026/016633**.
 * **API Subscriptions & Grants:** [Instant API Checkout (`radar.werracle.com`)](https://radar.werracle.com/pricing#subscribe-section) • Contact: `contact@werracle.com` | `ask@answerr.me`
 
 ---
@@ -1564,10 +1564,10 @@ Bilimsel ilerleme doğası gereği çift yönlüdür. **Florian Standhartinger**
 ## 👥 Yazarlar ve Akademik Kurumlar
 
 * **Volkan Dağlı** *(Sorumlu Yazar / Corresponding Author)*  
-  Anadolu Üniversitesi, Eskişehir, Türkiye & ITouch Systems, Mersin, Türkiye &bull; ORCID: [0009-0000-1587-8703](https://orcid.org/0009-0000-1587-8703) &bull; GitHub: [`@pCwOrM`](https://github.com/pCwOrM)
+  Orta Doğu Teknik Üniversitesi (ODTÜ), Eskişehir, Türkiye & ITouch Systems, Mersin, Türkiye &bull; ORCID: [0009-0000-1587-8703](https://orcid.org/0009-0000-1587-8703) &bull; GitHub: [`@pCwOrM`](https://github.com/pCwOrM)
 
 * **Dr. Zerrin Dağlı**  
-  Mersin Üniversitesi, Mersin, Türkiye &bull; ORCID: [0000-0001-9490-6425](https://orcid.org/0000-0001-9490-6425)
+  Toros Üniversitesi, Mersin, Türkiye &bull; ORCID: [0000-0001-9490-6425](https://orcid.org/0000-0001-9490-6425)
 
 * **Dağhan Dağlı**  
   Toros Üniversitesi, Mersin, Türkiye &bull; ORCID: [0009-0003-2492-8313](https://orcid.org/0009-0003-2492-8313) &bull; GitHub: [`@Lexovian`](https://github.com/Lexovian)
@@ -1687,7 +1687,7 @@ WERR, bağımsız ve patent korumalı açık kaynaklı matematiksel yapay zekâ 
 ### 🏛️ Kurumsal ve Akademik Künye
 
 * **Ticari İşletim ve Lisanslama:** **ITouch Systems** (*ITouch Bilişim Sistemleri Mühendislik Danışmanlık Sanayi ve Ticaret Ltd. Şti.*, Çukurova Üniversitesi Teknokent, Adana) tarafından geliştirilmekte ve işletilmektedir. *Werr®*, *Werracle®* ve *Answerr®* markaları ITouch Systems bünyesindedir.
-* **Bilimsel Araştırma ve Patentler:** **Volkan Dağlı** (*Anadolu Üniversitesi*), **Dr. Zerrin Dağlı** (*Mersin Üniversitesi*) ve **Dağhan Dağlı** (*Toros Üniversitesi — Toros Üniversitesi*). Patent başvuruları: **TÜRKPATENT TR 2026/016285** ve **TR 2026/016633**.
+* **Bilimsel Araştırma ve Patentler:** **Volkan Dağlı** (*Orta Doğu Teknik Üniversitesi (ODTÜ)*), **Dr. Zerrin Dağlı** (*Toros Üniversitesi*) ve **Dağhan Dağlı** (*Toros Üniversitesi — Toros Üniversitesi*). Patent başvuruları: **TÜRKPATENT TR 2026/016285** ve **TR 2026/016633**.
 * **API Aboneliği ve İletişim:** [Anında API Aboneliği (`radar.werracle.com`)](https://radar.werracle.com/v1/radar/dashboard#subscribe-section) • İletişim: `contact@werracle.com` | `ask@answerr.me`
 
 ---
