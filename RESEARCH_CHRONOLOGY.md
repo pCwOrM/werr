@@ -783,7 +783,7 @@ Scientific progress is inherently bidirectional. We extend our sincere gratitude
 ## 👥 Authors & Academic Affiliations
 
 * **Volkan Dağlı** *(Corresponding Author)*  
-  Middle East Technical University, Eskişehir, Turkey & ITouch Systems, Çukurova Üniversitesi Teknokent, Mersin, Turkey &bull; ORCID: [0009-0000-1587-8703](https://orcid.org/0009-0000-1587-8703) &bull; GitHub: [`@pCwOrM`](https://github.com/pCwOrM)
+  Middle East Technical University, Ankara, Turkey & ITouch Systems, Çukurova Üniversitesi Teknokent, Mersin, Turkey &bull; ORCID: [0009-0000-1587-8703](https://orcid.org/0009-0000-1587-8703) &bull; GitHub: [`@pCwOrM`](https://github.com/pCwOrM)
 
 * **Dr. Zerrin Dağlı**  
   Toros University, Mersin, Turkey &bull; ORCID: [0000-0001-9490-6425](https://orcid.org/0000-0001-9490-6425)
@@ -1564,7 +1564,7 @@ Bilimsel ilerleme doğası gereği çift yönlüdür. **Florian Standhartinger**
 ## 👥 Yazarlar ve Akademik Kurumlar
 
 * **Volkan Dağlı** *(Sorumlu Yazar / Corresponding Author)*  
-  Orta Doğu Teknik Üniversitesi (ODTÜ), Eskişehir, Türkiye & ITouch Systems, Mersin, Türkiye &bull; ORCID: [0009-0000-1587-8703](https://orcid.org/0009-0000-1587-8703) &bull; GitHub: [`@pCwOrM`](https://github.com/pCwOrM)
+  Orta Doğu Teknik Üniversitesi (ODTÜ), Ankara, Türkiye & ITouch Systems, Mersin, Türkiye &bull; ORCID: [0009-0000-1587-8703](https://orcid.org/0009-0000-1587-8703) &bull; GitHub: [`@pCwOrM`](https://github.com/pCwOrM)
 
 * **Dr. Zerrin Dağlı**  
   Toros Üniversitesi, Mersin, Türkiye &bull; ORCID: [0000-0001-9490-6425](https://orcid.org/0000-0001-9490-6425)
